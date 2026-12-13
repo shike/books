@@ -23,23 +23,23 @@
 |---|---|
 | 16 个完整提示词(每章 1 个) | `ai-coding/assets/prompts/` |
 | 提示词作为"需求规格书" | `fde/chapters/10-Prompt 是需求规格书.md` |
-| WorkBuddy 提示词方法论 | `workbuddy/第一卷/chapters/05-提示词.md` |
+| WorkBuddy 提示词方法论 | `workbuddy/第一卷/chapters/06-提示词.md` |
 
 ### RAG(检索增强生成)
 
 | 主题 | 位置 |
 |---|---|
 | 复刻网站四阶段(含 RAG) | `ai-coding/chapters/02-...md`(参见 fig timeline) |
-| RAG:信息的组织比检索更重要 | `fde/chapters/11-RAG:信息的组织比检索更重要.md` |
-| 专家中心沉淀团队最佳实践 | `workbuddy/第二卷/chapters/05-专家中心沉淀团队最佳实践.md` |
+| RAG:信息的组织比检索更重要 | `fde/chapters/11-RAG：信息的组织比检索更重要.md` |
+| 专家中心沉淀团队最佳实践 | `workbuddy/第二卷/chapters/05-专家中心:沉淀团队最佳实践.md` |
 
 ### Agent / 自动化
 
 | 主题 | 位置 |
 |---|---|
 | 复刻网站四阶段(含 agent 模式) | `ai-coding/chapters/02-...md` |
-| Agent:让 AI 可靠,不是让 AI | `fde/chapters/12-Agent:让 AI 可靠,不是让 AI.md` |
-| 自动化让 WorkBuddy 自己跑流程 | `workbuddy/第二卷/chapters/06-自动化让 WorkBuddy 自己跑流程.md` |
+| Agent:让 AI 可靠,不是让 AI 炫 | `fde/chapters/12-Agent：让 AI 可靠，不是让 AI 炫.md` |
+| 自动化让 WorkBuddy 自己跑流程 | `workbuddy/第二卷/chapters/06-自动化让WorkBuddy自己跑流程.md` |
 
 ### 评估 / 评估集
 
@@ -53,9 +53,9 @@
 | 主题 | 位置 |
 |---|---|
 | AI 编程套餐选型决策树 | `ai-coding/chapters/01-...md`(参见 fig tree) |
-| 成本、延迟、质量:只能挑两个 | `fde/chapters/14-成本、延迟、质量:只能挑两个.md` |
+| 成本、延迟、质量:只能挑两个 | `fde/chapters/14-成本、延迟、质量：只能挑两个.md` |
 | Credits 来源/消耗/决策/对比/仪表盘 | `workbuddy/第一卷/chapters/07-Credits与成本.md` |
-| 成本与权限团队 Credits 怎么分 | `workbuddy/第二卷/chapters/08-成本与权限团队 Credits 怎么分.md` |
+| 成本与权限团队 Credits 怎么分 | `workbuddy/第二卷/chapters/08-成本与权限团队Credits怎么分.md` |
 
 ### 上线 / 部署 / 运维
 
@@ -76,9 +76,9 @@
 
 | 主题 | 位置 |
 |---|---|
-| Skill 是什么 | `workbuddy/第一卷/chapters/06-Skill是什么.md` |
-| 技能市场选现成的 Skill | `workbuddy/第二卷/chapters/04-技能市场选现成的Skill.md` |
-| 自定义 Skill | `workbuddy/第三卷/chapters/02-自定义Skill...md` |
+| Skill 是什么 | `workbuddy/第二卷/chapters/04-技能市场:选现成的Skill.md` |
+| 技能市场选现成的 Skill | `workbuddy/第二卷/chapters/04-技能市场:选现成的Skill.md` |
+| 自定义 Skill | `workbuddy/第三卷/chapters/02-自定义Skill把隐性知识变成可复用资产.md` |
 
 ---
 
@@ -97,7 +97,7 @@
 | 主题 | 位置 |
 |---|---|
 | 期望管理 | `fde/chapters/08-期望管理.md` |
-| 复盘:别再写下次注意 | `fde/chapters/18-复盘:别再写下次注意.md` |
+| 复盘:别再写下次注意 | `fde/chapters/18-复盘：别再写下次注意.md` |
 
 ### 团队落地 / 组织变革
 
@@ -115,12 +115,12 @@
 
 | 行业 | 位置 |
 |---|---|
-| 医疗 AI | `fde/chapters/21-医疗 AI:当错误不可接受.md`、`fde/appendices/case-studies/case-study-01.md` |
-| 金融 AI | `fde/chapters/22-金融 AI:当可解释性是硬约束.md`、`fde/appendices/case-studies/case-study-02.md` |
-| 制造 AI | `fde/chapters/23-制造 AI:当物理世界不配合.md` |
-| 政务 AI | `fde/chapters/24-政务 AI:当决策链比技术链长十倍.md`、`fde/appendices/case-studies/case-study-03.md` |
-| 教育 AI | `fde/chapters/25-教育 AI:当使用者和决策者是两群人.md` |
-| 法律 AI | `fde/chapters/26-法律 AI:当精确的定义完全不同.md` |
+| 医疗 AI | `fde/chapters/21-医疗 AI：当错误不可接受.md` |
+| 金融 AI | `fde/chapters/22-金融 AI：当可解释性是硬约束.md` |
+| 制造 AI | `fde/chapters/23-制造 AI：当物理世界不配合.md` |
+| 政务 AI | `fde/chapters/24-政务 AI：当决策链比技术链长十倍.md` |
+| 教育 AI | `fde/chapters/25-教育 AI：当使用者和决策者是两群人.md` |
+| 法律 AI | `fde/chapters/26-法律 AI：当精确的定义完全不同.md` |
 
 ---
 

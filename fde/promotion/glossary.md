@@ -17,8 +17,6 @@
 
 **DICOM**:医疗影像的国际标准格式,不同厂商的 DICOM 实现有微妙差异(见第 21 章 医疗 AI)。
 
-**多模型路由(Multi-Model Routing)**:根据任务类型自动选择最合适的 AI 模型(成本/质量/速度/隐私四维度),见第 13 章评估集。
-
 ## F
 
 **FDE(Forward Deployed Engineer)**:前线部署工程师,把 AI 模型从实验室推进到生产环境的人。详见第 1 章。
@@ -49,18 +47,8 @@
 
 **ROI(投资回报率)**:Return on Investment,衡量投入产出比的核心指标。AI 项目 ROI 计算见第 14 章。
 
-## S
-
-**Skill(技能)**:可复用的工具单元,包含触发条件、执行逻辑、输出规范三部分。
-
-**Supervisor(主 Agent)**:Multi-Agent 架构中,负责调度其他 Agent 的"管理者"角色。
-
 ## T
 
 **Token(模型计量单位)**:模型处理文本的最小单位,也是 API 计费的单位。粗略换算:1 个汉字约合 1 至 2 个 Token,1 个英文单词约合 1 个 Token。
 
 **Tool Use(工具调用)**:Agent 调用外部工具(浏览器、文件、API 等)完成具体操作的能力。
-
-## W
-
-**WorkBuddy**:桌面 AI 客户端,见 WorkBuddy 三部曲。具体产品功能、版本、价格以 WorkBuddy 官方公告为准,撰写时为 2026 年 8 月。

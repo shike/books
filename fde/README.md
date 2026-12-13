@@ -36,8 +36,8 @@ AI 项目的胜负,不在选哪个模型,而在**部署**这个环节。
 
 | 维度 | 数据 |
 |---|---|
-| 章数 | 26 章正文 + 3 个 case study + 1 个综合附录 |
-| 字数 | ~30 万字 |
+| 章数 | 26 章正文 + 1 个综合附录 |
+| 字数 | 约 10 万字 |
 | 篇章结构 | 4 篇:认知 → 侦察 → 推进 → 反挫 |
 
 ---
@@ -61,8 +61,8 @@ FDE 的能力建设 + 6 个垂直行业(医疗/金融/制造/政务/教育/法�
 ## 📑 如何阅读
 
 - **在线阅读**:[目录 SUMMARY](./SUMMARY.md),从第 1 章开始按章阅读
-- **整本下载**:[fde.pdf](./fde.pdf)
-- **深度配套**:[附录汇总](./appendices/00-main.md) 与 3 个行业[案例研究](./appendices/case-studies/case-study-01.md)
+- **整本下载**:[FDE：AI的胜负不在模型.pdf](./FDE：AI的胜负不在模型.pdf)
+- **深度配套**:[附录汇总](./appendices/00-main.md)
 
 书末资源:[关于作者](./promotion/about_author.md) · [工具清单](./promotion/tools.md) · [术语表](./promotion/glossary.md) · [后记](./promotion/epilogue.md)
 

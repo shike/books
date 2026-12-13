@@ -13,7 +13,7 @@
 * [第 9 章｜模型只是零件](chapters/09-模型只是零件.md)
 * [第 10 章｜Prompt 是需求规格书](chapters/10-Prompt 是需求规格书.md)
 * [第 11 章｜RAG：信息的组织比检索更重要](chapters/11-RAG：信息的组织比检索更重要.md)
-* [第 12 章｜Agent：让 AI 可靠，不是让 AI 炫](chapters/12-Agent：让 AI 可靠，不是让 AI.md)
+* [第 12 章｜Agent：让 AI 可靠，不是让 AI 炫](chapters/12-Agent：让 AI 可靠，不是让 AI 炫.md)
 * [第 13 章｜评估集就是产品规格书](chapters/13-评估集就是产品规格书.md)
 * [第 14 章｜成本、延迟、质量：只能挑两个](chapters/14-成本、延迟、质量：只能挑两个.md)
 * [第 15 章｜上线是开始，不是结束](chapters/15-上线是开始，不是结束.md)
