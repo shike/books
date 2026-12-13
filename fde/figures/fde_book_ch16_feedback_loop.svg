@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">反馈闭环：搜集 → 结构化 → 优先级 → 修复 → 验证</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">闭环断了比不搜集更伤人——大多数团队卡在「结构化到修复」：改的不是代码，是 Prompt、检索、数据管道、评估集</text>
+
+  <!-- 五步闭环 -->
+  <g>
+    <g transform="translate(90,150)">
+      <rect width="180" height="150" rx="12" fill="#2B6CB0"/>
+      <text x="90" y="40" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">① 搜集</text>
+      <text x="90" y="68" font-size="13" fill="#DCE9F7" text-anchor="middle">低摩擦＝一步操作</text>
+      <text x="90" y="90" font-size="13" fill="#DCE9F7" text-anchor="middle">回复末尾一个 [✗]</text>
+      <text x="90" y="112" font-size="13" fill="#DCE9F7" text-anchor="middle">不弹窗打五星</text>
+      <text x="90" y="134" font-size="12" fill="#DCE9F7" text-anchor="middle">即时信号＞事后调查</text>
+    </g>
+    <g transform="translate(320,150)">
+      <rect width="180" height="150" rx="12" fill="#2B6CB0"/>
+      <text x="90" y="40" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">② 结构化</text>
+      <text x="90" y="68" font-size="13" fill="#DCE9F7" text-anchor="middle">不是「50 人说不好」</text>
+      <text x="90" y="90" font-size="13" fill="#DCE9F7" text-anchor="middle">场景 × 问题类型</text>
+      <text x="90" y="112" font-size="13" fill="#DCE9F7" text-anchor="middle">× 严重程度</text>
+      <text x="90" y="134" font-size="12" fill="#DCE9F7" text-anchor="middle">每周统计看趋势</text>
+    </g>
+    <g transform="translate(550,150)">
+      <rect width="180" height="150" rx="12" fill="#C05621"/>
+      <text x="90" y="40" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">③ 优先级</text>
+      <text x="90" y="68" font-size="13" fill="#FCEFDD" text-anchor="middle">每周看频率前三</text>
+      <text x="90" y="90" font-size="13" fill="#FCEFDD" text-anchor="middle">逐条标注</text>
+      <text x="90" y="112" font-size="13" fill="#FCEFDD" text-anchor="middle">「是否计划修复」</text>
+      <text x="90" y="134" font-size="12" fill="#FCEFDD" text-anchor="middle">标了不修＝失信</text>
+    </g>
+    <g transform="translate(780,150)">
+      <rect width="180" height="150" rx="12" fill="#2B6CB0"/>
+      <text x="90" y="40" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">④ 修复</text>
+      <text x="90" y="68" font-size="13" fill="#DCE9F7" text-anchor="middle">跨 Prompt／检索／</text>
+      <text x="90" y="90" font-size="13" fill="#DCE9F7" text-anchor="middle">数据管道／评估集</text>
+      <text x="90" y="112" font-size="13" fill="#DCE9F7" text-anchor="middle">协同，不是一行 fix</text>
+      <text x="90" y="134" font-size="12" fill="#DCE9F7" text-anchor="middle">有时绕过＞修复</text>
+    </g>
+    <g transform="translate(1010,150)">
+      <rect width="180" height="150" rx="12" fill="#2F855A"/>
+      <text x="90" y="40" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">⑤ 验证</text>
+      <text x="90" y="68" font-size="13" fill="#D9EDE2" text-anchor="middle">修复后效果验证</text>
+      <text x="90" y="90" font-size="13" fill="#D9EDE2" text-anchor="middle">月度报告发 sponsor</text>
+      <text x="90" y="112" font-size="13" fill="#D9EDE2" text-anchor="middle">不是汇报——</text>
+      <text x="90" y="134" font-size="12" fill="#D9EDE2" text-anchor="middle">是让他知道在改进</text>
+    </g>
+  </g>
+  <!-- 回环 -->
+  <path d="M 1100 316 Q 1100 380 1000 380 L 240 380 Q 180 380 180 316" fill="none" stroke="#5B6B7C" stroke-width="2"/>
+  <polygon points="174,324 180,308 186,324" fill="#5B6B7C"/>
+  <text x="600" y="408" font-size="14" fill="#5B6B7C" text-anchor="middle">验证产生的新反馈回到搜集——闭环不是直线，是循环</text>
+
+  <!-- 三种漂移 -->
+  <text x="80" y="452" font-size="16" font-weight="700" fill="#1F2933">系统会自己变坏——三种漂移，运营就是主动找退化的证据</text>
+  <g font-size="14">
+    <g transform="translate(80,468)">
+      <rect width="330" height="150" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#C53030">数据漂移</text>
+      <text x="20" y="60">生产分布偏离训练分布；</text>
+      <text x="20" y="82">客户学会说「我要投诉」更快</text>
+      <text x="20" y="104">转人工——退换货召回持续降</text>
+      <text x="20" y="130" fill="#5B6B7C" font-size="13">检测：定期比对统计摘要</text>
+    </g>
+    <g transform="translate(435,468)">
+      <rect width="330" height="150" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#C53030">概念漂移</text>
+      <text x="20" y="60">同一输入，正确答案变了：</text>
+      <text x="20" y="82">退货从 7 天改 15 天——上月对</text>
+      <text x="20" y="104">的答案这个月就是错的</text>
+      <text x="20" y="130" fill="#5B6B7C" font-size="13">检测：业务规则变更触发索引更新</text>
+    </g>
+    <g transform="translate(790,468)">
+      <rect width="330" height="150" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#C53030">模型相对退化</text>
+      <text x="20" y="60">模型没变——市面上出了更好的；</text>
+      <text x="20" y="82">用户期待上升，容忍度下降；</text>
+      <text x="20" y="104">不出现在任何数字里</text>
+      <text x="20" y="130" fill="#5B6B7C" font-size="13">检测：每季度同测试集盲测竞品</text>
+    </g>
+  </g>
+</svg>

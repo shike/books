@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">Go/No-Go 决策矩阵</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">数据轴是硬约束，断了没地基；组织轴是软约束，可以建设后再看；技术轴红——No-Go</text>
+
+  <!-- 表头 -->
+  <g font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">
+    <text x="310" y="136">技术轴</text>
+    <text x="520" y="136">数据轴</text>
+    <text x="730" y="136">组织轴</text>
+    <text x="985" y="136">判断</text>
+  </g>
+  <line x1="90" y1="152" x2="1130" y2="152" stroke="#1F2933" stroke-width="2"/>
+
+  <!-- 行 -->
+  <g font-size="30" text-anchor="middle">
+    <rect x="90" y="168" width="1040" height="88" rx="10" fill="#E6F4EC"/>
+    <circle cx="310" cy="212" r="17" fill="#2F855A"/><circle cx="520" cy="212" r="17" fill="#2F855A"/><circle cx="730" cy="212" r="17" fill="#2F855A"/>
+    <text x="985" y="222" font-size="20" font-weight="700" fill="#2F855A">Go</text>
+  </g>
+  <g font-size="30" text-anchor="middle">
+    <rect x="90" y="266" width="1040" height="88" rx="10" fill="#F7FAFC"/>
+    <circle cx="310" cy="310" r="17" fill="#C05621"/><circle cx="520" cy="310" r="17" fill="#2F855A"/><circle cx="730" cy="310" r="17" fill="#2F855A"/>
+    <text x="985" y="320" font-size="20" font-weight="700" fill="#2F855A">Go</text>
+    <text x="330" y="316" font-size="13" fill="#8A4B1D">黄</text><text x="540" y="316" font-size="13" fill="#2F855A">绿</text><text x="750" y="316" font-size="13" fill="#2F855A">绿</text>
+  </g>
+  <text x="180" y="316" font-size="13" fill="#5B6B7C">明确技术风险和缓解措施</text>
+  <g font-size="30" text-anchor="middle">
+    <rect x="90" y="364" width="1040" height="88" rx="10" fill="#FBEAEA"/>
+    <circle cx="310" cy="408" r="17" fill="#2F855A"/><circle cx="520" cy="408" r="17" fill="#C53030"/><circle cx="730" cy="408" r="17" fill="#2F855A"/>
+    <text x="985" y="418" font-size="20" font-weight="700" fill="#C53030">No-Go</text>
+    <text x="330" y="414" font-size="13" fill="#2F855A">绿</text><text x="540" y="414" font-size="13" fill="#C53030">红</text><text x="750" y="414" font-size="13" fill="#2F855A">绿</text>
+  </g>
+  <text x="180" y="414" font-size="13" fill="#8C2F2F">数据轴断了没地基——承认比硬撑好</text>
+  <g font-size="30" text-anchor="middle">
+    <rect x="90" y="462" width="1040" height="88" rx="10" fill="#FCEFDD"/>
+    <circle cx="310" cy="506" r="17" fill="#2F855A"/><circle cx="520" cy="506" r="17" fill="#2F855A"/><circle cx="730" cy="506" r="17" fill="#C53030"/>
+    <text x="985" y="516" font-size="20" font-weight="700" fill="#C05621">不急着 Go</text>
+    <text x="330" y="512" font-size="13" fill="#2F855A">绿</text><text x="540" y="512" font-size="13" fill="#2F855A">绿</text><text x="750" y="512" font-size="13" fill="#C53030">红</text>
+  </g>
+  <text x="180" y="512" font-size="13" fill="#8A4B1D">先建设组织条件——换 sponsor、调定位、找隐藏盟友</text>
+  <g font-size="30" text-anchor="middle">
+    <rect x="90" y="560" width="1040" height="88" rx="10" fill="#FBEAEA"/>
+    <circle cx="310" cy="604" r="17" fill="#C53030"/><text x="520" y="614" font-size="26" fill="#5B6B7C">—</text><text x="730" y="614" font-size="26" fill="#5B6B7C">—</text>
+    <text x="985" y="614" font-size="20" font-weight="700" fill="#C53030">No-Go</text>
+  </g>
+  <text x="180" y="610" font-size="13" fill="#8C2F2F">技术轴红，其他不用看</text>
+
+  <!-- 说不 -->
+  <rect x="1150" y="168" width="0" height="0" fill="none"/>
+</svg>

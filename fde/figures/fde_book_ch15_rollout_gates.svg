@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">渐进式上线：五道闸门</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">上线不是时间点，是过程——达不到通过标准不进下一阶段；用户不是 QA</text>
+
+  <!-- 主链五阶段 -->
+  <g>
+    <g transform="translate(70,140)">
+      <rect width="190" height="180" rx="12" fill="#2B6CB0"/>
+      <text x="95" y="38" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">① 内部测试</text>
+      <text x="95" y="60" font-size="12" fill="#DCE9F7" text-anchor="middle">全量前至少一周</text>
+      <text x="95" y="92" font-size="13" fill="#FFFFFF" text-anchor="middle">客户真实环境里跑</text>
+      <text x="95" y="114" font-size="13" fill="#DCE9F7" text-anchor="middle">覆盖完整工作日</text>
+      <text x="95" y="134" font-size="13" fill="#DCE9F7" text-anchor="middle">＋一个非工作日</text>
+      <text x="95" y="162" font-size="12" fill="#DCE9F7" text-anchor="middle">使用者：团队＋对接人</text>
+    </g>
+    <g transform="translate(290,140)">
+      <rect width="190" height="180" rx="12" fill="#4A9E6F"/>
+      <text x="95" y="38" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">② 影子模式</text>
+      <text x="95" y="60" font-size="12" fill="#DFF0E6" text-anchor="middle">条件允许时</text>
+      <text x="95" y="92" font-size="13" fill="#FFFFFF" text-anchor="middle">真实流量中运行</text>
+      <text x="95" y="114" font-size="13" fill="#DFF0E6" text-anchor="middle">输出不展示</text>
+      <text x="95" y="134" font-size="13" fill="#DFF0E6" text-anchor="middle">只记录对比</text>
+      <text x="95" y="162" font-size="12" fill="#DFF0E6" text-anchor="middle">问题零用户代价</text>
+    </g>
+    <g transform="translate(510,140)">
+      <rect width="190" height="180" rx="12" fill="#C05621"/>
+      <text x="95" y="38" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">③ 灰度 1–5%</text>
+      <text x="95" y="60" font-size="12" fill="#FCEFDD" text-anchor="middle">不是随机——选人</text>
+      <text x="95" y="92" font-size="13" fill="#FFFFFF" text-anchor="middle">内部员工·友好客户</text>
+      <text x="95" y="114" font-size="13" fill="#FCEFDD" text-anchor="middle">「出问题不骂太狠」</text>
+      <text x="95" y="134" font-size="13" fill="#FCEFDD" text-anchor="middle">的人先开放</text>
+      <text x="95" y="162" font-size="12" fill="#FCEFDD" text-anchor="middle">全量前最后一道信号</text>
+    </g>
+    <g transform="translate(730,140)">
+      <rect width="190" height="180" rx="12" fill="#B7791F"/>
+      <text x="95" y="38" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">④ 中等 20–50%</text>
+      <text x="95" y="60" font-size="12" fill="#FCEFDD" text-anchor="middle">观察核心指标</text>
+      <text x="95" y="92" font-size="13" fill="#FFFFFF" text-anchor="middle">延迟·错误率·满意度</text>
+      <text x="95" y="114" font-size="13" fill="#FCEFDD" text-anchor="middle">转人工率</text>
+      <text x="95" y="134" font-size="13" fill="#FCEFDD" text-anchor="middle">劣化超阈值</text>
+      <text x="95" y="162" font-size="12" fill="#FCEFDD" text-anchor="middle">自动或手动回滚</text>
+    </g>
+    <g transform="translate(950,140)">
+      <rect width="190" height="180" rx="12" fill="#2F855A"/>
+      <text x="95" y="38" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">⑤ 全量</text>
+      <text x="95" y="60" font-size="12" fill="#D9EDE2" text-anchor="middle">不代表结束</text>
+      <text x="95" y="92" font-size="13" fill="#FFFFFF" text-anchor="middle">第一周每天盯监控</text>
+      <text x="95" y="114" font-size="13" fill="#D9EDE2" text-anchor="middle">第一个月每周</text>
+      <text x="95" y="134" font-size="13" fill="#D9EDE2" text-anchor="middle">写运行报告</text>
+      <text x="95" y="162" font-size="12" fill="#D9EDE2" text-anchor="middle">部署 10 分钟≠稳定</text>
+    </g>
+  </g>
+
+  <!-- 闸门 -->
+  <g font-size="12" fill="#8C2F2F" text-anchor="middle">
+    <polygon points="272,104 282,86 292,104" fill="#1F2933"/>
+    <rect x="243" y="336" width="90" height="56" rx="8" fill="#FFFFFF" stroke="#C53030" stroke-width="1.5"/>
+    <text x="288" y="358" font-weight="600" fill="#C53030">闸</text><text x="288" y="376" font-size="11" fill="#5B6B7C">环境真实可用</text>
+    <polygon points="492,104 502,86 512,104" fill="#1F2933"/>
+    <rect x="463" y="336" width="90" height="56" rx="8" fill="#FFFFFF" stroke="#C53030" stroke-width="1.5"/>
+    <text x="508" y="358" font-weight="600" fill="#C53030">闸</text><text x="508" y="376" font-size="11" fill="#5B6B7C">准确率＞85%</text>
+    <polygon points="712,104 722,86 732,104" fill="#1F2933"/>
+    <rect x="683" y="336" width="90" height="56" rx="8" fill="#FFFFFF" stroke="#C53030" stroke-width="1.5"/>
+    <text x="728" y="358" font-weight="600" fill="#C53030">闸</text><text x="728" y="376" font-size="11" fill="#5B6B7C">转人工率不涨</text>
+    <polygon points="932,104 942,86 952,104" fill="#1F2933"/>
+    <rect x="903" y="336" width="90" height="56" rx="8" fill="#FFFFFF" stroke="#C53030" stroke-width="1.5"/>
+    <text x="948" y="358" font-weight="600" fill="#C53030">闸</text><text x="948" y="376" font-size="11" fill="#5B6B7C">延迟 P95＜阈值</text>
+  </g>
+  <text x="600" y="428" font-size="14" fill="#5B6B7C" text-anchor="middle">内测阶段不达标就在那阶段修到达标——不带着已知问题去灰度</text>
+
+  <!-- 案例 A 剧本 -->
+  <rect x="70" y="450" width="1070" height="190" rx="12" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+  <text x="94" y="482" font-size="16" font-weight="700" fill="#1F2933">案例 A 的上线剧本（案例 B 用邀请制：5 人→口口相传到 12 人）</text>
+  <g font-size="14" fill="#1F2933">
+    <text x="94" y="512">内测 前2周：陈柏宇＋老周＋2 客服主管 → 影子 1 周：全量不展示，标准＞85%，实测 83%——修两天再过</text>
+    <text x="94" y="540">灰度5% 周一：早班时段，转人工率不涨 ✅ → 灰度30% 周三：全天，延迟＜3s ❌ CRM 连接池打满——修后重过</text>
+    <text x="94" y="568">全量 周五：全天 ✅（02:42 曾告警：CRM 调用量 20 倍——AI 降级＋DBA 改连接池，01:30 恢复）</text>
+    <text x="94" y="604" font-size="14" font-weight="600" fill="#2F855A">影子模式那一周抓住了七个致命但无声的问题——全部在用户不知情时修好</text>
+  </g>
+</svg>

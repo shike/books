@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">评估集＝AI 系统的需求文档</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">不是描述什么叫好——是给出例子「这就是好」「这就是不好」；镜子歪了，看到的一切都歪</text>
+
+  <!-- 四维权重条 -->
+  <text x="80" y="132" font-size="16" font-weight="700" fill="#1F2933">多维评判（客服回复的四个维度，权重来自 200 条真实对话）</text>
+  <g font-size="14">
+    <rect x="80" y="148" width="416" height="46" rx="6" fill="#2B6CB0"/>
+    <text x="100" y="177" fill="#FFFFFF" font-weight="600">准确性 40%</text>
+    <rect x="500" y="148" width="260" height="46" rx="6" fill="#4A9E6F"/>
+    <text x="516" y="177" fill="#FFFFFF" font-weight="600">简洁性 25%</text>
+    <rect x="764" y="148" width="208" height="46" rx="6" fill="#C05621"/>
+    <text x="780" y="177" fill="#FFFFFF" font-weight="600">可操作性 20%</text>
+    <rect x="976" y="148" width="156" height="46" rx="6" fill="#9DB2C6"/>
+    <text x="990" y="177" fill="#FFFFFF" font-weight="600">语气 15%</text>
+  </g>
+  <text x="80" y="218" font-size="13" fill="#5B6B7C">一个回复可以准确性满分但可操作性零分——客户看完不知道下一步做什么；多维才知道优化方向、牺牲了什么、值不值</text>
+
+  <!-- 三条硬标准 -->
+  <g font-size="14">
+    <g transform="translate(80,240)">
+      <rect width="330" height="120" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#2B6CB0">来源是真实数据</text>
+      <text x="20" y="62">自己编 50 条＝离线 94%、</text>
+      <text x="20" y="84">上线 78%；</text>
+      <text x="20" y="106">每天从生产日志随机抽 20 条</text>
+    </g>
+    <g transform="translate(435,240)">
+      <rect width="330" height="120" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#2B6CB0">覆盖多层评判维度</text>
+      <text x="20" y="62">只有综合分数＝不知道</text>
+      <text x="20" y="84">那 6% 错误分布在哪；</text>
+      <text x="20" y="106">每个维度独立测试集</text>
+    </g>
+    <g transform="translate(790,240)">
+      <rect width="330" height="120" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#C53030">持续更新</text>
+      <text x="20" y="62">死评估集比没评估集更危险</text>
+      <text x="20" y="84">业务变更当天更新用例；</text>
+      <text x="20" y="106">每月核对评估集与生产分布</text>
+    </g>
+  </g>
+
+  <!-- 评估节奏 -->
+  <text x="80" y="404" font-size="16" font-weight="700" fill="#1F2933">评估是每天的事，不是验收时的考试</text>
+  <g>
+    <rect x="80" y="420" width="240" height="120" rx="10" fill="#E8F0FB"/>
+    <text x="200" y="452" font-size="16" font-weight="700" fill="#2B6CB0" text-anchor="middle">每次改 Prompt</text>
+    <text x="200" y="480" font-size="14" fill="#1F2933" text-anchor="middle">评估集跑一遍</text>
+    <text x="200" y="504" font-size="13" fill="#5B6B7C" text-anchor="middle">确认已知 case 无退化</text>
+    <rect x="350" y="420" width="240" height="120" rx="10" fill="#E8F0FB"/>
+    <text x="470" y="452" font-size="16" font-weight="700" fill="#2B6CB0" text-anchor="middle">每天</text>
+    <text x="470" y="480" font-size="14" fill="#1F2933" text-anchor="middle">LLM-as-Judge 跑 1000 条</text>
+    <text x="470" y="504" font-size="13" fill="#5B6B7C" text-anchor="middle">给排名不给绝对分数</text>
+    <rect x="620" y="420" width="240" height="120" rx="10" fill="#E8F0FB"/>
+    <text x="740" y="452" font-size="16" font-weight="700" fill="#2B6CB0" text-anchor="middle">每周</text>
+    <text x="740" y="480" font-size="14" fill="#1F2933" text-anchor="middle">人工抽评 50–100 条</text>
+    <text x="740" y="504" font-size="13" fill="#5B6B7C" text-anchor="middle">校准 Judge＋更新评估集</text>
+    <rect x="890" y="420" width="230" height="120" rx="10" fill="#E8F0FB"/>
+    <text x="1005" y="452" font-size="16" font-weight="700" fill="#2B6CB0" text-anchor="middle">每月</text>
+    <text x="1005" y="480" font-size="14" fill="#1F2933" text-anchor="middle">全维度评估报告</text>
+    <text x="1005" y="504" font-size="13" fill="#5B6B7C" text-anchor="middle">看趋势·找新失败模式</text>
+  </g>
+
+  <!-- Judge 陷阱 -->
+  <rect x="80" y="566" width="1040" height="76" rx="10" fill="#FBEAEA"/>
+  <text x="600" y="594" font-size="15" font-weight="700" fill="#C53030" text-anchor="middle">LLM-as-Judge 的三个致命偏差：位置偏差（偏好第一个）· 长度偏差（偏好更长）· 自评偏差（给自己打高分）</text>
+  <text x="600" y="620" font-size="14" fill="#1F2933" text-anchor="middle">对策：交换位置跑两遍 · 评判标准写明「简洁是优势」· 永远用不同家族的模型互评——风格维度只留人工</text>
+</svg>

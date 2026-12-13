@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">制造 AI：会议室 demo 与产线现实之间的四道沟</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">敌人不是算法精度——是「物理条件不断变化的前提下，精度还能保持」</text>
+
+  <!-- 四道沟 -->
+  <g font-size="14">
+    <g transform="translate(80,110)">
+      <rect width="255" height="150" rx="10" fill="#FBEAEA"/>
+      <text x="128" y="34" font-size="16" font-weight="700" fill="#C53030" text-anchor="middle">光照</text>
+      <text x="128" y="62" text-anchor="middle">会议室：LED 均匀光</text>
+      <text x="128" y="84" text-anchor="middle">产线：老化日光灯在闪，</text>
+      <text x="128" y="106" text-anchor="middle">下午斜射阳光持续变化，</text>
+      <text x="128" y="128" text-anchor="middle">同产品上下午亮度差一倍</text>
+    </g>
+    <g transform="translate(355,110)">
+      <rect width="255" height="150" rx="10" fill="#FBEAEA"/>
+      <text x="128" y="34" font-size="16" font-weight="700" fill="#C53030" text-anchor="middle">振动</text>
+      <text x="128" y="62" text-anchor="middle">开合模每 30 秒振一次，</text>
+      <text x="128" y="84" text-anchor="middle">相机与检测面持续微偏移；</text>
+      <text x="128" y="106" text-anchor="middle">会议室桌子上没有这回事</text>
+      <text x="128" y="128" text-anchor="middle"> </text>
+    </g>
+    <g transform="translate(630,110)">
+      <rect width="255" height="150" rx="10" fill="#FBEAEA"/>
+      <text x="128" y="34" font-size="16" font-weight="700" fill="#C53030" text-anchor="middle">节拍</text>
+      <text x="128" y="62" text-anchor="middle">产线 18 秒出一个件，</text>
+      <text x="128" y="84" text-anchor="middle">推理必须 ≤2 秒否则</text>
+      <text x="128" y="106" text-anchor="middle">整线节拍被拖慢；</text>
+      <text x="128" y="128" text-anchor="middle">demo 是一个一个摆着拍的</text>
+    </g>
+    <g transform="translate(905,110)">
+      <rect width="255" height="150" rx="10" fill="#FBEAEA"/>
+      <text x="128" y="34" font-size="16" font-weight="700" fill="#C53030" text-anchor="middle">产品多样性</text>
+      <text x="128" y="62" text-anchor="middle">上午黑色光面面板，</text>
+      <text x="128" y="84" text-anchor="middle">下午米色纹理饰条；</text>
+      <text x="128" y="106" text-anchor="middle">demo 只测了效果最好</text>
+      <text x="128" y="128" text-anchor="middle">的那一种</text>
+    </g>
+  </g>
+
+  <!-- 老设备困局 -->
+  <rect x="80" y="280" width="1080" height="100" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+  <text x="100" y="310" font-size="15" font-weight="700" fill="#1F2933">老设备困局：西门子 2008 PROFIBUS 找一个月网关｜三菱私有协议两个月后放弃改用摄像头 OCR 读屏｜五品牌五套适配器</text>
+  <text x="100" y="336" font-size="14" fill="#5B6B7C">「在制造业做 AI，80% 的时间和 AI 没有关系——80% 在跟设备通讯协议、数据格式、网络策略打架。」PoC 用的 CSV＝数据被人挖好了的假象</text>
+  <text x="100" y="362" font-size="14" fill="#C05621" font-weight="600">从设备取数据的时间和成本，可能是整个 AI 模块的 3–5 倍</text>
+
+  <!-- 缺陷-原因映射表 -->
+  <text x="80" y="404" font-size="15" font-weight="700" fill="#1F2933">先和工艺工程师画「缺陷-原因映射表」——物理规律是已知的，AI 该做什么不该做什么，表说了算</text>
+  <g font-size="13" fill="#1F2933">
+    <rect x="80" y="416" width="255" height="56" rx="8" fill="#E6F4EC"/><text x="207" y="440" text-anchor="middle" font-weight="600">缩水</text><text x="207" y="460" text-anchor="middle">视觉可检＋保压曲线辅助</text>
+    <rect x="347" y="416" width="255" height="56" rx="8" fill="#E6F4EC"/><text x="474" y="440" text-anchor="middle" font-weight="600">毛刺</text><text x="474" y="460" text-anchor="middle">视觉可检＋锁模力辅助</text>
+    <rect x="614" y="416" width="255" height="56" rx="8" fill="#E6F4EC"/><text x="741" y="440" text-anchor="middle" font-weight="600">色差</text><text x="741" y="460" text-anchor="middle">视觉可检（原料批次）</text>
+    <rect x="881" y="416" width="279" height="56" rx="8" fill="#FBEAEA" stroke="#C53030" stroke-width="1.5"/><text x="1020" y="440" text-anchor="middle" font-weight="600" fill="#C53030">内部气泡</text><text x="1020" y="460" text-anchor="middle">表面看不出——视觉不该覆盖</text>
+  </g>
+
+  <!-- 四个月渐进 -->
+  <text x="80" y="514" font-size="15" font-weight="700" fill="#1F2933">四个月渐进＝建立人机信任（灰度发布在产线上不存在——停一小时就是几百件产量）</text>
+  <g font-size="13">
+    <rect x="80" y="528" width="255" height="70" rx="8" fill="#E8F0FB"/><text x="207" y="554" text-anchor="middle" font-weight="600">第 1 月 离线验证</text><text x="207" y="576" text-anchor="middle">AI 跑存量图，对比质检员</text>
+    <rect x="347" y="528" width="255" height="70" rx="8" fill="#DCE9F7"/><text x="474" y="554" text-anchor="middle" font-weight="600">第 2 月 并线运行</text><text x="474" y="576" text-anchor="middle">只显示不影响分拣</text>
+    <rect x="614" y="528" width="255" height="70" rx="8" fill="#B9CFEA"/><text x="741" y="554" text-anchor="middle" font-weight="600">第 3 月 AI 预筛＋人确认</text><text x="741" y="576" text-anchor="middle">质检员只看不放心的</text>
+    <rect x="881" y="528" width="279" height="70" rx="8" fill="#2F855A"/><text x="1020" y="554" text-anchor="middle" font-weight="700" fill="#FFFFFF">第 4 月 全量</text><text x="1020" y="576" text-anchor="middle" fill="#D9EDE2">质检员＝抽检＋兜底</text>
+  </g>
+
+  <!-- 反面案例 -->
+  <rect x="80" y="616" width="1080" height="44" rx="10" fill="#FBEAEA"/>
+  <text x="620" y="644" font-size="14" fill="#8C2F2F" text-anchor="middle">反面案例：实验室通过→产线停机 2 小时全量上→误报 18%→复检区堆积→关停。三个月后想再上，产线主管：「不要在我这条线上试。」</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">政务 AI：决策链不是链，是一张网</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">最大风险不是「做不出来」——是「做出来了没人用」；每个节点都有独立 KPI 和一票「消极否决」权</text>
+
+  <!-- 左：商业短链 -->
+  <text x="80" y="126" font-size="15" font-weight="700" fill="#2F855A">商业 AI：三个决策节点</text>
+  <g font-size="14">
+    <rect x="80" y="140" width="150" height="56" rx="10" fill="#2F855A"/><text x="155" y="174" text-anchor="middle" fill="#FFFFFF">CTO</text>
+    <polygon points="236,162 252,168 236,175" fill="#5B6B7C"/>
+    <rect x="256" y="140" width="150" height="56" rx="10" fill="#2F855A"/><text x="331" y="174" text-anchor="middle" fill="#FFFFFF">CFO 批预算</text>
+    <polygon points="412,162 428,168 412,175" fill="#5B6B7C"/>
+    <rect x="432" y="140" width="150" height="56" rx="10" fill="#2F855A"/><text x="507" y="174" text-anchor="middle" fill="#FFFFFF">团队执行</text>
+  </g>
+
+  <!-- 右：政务网 -->
+  <text x="700" y="126" font-size="15" font-weight="700" fill="#C53030">政务 AI：每个节点都有一票消极否决</text>
+  <g font-size="14" fill="#1F2933">
+    <rect x="700" y="140" width="180" height="52" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/><text x="790" y="172" text-anchor="middle">信息中心立项</text>
+    <rect x="920" y="140" width="180" height="52" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/><text x="1010" y="172" text-anchor="middle">大数据局审核</text>
+    <rect x="700" y="212" width="180" height="52" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/><text x="790" y="244" text-anchor="middle">财政局预算审批</text>
+    <rect x="920" y="212" width="180" height="52" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/><text x="1010" y="244" text-anchor="middle">采购中心招标</text>
+    <rect x="700" y="284" width="180" height="52" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/><text x="790" y="316" text-anchor="middle">政务办部署同意</text>
+    <rect x="920" y="284" width="180" height="52" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/><text x="1010" y="316" text-anchor="middle">窗口单位配合</text>
+    <rect x="700" y="356" width="180" height="52" rx="10" fill="#FCEFDD" stroke="#C05621" stroke-width="1.5"/><text x="790" y="388" text-anchor="middle">志愿者用不用</text>
+    <rect x="920" y="356" width="180" height="52" rx="10" fill="#FCEFDD" stroke="#C05621" stroke-width="1.5"/><text x="1010" y="388" text-anchor="middle">市民实际使用</text>
+  </g>
+  <g stroke="#C9D4DF" stroke-width="1.5">
+    <line x1="790" y1="192" x2="790" y2="212"/><line x1="880" y1="166" x2="920" y2="166"/>
+    <line x1="880" y1="238" x2="920" y2="238"/><line x1="880" y1="310" x2="920" y2="310"/>
+    <line x1="880" y1="382" x2="920" y2="382"/><line x1="790" y1="264" x2="790" y2="284"/>
+  </g>
+  <text x="855" y="430" font-size="13" fill="#5B6B7C" text-anchor="middle">「需要再研究一下」＝消极否决</text>
+
+  <!-- 案例：AI 导办 vs 志愿者阿姨 -->
+  <rect x="80" y="180" width="560" height="250" rx="12" fill="#FBEAEA"/>
+  <text x="100" y="212" font-size="16" font-weight="700" fill="#C53030">全量覆盖三个月，使用率不到 5%</text>
+  <text x="100" y="240" font-size="14" fill="#1F2933">真正的对手不是人工窗口——是 12 个志愿者阿姨：</text>
+  <text x="100" y="264" font-size="14" fill="#1F2933">「机器说话一板一眼。群众说『我要过户』，机器问</text>
+  <text x="100" y="286" font-size="14" fill="#1F2933">『不动产证编号是多少』——群众就急了。我直接问</text>
+  <text x="100" y="308" font-size="14" fill="#1F2933">『证带了吗身份证带了吗』，二十秒搞完。」</text>
+  <text x="100" y="340" font-size="14" fill="#1F2933">考核是「满意度」和「办事效率」——没有「AI 使用率」；</text>
+  <text x="100" y="366" font-size="14" fill="#1F2933">意图识别 89%、窗口匹配 92%——技术没问题，</text>
+  <text x="100" y="392" font-size="14" fill="#8C2F2F" font-weight="600">唯一需要它的是「汇报材料里要有一行 AI」的人</text>
+  <text x="100" y="418" font-size="13" fill="#5B6B7C">解法：AI 当志愿者的手持辅助，不当替代——意图识别＋材料清单＋路径</text>
+
+  <!-- 人工覆盖机制 -->
+  <g font-size="14">
+    <g transform="translate(80,460)">
+      <rect width="560" height="180" rx="12" fill="#FBEAEA"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#C53030">反面教材：12345 派单「改不了」三个字是致命的</text>
+      <text x="20" y="62">养鸡投诉派给城管——其实是街道办的事；</text>
+      <text x="20" y="88">系统里没法改，工单挂五天没人处理，</text>
+      <text x="20" y="114">投诉人打回来骂「你们不是说 AI 很聪明吗」；</text>
+      <text x="20" y="140">基层绕过它——私人微信、纸质工单</text>
+      <text x="20" y="166" font-weight="600" fill="#8C2F2F">不给人工修改权的 AI 系统，在政务等于自我了断</text>
+    </g>
+    <g transform="translate(680,460)">
+      <rect width="450" height="180" rx="12" fill="#E6F4EC"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#2F855A">成功路径：派单准确率 70%→88%</text>
+      <text x="20" y="62">跟话务员坐班——挖到一本手写疑难手册；</text>
+      <text x="20" y="88">手册＋两年派单数据 → 结构化规则库（不是 AI）；</text>
+      <text x="20" y="114">AI 定位「派单建议」：推荐部门＋置信度，</text>
+      <text x="20" y="140">话务员一键发送或手动改——修改记录自动反哺</text>
+      <text x="20" y="166" font-size="13" fill="#2F855A">和「共享 Excel 变知识库」一模一样的逻辑</text>
+    </g>
+  </g>
+</svg>

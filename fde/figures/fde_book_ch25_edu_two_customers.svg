@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">教育 AI：使用者和决策者是两群人</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">校长要「数字化标杆」，老师要「减掉不想做的活＋不破坏教学连接」——交集没有你以为的大</text>
+
+  <!-- 两群人 -->
+  <g font-size="14">
+    <g transform="translate(80,110)">
+      <rect width="500" height="170" rx="12" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#2B6CB0">决策的人：校长 / 信息中心</text>
+      <text x="20" y="62">要「教学改革的里程碑」「数字化成果」；</text>
+      <text x="20" y="88">批预算、宣布上线、看使用率报表——</text>
+      <text x="20" y="114">但采购的动机不等于使用的理由</text>
+      <text x="20" y="146" fill="#5B6B7C" font-size="13">上线三个月：教师账号周活跃率 12%</text>
+    </g>
+    <g transform="translate(620,110)">
+      <rect width="520" height="170" rx="12" fill="#FBEAEA"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#C53030">使用的人：张老师（教研组长＝真正的 key）</text>
+      <text x="20" y="62">「AI 评语太泛——『结构清晰、论证有力』，</text>
+      <text x="20" y="88">学生扫一眼就关，跟没说一样」；</text>
+      <text x="20" y="114">她 20 分钟的评语是写给「这个学生」的——</text>
+      <text x="20" y="140">那是她和学生之间的连接，不是繁重的工作</text>
+    </g>
+  </g>
+
+  <!-- 错位矩阵 -->
+  <text x="80" y="322" font-size="16" font-weight="700" fill="#1F2933">错位在哪：AI 替老师做了她想做的，没做好她不想做的</text>
+  <g font-size="14">
+    <rect x="80" y="338" width="510" height="60" rx="8" fill="#FBEAEA"/>
+    <text x="100" y="362" font-weight="600" fill="#C53030">老师想自己做的（被 AI 抢了）：</text>
+    <text x="100" y="384">个性化评语 · 写作逻辑分析 · 鼓励学生＝教学连接</text>
+    <rect x="80" y="408" width="510" height="60" rx="8" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="100" y="432" font-weight="600" fill="#5B6B7C">老师不想做的（AI 没做好）：</text>
+    <text x="100" y="454">改错别字 · 检查病句 · 标点纠错</text>
+    <rect x="620" y="338" width="520" height="130" rx="8" fill="#E6F4EC"/>
+    <text x="640" y="362" font-weight="600" fill="#2F855A">重新定位（推演方案）：</text>
+    <text x="640" y="388">AI 标错别字病句（干老师不想干的）· 统计全班共性</text>
+    <text x="640" y="410">问题（给备课当数据）· 上次作文对比（进步可视化）</text>
+    <text x="640" y="432">个性化评语＝老师专属，不动；效果指标＝「省了几分钟」</text>
+    <text x="640" y="454">不是「使用率」；先让张老师用三个班，教研会她自己讲</text>
+  </g>
+
+  <!-- 统计 vs 归因 -->
+  <text x="80" y="510" font-size="16" font-weight="700" fill="#1F2933">自适应学习的困局：两种诊断逻辑根本不同——不换视角永远推不动</text>
+  <g font-size="14">
+    <g transform="translate(80,526)">
+      <rect width="520" height="120" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#5B6B7C">AI 的诊断：统计相关性（机器视角）</text>
+      <text x="20" y="62">「这个学生二次函数薄弱」＝二次函数题正确率低；</text>
+      <text x="20" y="88">李老师：「他不是二次函数不懂——是配方法那步</text>
+      <text x="20" y="110">代数式变形不会。系统看不到这一点。」</text>
+    </g>
+    <g transform="translate(620,526)">
+      <rect width="520" height="120" rx="10" fill="#E8F0FB"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#2B6CB0">老师的诊断：因果归因（教育者视角）</text>
+      <text x="20" y="62">升级方向：从「知识点正确率」到「错误类型分析」——</text>
+      <text x="20" y="88">「错误集中在配方法一步，类型是符号运算错误」；</text>
+      <text x="20" y="110">更接近老师思维，才可能被验证和采纳</text>
+    </g>
+  </g>
+</svg>

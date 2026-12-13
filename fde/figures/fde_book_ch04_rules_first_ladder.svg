@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">规则先行：一条从左到右的升级阶梯</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">规则能覆盖用规则。规则不够用检索。检索不够用 LLM。LLM 不够用微调。微调不够再考虑训练。</text>
+
+  <!-- 五级阶梯 -->
+  <g>
+    <rect x="80"  y="440" width="180" height="150" rx="10" fill="#2F855A"/>
+    <text x="170" y="482" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">规则</text>
+    <text x="170" y="508" font-size="13" fill="#D9EDE2" text-anchor="middle">关键词·映射表</text>
+    <text x="170" y="528" font-size="13" fill="#D9EDE2" text-anchor="middle">零推理成本·确定性</text>
+    <text x="170" y="560" font-size="13" fill="#FFFFFF" text-anchor="middle">首选</text>
+
+    <rect x="280" y="380" width="180" height="210" rx="10" fill="#4A9E6F"/>
+    <text x="370" y="422" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">检索</text>
+    <text x="370" y="448" font-size="13" fill="#DFF0E6" text-anchor="middle">ES·关键词＋语义</text>
+    <text x="370" y="468" font-size="13" fill="#DFF0E6" text-anchor="middle">「找到」优于「生成」</text>
+    <text x="370" y="500" font-size="13" fill="#FFFFFF" text-anchor="middle">物流轨迹直接展示</text>
+
+    <rect x="480" y="320" width="180" height="270" rx="10" fill="#2B6CB0"/>
+    <text x="570" y="362" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">LLM</text>
+    <text x="570" y="388" font-size="13" fill="#DCE9F7" text-anchor="middle">Prompt·RAG·API</text>
+    <text x="570" y="408" font-size="13" fill="#DCE9F7" text-anchor="middle">处理开放域·复杂对话</text>
+    <text x="570" y="440" font-size="13" fill="#FFFFFF" text-anchor="middle">退换货复杂对话</text>
+
+    <rect x="680" y="260" width="180" height="330" rx="10" fill="#C05621"/>
+    <text x="770" y="302" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">微调</text>
+    <text x="770" y="328" font-size="13" fill="#FCEFDD" text-anchor="middle">标注＋训练＋部署</text>
+    <text x="770" y="348" font-size="13" fill="#FCEFDD" text-anchor="middle">每次业务变更重训</text>
+    <text x="770" y="380" font-size="13" fill="#FFFFFF" text-anchor="middle">需 ≥500 条高质量样本</text>
+
+    <rect x="880" y="200" width="180" height="390" rx="10" fill="#C53030"/>
+    <text x="970" y="242" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">从零训练</text>
+    <text x="970" y="268" font-size="13" fill="#F6D9D9" text-anchor="middle">几乎不适合</text>
+    <text x="970" y="288" font-size="13" fill="#F6D9D9" text-anchor="middle">任何 FDE 项目</text>
+    <text x="970" y="320" font-size="13" fill="#FFFFFF" text-anchor="middle">除非要重新定义</text>
+    <text x="970" y="340" font-size="13" fill="#FFFFFF" text-anchor="middle">语言模型本身</text>
+  </g>
+
+  <!-- 递增箭头 -->
+  <line x1="90" y1="176" x2="1080" y2="176" stroke="#5B6B7C" stroke-width="2"/>
+  <polygon points="1080,170 1096,176 1080,182" fill="#5B6B7C"/>
+  <g font-size="14" fill="#5B6B7C" text-anchor="middle">
+    <text x="300" y="166">成本递增 →</text>
+    <text x="560" y="166">复杂度递增 →</text>
+    <text x="840" y="166">维护负担递增 →</text>
+  </g>
+
+  <!-- 升级条件 -->
+  <rect x="90" y="612" width="1030" height="44" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+  <text x="605" y="640" font-size="15" font-weight="600" fill="#1F2933" text-anchor="middle">从最便宜的方案开始，只在确信便宜方案不够用时才升级——每个升级决定需要一个具体的、可验证的理由</text>
+
+  <!-- 案例 -->
+  <g font-size="14" fill="#1F2933">
+    <rect x="90" y="230" width="1030" height="60" rx="10" fill="#E6F4EC"/>
+    <text x="112" y="256" font-weight="600" fill="#2F855A">电商商品分类：BERT 精调 87% vs 实习生几百行规则 91%</text>
+    <text x="112" y="278" fill="#5B6B7C">Top 200 类目覆盖 92% 商品——极度集中的长尾，规则覆盖头部就够，模型没有上线</text>
+  </g>
+</svg>

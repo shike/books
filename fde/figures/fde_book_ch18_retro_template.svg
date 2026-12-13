@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">复盘报告结构模板</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">复盘目的不是追责——是让同样的故障不可能再次发生；新人看完应能完整理解当时为什么那样做</text>
+
+  <!-- 左：结构 -->
+  <g font-size="14">
+    <g transform="translate(80,120)">
+      <rect width="520" height="96" rx="10" fill="#2B6CB0"/>
+      <text x="20" y="32" font-size="16" font-weight="700" fill="#FFFFFF">时间线——精确到分钟，不是段落描述</text>
+      <text x="20" y="58" fill="#DCE9F7">02:14 变更执行 → 02:15 告警 → 02:17 On-Call 确认</text>
+      <text x="20" y="80" fill="#DCE9F7">→ 02:23 根因确认 → 02:32 回滚 → 02:45 全量恢复</text>
+    </g>
+    <g transform="translate(80,232)">
+      <rect width="520" height="80" rx="10" fill="#4A9E6F"/>
+      <text x="20" y="32" font-size="16" font-weight="700" fill="#FFFFFF">影响分析——不只「影响多少用户」</text>
+      <text x="20" y="58" fill="#DFF0E6">范围·时长·体验（等待 15 分钟）·投诉挂断数·次生影响</text>
+    </g>
+    <g transform="translate(80,328)">
+      <rect width="520" height="110" rx="10" fill="#C05621"/>
+      <text x="20" y="32" font-size="16" font-weight="700" fill="#FFFFFF">根因分析——五个为什么，不停在「人为失误」</text>
+      <text x="20" y="58" fill="#FCEFDD">AI 挂→库连不上→变更阻断路由→执行人不知道依赖</text>
+      <text x="20" y="80" fill="#FCEFDD">→没有依赖清单→上线时没要求维护这份清单</text>
+      <text x="20" y="100" fill="#FCEFDD">人为失误是常态；问系统为什么允许它造成后果</text>
+    </g>
+    <g transform="translate(80,454)">
+      <rect width="520" height="86" rx="10" fill="#2B6CB0"/>
+      <text x="20" y="32" font-size="16" font-weight="700" fill="#FFFFFF">决策回顾——标注当时的信息条件</text>
+      <text x="20" y="58" fill="#DCE9F7">「02:23 决策回滚。依据：回滚可逆。信息缺口：</text>
+      <text x="20" y="78" fill="#DCE9F7">当时不知还有多少服务受影响」——训练后来人的直觉</text>
+    </g>
+    <g transform="translate(80,556)">
+      <rect width="520" height="96" rx="10" fill="#C53030"/>
+      <text x="20" y="32" font-size="16" font-weight="700" fill="#FFFFFF">行动项——负责人一个人·DDL·验证方式</text>
+      <text x="20" y="58" fill="#F6D9D9">删掉所有「下次注意」「加强沟通」「提高意识」；</text>
+      <text x="20" y="80" fill="#F6D9D9">写「告警规则新增：连接超时＞30 秒触发 P1」</text>
+    </g>
+  </g>
+
+  <!-- 右：坏例与转化 -->
+  <g font-size="14">
+    <g transform="translate(650,120)">
+      <rect width="490" height="150" rx="10" fill="#FBEAEA"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#C53030">这些不是防护措施</text>
+      <text x="20" y="62">「下次注意」＝依赖人的记忆和注意力——</text>
+      <text x="20" y="84">已知最不可靠的工程材料</text>
+      <text x="20" y="106">「加一道审批」＝增加流程和时间，</text>
+      <text x="20" y="128">判断质量没提高</text>
+    </g>
+    <g transform="translate(650,286)">
+      <rect width="490" height="180" rx="10" fill="#E6F4EC"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#2F855A">真正的防护＝改变系统，让人不可能做错</text>
+      <text x="20" y="62">网络变更审批清单 → 自动检测影响系统</text>
+      <text x="20" y="88">数据库不可用 → 自动降级转人工＋告知等待</text>
+      <text x="20" y="114">变更通知模板 → 标题含影响系统＋@ 负责人</text>
+      <text x="20" y="148" font-weight="600" fill="#2F855A">案例 B 三条行动项的共同特征：不依赖「人记得检查」</text>
+    </g>
+    <g transform="translate(650,482)">
+      <rect width="490" height="170" rx="10" fill="#1F2933"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#FFFFFF">从单个故障到组织知识</text>
+      <text x="20" y="62" fill="#C9D4DF">个人复盘 → 团队知识 → 组织检查清单</text>
+      <text x="20" y="84" fill="#C9D4DF">→ 下个项目自动规避</text>
+      <text x="20" y="116" fill="#C9D4DF">复盘报告躺文件夹里＝下个项目继续踩；</text>
+      <text x="20" y="142" fill="#C9D4DF">变成模板、清单、告警规则、Runbook 才有价值</text>
+    </g>
+  </g>
+</svg>

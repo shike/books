@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">PoC 地狱：一条不停产的流水线</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">标志不是项目失败——是组织在同一个位置反复跌倒，每次绊倒的石头都没被标在地图上</text>
+
+  <!-- 七步环形：圆心 + 步骤节点 -->
+  <circle cx="600" cy="380" r="185" fill="none" stroke="#C9D4DF" stroke-width="2" stroke-dasharray="6 6"/>
+  <g text-anchor="middle">
+    <!-- 1 -->
+    <g transform="translate(600,140)">
+      <circle r="86" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text y="-4" font-size="17" font-weight="700" fill="#1F2933">① 模糊需求</text>
+      <text y="22" font-size="13" fill="#5B6B7C">「用 AI 做 XX」</text>
+      <text y="42" font-size="13" fill="#5B6B7C">来自竞品或新闻</text>
+    </g>
+    <!-- 2 -->
+    <g transform="translate(852,268)">
+      <circle r="80" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text y="-4" font-size="17" font-weight="700" fill="#1F2933">② 精选 PoC</text>
+      <text y="22" font-size="13" fill="#5B6B7C">最干净的数据</text>
+      <text y="42" font-size="13" fill="#5B6B7C">最典型的场景</text>
+    </g>
+    <!-- 3 -->
+    <g transform="translate(920,486)">
+      <circle r="76" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text y="-4" font-size="17" font-weight="700" fill="#1F2933">③ 立项</text>
+      <text y="22" font-size="13" fill="#5B6B7C">预算·团队</text>
+      <text y="42" font-size="13" fill="#5B6B7C">deadline 定了</text>
+    </g>
+    <!-- 4 -->
+    <g transform="translate(720,610)">
+      <circle r="80" fill="#FBEAEA" stroke="#C53030" stroke-width="1.5"/>
+      <text y="-4" font-size="17" font-weight="700" fill="#C53030">④ 现实报仇</text>
+      <text y="22" font-size="13" fill="#8C2F2F">数据脏·系统不通</text>
+      <text y="42" font-size="13" fill="#8C2F2F">用户不配合</text>
+    </g>
+    <!-- 5 -->
+    <g transform="translate(470,610)">
+      <circle r="80" fill="#FBEAEA" stroke="#C53030" stroke-width="1.5"/>
+      <text y="-4" font-size="17" font-weight="700" fill="#C53030">⑤ 互相怪罪</text>
+      <text y="22" font-size="13" fill="#8C2F2F">吹牛·不懂技术</text>
+      <text y="42" font-size="13" fill="#8C2F2F">各自都对一半</text>
+    </g>
+    <!-- 6 -->
+    <g transform="translate(272,486)">
+      <circle r="76" fill="#FCEFDD" stroke="#C05621" stroke-width="1.5"/>
+      <text y="-4" font-size="17" font-weight="700" fill="#C05621">⑥ 团队重组</text>
+      <text y="22" font-size="13" fill="#8A4B1D">负责人离职</text>
+      <text y="42" font-size="13" fill="#8A4B1D">新人从零开始</text>
+    </g>
+    <!-- 7 -->
+    <g transform="translate(352,268)">
+      <circle r="80" fill="#FCEFDD" stroke="#C05621" stroke-width="1.5"/>
+      <text y="-4" font-size="17" font-weight="700" fill="#C05621">⑦ 回到第一步</text>
+      <text y="22" font-size="13" fill="#8A4B1D">复盘躺在文件夹</text>
+      <text y="42" font-size="13" fill="#8A4B1D">没人看</text>
+    </g>
+  </g>
+  <!-- 中心 -->
+  <g text-anchor="middle">
+    <circle cx="600" cy="380" r="96" fill="#1F2933"/>
+    <text y="372" x="600" font-size="17" font-weight="700" fill="#FFFFFF">集体学习失败</text>
+    <text y="398" x="600" font-size="13" fill="#C9D4DF">石头没被标在地图上</text>
+    <text y="420" x="600" font-size="13" fill="#C9D4DF">同一段路反复走</text>
+  </g>
+  <!-- 6→7 回环强调 -->
+  <path d="M 330 540 Q 240 470 250 380" fill="none" stroke="#C05621" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <polygon points="250,380 244,398 262,392" fill="#C05621"/>
+
+  <!-- 右侧：出口 -->
+  <g>
+    <rect x="966" y="30" width="196" height="86" rx="10" fill="#E8F0FB" stroke="#2B6CB0" stroke-width="1.5"/>
+    <text x="1064" y="62" font-size="15" font-weight="700" fill="#2B6CB0" text-anchor="middle">断环的唯一出口</text>
+    <text x="1064" y="88" font-size="13" fill="#1F2933" text-anchor="middle">复盘变成清单、模板</text>
+    <text x="1064" y="106" font-size="13" fill="#1F2933" text-anchor="middle">和 Runbook，不是文档</text>
+  </g>
+  <path d="M 980 116 Q 900 150 846 196" fill="none" stroke="#2B6CB0" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>

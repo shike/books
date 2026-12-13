@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">金融 AI：从黑盒到白盒的可解释决策链</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">约束不是「AI 不准」——是「AI 不准的时候不能说『模型说的』」；监管看你出事能不能说清楚，不看精度</text>
+
+  <!-- 黑盒 vs 白盒 -->
+  <text x="80" y="126" font-size="15" font-weight="700" fill="#C53030">整改前：端到端分类器（黑盒）</text>
+  <rect x="80" y="140" width="440" height="66" rx="10" fill="#FBEAEA"/>
+  <text x="300" y="168" font-size="14" fill="#1F2933" text-anchor="middle">发票＋病历 → 端到端分类器 → 通过 / 拒绝</text>
+  <text x="300" y="192" font-size="13" fill="#8C2F2F" text-anchor="middle">拒绝理由 30% 只写「不符合理赔条件」→ 监管抽查 → 下线</text>
+
+  <text x="680" y="126" font-size="15" font-weight="700" fill="#2F855A">整改后：分步推理（白盒，每步独立可解释）</text>
+  <g font-size="14">
+    <rect x="680" y="140" width="160" height="66" rx="10" fill="#E6F4EC" stroke="#2F855A" stroke-width="1.5"/>
+    <text x="760" y="168" text-anchor="middle" font-weight="600">① 发票真实性校验</text>
+    <text x="760" y="192" text-anchor="middle" font-size="12" fill="#5B6B7C">独立输出结果</text>
+    <polygon points="846,166 860,173 846,180" fill="#5B6B7C"/>
+    <rect x="864" y="140" width="160" height="66" rx="10" fill="#E6F4EC" stroke="#2F855A" stroke-width="1.5"/>
+    <text x="944" y="168" text-anchor="middle" font-weight="600">② 保险责任匹配</text>
+    <text x="944" y="192" text-anchor="middle" font-size="12" fill="#5B6B7C">标注定责</text>
+    <polygon points="1030,166 1044,173 1030,180" fill="#5B6B7C"/>
+    <rect x="1048" y="140" width="92" height="66" rx="10" fill="#E6F4EC" stroke="#2F855A" stroke-width="1.5"/>
+    <text x="1094" y="168" text-anchor="middle" font-weight="600">③ 额度校验</text>
+    <text x="1094" y="192" text-anchor="middle" font-size="12" fill="#5B6B7C">拒绝标第几步</text>
+  </g>
+
+  <!-- 拒绝理由对比 -->
+  <g font-size="14">
+    <g transform="translate(80,240)">
+      <rect width="500" height="150" rx="10" fill="#FBEAEA"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#C53030">说不清楚的拒绝（监管致命伤）</text>
+      <text x="20" y="62">「综合评分低于阈值。」</text>
+      <text x="20" y="88">「什么叫综合评分？哪些指标、权重怎么定、</text>
+      <text x="20" y="110">为什么这些权重？」——沉默。</text>
+      <text x="20" y="136" font-size="13" fill="#8C2F2F">47 笔 A 级纳税＋征信良好被拒——理由写不出</text>
+    </g>
+    <g transform="translate(620,240)">
+      <rect width="520" height="150" rx="10" fill="#E6F4EC"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#2F855A">用户看得懂的拒绝（申诉量 200+→50）</text>
+      <text x="20" y="62">「您本次门诊费用含滋补保健类药品（阿胶），</text>
+      <text x="20" y="84">不在保单『门诊医疗责任』范围内。其他合规费用</text>
+      <text x="20" y="106">385 元已理赔，请查收。如有疑议可申诉，</text>
+      <text x="20" y="128">理赔专员 24 小时内人工复核。」</text>
+    </g>
+  </g>
+
+  <!-- 四个制度化动作 -->
+  <g font-size="14">
+    <g transform="translate(80,420)">
+      <rect width="560" height="110" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#2B6CB0">拒绝理由不是事后生成——是流程内嵌</text>
+      <text x="20" y="62">每个特征的阈值判断被记录；评分低于阈值时自动</text>
+      <text x="20" y="84">提取触发指标：征信查询 8 次（阈值 ≤6）·行业高风险·</text>
+      <text x="20" y="106">纳税缺失 3 个月——申诉时给指标级原因</text>
+    </g>
+    <g transform="translate(80,544)">
+      <rect width="560" height="110" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#2B6CB0">反馈周期极长</text>
+      <text x="20" y="62">批一笔贷款，一到三年才知道好坏；</text>
+      <text x="20" y="84">每季度重新审视「好客户」定义——经济下行期</text>
+      <text x="20" y="106">「按期还款」标签可能大面积过期</text>
+    </g>
+    <g transform="translate(680,420)">
+      <rect width="460" height="110" rx="10" fill="#FBEAEA"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#C53030">代理变量偏见（更隐蔽的反例）</text>
+      <text x="20" y="62">拒保率高 2.3 倍的不是「地域」，是「行业」——</text>
+      <text x="20" y="84">但数据里地域与行业高度相关，模型学到地域≈高风险；</text>
+      <text x="20" y="106">同类型企业保费差 30%——统计上与歧视无异</text>
+    </g>
+    <g transform="translate(680,544)">
+      <rect width="460" height="110" rx="10" fill="#E8F0FB"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#2B6CB0">公平性审计＝每季度的制度化动作</text>
+      <text x="20" y="62">切片分析：地域·行业·年龄·性别通过率交叉对比；</text>
+      <text x="20" y="84">合规部门第一周拉进评审——早期是盟友，</text>
+      <text x="20" y="106">晚期介入是拦路虎（有一票否决权）</text>
+    </g>
+  </g>
+</svg>

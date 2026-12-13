@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">需求洋葱：四层切面</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">用户说的不是需求——说的是他们猜的解决方案。平庸方案在第一层直接进技术选型。</text>
+
+  <!-- 洋葱切面：同心圆 -->
+  <circle cx="430" cy="400" r="235" fill="#E8F0FB"/>
+  <circle cx="430" cy="400" r="180" fill="#DCE9F7"/>
+  <circle cx="430" cy="400" r="125" fill="#B9CFEA"/>
+  <circle cx="430" cy="400" r="70" fill="#2B6CB0"/>
+
+  <!-- 层标注：左侧引线 -->
+  <g font-size="15">
+    <line x1="665" y1="400" x2="700" y2="400" stroke="#5B6B7C" stroke-width="1.5"/>
+    <text x="706" y="396" font-weight="700" fill="#1F2933">第一层｜表层诉求</text>
+    <text x="706" y="420" font-size="13" fill="#5B6B7C">「我们要一个 AI 客服。」——用户能说出来的</text>
+
+    <line x1="610" y1="285" x2="700" y2="230" stroke="#5B6B7C" stroke-width="1.5"/>
+    <text x="706" y="226" font-weight="700" fill="#1F2933">第二层｜业务痛点</text>
+    <text x="706" y="250" font-size="13" fill="#5B6B7C">「现在什么东西在坏？」——不是缺 AI，是</text>
+    <text x="706" y="270" font-size="13" fill="#5B6B7C">信息散、流程长、重复多、首次解决率 62%</text>
+
+    <line x1="380" y1="290" x2="700" y2="120" stroke="#5B6B7C" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="706" y="116" font-weight="700" fill="#1F2933">第三层｜组织动机</text>
+    <text x="706" y="140" font-size="13" fill="#5B6B7C">谁提的？为什么是现在？CEO 看到竞品／总监被</text>
+    <text x="706" y="160" font-size="13" fill="#5B6B7C">成本压着／CTO 要证明前沿性——真实的成功标准</text>
+
+    <text x="430" y="394" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">第四层</text>
+    <text x="430" y="416" font-size="13" fill="#DCE9F7" text-anchor="middle">个人动机</text>
+    <line x1="500" y1="452" x2="700" y2="520" stroke="#5B6B7C" stroke-width="1.5"/>
+    <text x="706" y="516" font-weight="700" fill="#1F2933">第四层｜个人动机</text>
+    <text x="706" y="540" font-size="13" fill="#5B6B7C">Sponsor 想要什么？对接人怕什么？沉默反对者</text>
+    <text x="706" y="560" font-size="13" fill="#5B6B7C">在等什么？——VP of Sales 在保护不可替代性</text>
+  </g>
+
+  <!-- 侦察手法 -->
+  <g>
+    <rect x="706" y="584" width="430" height="66" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="726" y="610" font-size="14" font-weight="600" fill="#1F2933">剥皮不靠问「你需要什么」，靠</text>
+    <text x="726" y="632" font-size="13" fill="#5B6B7C">坐班观察 · 问「现在什么东西在坏」· 挖 Workaround</text>
+  </g>
+  <g>
+    <rect x="70" y="560" width="560" height="90" rx="10" fill="#E8F0FB"/>
+    <text x="350" y="590" font-size="15" font-weight="600" fill="#2B6CB0" text-anchor="middle">同一个表层诉求，不同痛点 → 三个完全不同的方案</text>
+    <text x="350" y="614" font-size="13" fill="#1F2933" text-anchor="middle">人力成本高 → 自助化减来电 ｜ 解决率低 → 辅助客服提速</text>
+    <text x="350" y="634" font-size="13" fill="#1F2933" text-anchor="middle">满意度低 → 退换货流程加速，不是换更聪明的问答</text>
+  </g>
+</svg>

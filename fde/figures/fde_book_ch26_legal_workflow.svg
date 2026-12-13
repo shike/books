@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">法律 AI：嵌进律师工作流的加速器</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">AI 的精确＝法律语义正确；律师的精确＝在真实法庭上经得起对方挑战——两种「精确」根本不同</text>
+
+  <!-- 律师工作流主线 -->
+  <text x="80" y="126" font-size="15" font-weight="700" fill="#5B6B7C">律师审合同的真实工作流（第一版产品只覆盖了第一小步）</text>
+  <g font-size="13" fill="#1F2933">
+    <rect x="80" y="140" width="170" height="62" rx="8" fill="#E8F0FB" stroke="#2B6CB0" stroke-width="1.5"/>
+    <text x="165" y="166" text-anchor="middle" font-weight="600">通读＋标注意见条款</text>
+    <text x="165" y="186" text-anchor="middle" fill="#2B6CB0">AI 第一版只做了这步</text>
+    <polygon points="254,166 268,171 254,177" fill="#5B6B7C"/>
+    <rect x="272" y="140" width="170" height="62" rx="8" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="357" y="176" text-anchor="middle">查判例·写核心意见</text>
+    <polygon points="446,166 460,171 446,177" fill="#5B6B7C"/>
+    <rect x="464" y="140" width="170" height="62" rx="8" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="549" y="176" text-anchor="middle">发对方律师·来回修改</text>
+    <polygon points="638,166 652,171 638,177" fill="#5B6B7C"/>
+    <rect x="656" y="140" width="200" height="62" rx="8" fill="#FCEFDD" stroke="#C05621" stroke-width="1.5"/>
+    <text x="756" y="166" text-anchor="middle" font-weight="600">版本对比·标可接受</text>
+    <text x="756" y="186" text-anchor="middle" fill="#C05621">律师最花时间——AI 30 秒顶半小时</text>
+    <polygon points="860,166 874,171 860,177" fill="#5B6B7C"/>
+    <rect x="878" y="140" width="160" height="62" rx="8" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="958" y="176" text-anchor="middle">重复到达成一致</text>
+    <rect x="1056" y="140" width="0" height="0" fill="none"/>
+  </g>
+  <text x="80" y="230" font-size="14" font-weight="600" fill="#2F855A">改造后：审阅视图＋三级风险（红线必改·黄线可争取·绿线标准）＋一键接受/拒绝/修改＋版本自动对比 → 六个月日活回到 200+</text>
+
+  <!-- 人机线（法律版） -->
+  <text x="80" y="272" font-size="15" font-weight="700" fill="#1F2933">分割线比其他行业更靠右——法律错误的法律后果由律师承担，不由 AI 承担</text>
+  <g font-size="14">
+    <rect x="80" y="286" width="400" height="100" rx="10" fill="#2F855A"/>
+    <text x="280" y="316" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI 自主</text>
+    <text x="280" y="342" text-anchor="middle" fill="#D9EDE2">法规·判例检索｜条款定位｜版本对比</text>
+    <text x="280" y="364" text-anchor="middle" fill="#D9EDE2">格式审查｜错别字检查</text>
+    <rect x="500" y="286" width="360" height="100" rx="10" fill="#C05621"/>
+    <text x="680" y="316" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI 建议＋人确认</text>
+    <text x="680" y="342" text-anchor="middle" fill="#FCEFDD">条款风险标注｜修改建议生成</text>
+    <text x="680" y="364" text-anchor="middle" fill="#FCEFDD">判例关联推荐｜审查意见书草稿</text>
+    <rect x="880" y="286" width="250" height="100" rx="10" fill="#C53030"/>
+    <text x="1005" y="316" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">永远人做</text>
+    <text x="1005" y="342" text-anchor="middle" fill="#F6D9D9">谈判策略｜最终修改决策</text>
+    <text x="1005" y="364" text-anchor="middle" fill="#F6D9D9">对客户的建议｜诉讼策略</text>
+  </g>
+
+  <!-- 法律 RAG 三约束 -->
+  <text x="80" y="426" font-size="15" font-weight="700" fill="#1F2933">法律 RAG 的三条独特约束</text>
+  <g font-size="13">
+    <rect x="80" y="440" width="340" height="100" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="100" y="466" font-weight="700" fill="#C53030" font-size="14">时效性极端重要</text>
+    <text x="100" y="490">引废止法条＝败诉风险；每篇标注生效/</text>
+    <text x="100" y="510">废止日期，检索自动过滤已废止内容</text>
+    <rect x="450" y="440" width="340" height="100" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="470" y="466" font-weight="700" fill="#C05621" font-size="14">上下文关联深度</text>
+    <text x="470" y="490">「违约责任」在租赁和并购里不是一个东西；</text>
+    <text x="470" y="510">要看合同类型等结构化元数据，不只文本相似</text>
+    <rect x="820" y="440" width="310" height="100" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="840" y="466" font-weight="700" fill="#2B6CB0" font-size="14">权威性敏感</text>
+    <text x="840" y="490">指导性案例＞上级判例＞同级＞学术观点；</text>
+    <text x="840" y="510">检索结果标权威层级，让律师知道可信度</text>
+  </g>
+
+  <!-- 过度依赖 -->
+  <rect x="80" y="566" width="1050" height="84" rx="10" fill="#FBEAEA"/>
+  <text x="605" y="594" font-size="15" font-weight="700" fill="#C53030" text-anchor="middle">「过度依赖」警示：审查时间 45→20 分钟，质量反而下降——AI 没标的条款也不看了</text>
+  <text x="605" y="618" font-size="14" fill="#1F2933" text-anchor="middle">10 份插了「缺失条款」风险的合同，AI 一个没标（训练数据几乎全是「写错的条款」）——10 个年轻律师只有 2 人发现</text>
+  <text x="605" y="640" font-size="14" font-weight="600" fill="#8C2F2F" text-anchor="middle">制度对策：审查报告第一页加粗标注「AI 的覆盖边界」——这不是全部，你还得自己看</text>
+</svg>

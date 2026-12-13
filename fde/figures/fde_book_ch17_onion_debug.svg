@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">剥洋葱排障法：从外到里四层</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">不从「是不是模型问题」开始——那是最后一层；大多数 AI 故障根因在第三层或第四层</text>
+
+  <!-- 四层洋葱：同心圆弧（半圆）从外到里 -->
+  <g>
+    <path d="M 400 560 A 300 300 0 0 1 1000 560 L 900 560 A 200 200 0 0 0 500 560 Z" fill="#C53030" opacity="0.18"/>
+    <path d="M 500 560 A 200 200 0 0 1 900 560 L 810 560 A 110 110 0 0 0 590 560 Z" fill="#C05621" opacity="0.3"/>
+    <path d="M 590 560 A 110 110 0 0 1 810 560 L 750 560 A 50 50 0 0 0 650 560 Z" fill="#C05621" opacity="0.55"/>
+    <circle cx="700" cy="560" r="46" fill="#C53030"/>
+    <text x="700" y="556" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">模型</text>
+    <text x="700" y="574" font-size="11" fill="#F6D9D9" text-anchor="middle">最后一层</text>
+  </g>
+
+  <!-- 四层卡片（从外到里） -->
+  <g font-size="14">
+    <g transform="translate(120,140)">
+      <rect width="430" height="110" rx="10" fill="#FBEAEA"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#C53030">第一层｜症状</text>
+      <text x="20" y="60">在哪看到的？什么时间开始？影响范围？</text>
+      <text x="20" y="82">满意度 4.1→3.6，今天上午开始，</text>
+      <text x="20" y="104">影响所有客服，没有对应代码变更</text>
+    </g>
+    <g transform="translate(120,266)">
+      <rect width="430" height="110" rx="10" fill="#FCEFDD"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#C05621">第二层｜模型输出</text>
+      <text x="20" y="60">随机抽 20 条人工读：具体哪不对？</text>
+      <text x="20" y="82">AI 频繁出现「请自行联系快递公司」——</text>
+      <text x="20" y="104">不在标准话术里，擅自添加建议</text>
+    </g>
+    <g transform="translate(120,392)">
+      <rect width="430" height="110" rx="10" fill="#E8F0FB"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#2B6CB0">第三层｜输入和上下文</text>
+      <text x="20" y="60">模型收到了什么？检索对不对？上游变了？</text>
+      <text x="20" y="82">知识库多了新文档「退换货自助处理指南」，</text>
+      <text x="20" y="104">与新政策责任划分矛盾 → 被检索命中</text>
+    </g>
+    <g transform="translate(120,518)">
+      <rect width="430" height="110" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="16" font-weight="700" fill="#2F855A">第四层｜外部依赖</text>
+      <text x="20" y="60">API 版本升级？数据库变更？第三方变了？</text>
+      <text x="20" y="82">陈柏宇物流故障根因＝快递公司改字段名（第四层）；</text>
+      <text x="20" y="104">林小棠旧推荐根因＝RAG 索引更新失败（第三层）</text>
+    </g>
+  </g>
+
+  <!-- 右侧：修法 -->
+  <g>
+    <rect x="640" y="640" width="0" height="0" fill="none"/>
+    <rect x="700" y="140" width="440" height="200" rx="10" fill="#1F2933"/>
+    <text x="720" y="172" font-size="16" font-weight="700" fill="#FFFFFF">实战演示的修复</text>
+    <text x="720" y="200" font-size="14" fill="#C9D4DF">不是调 Prompt，不是换模型——</text>
+    <text x="720" y="224" font-size="14" fill="#C9D4DF">把知识库里矛盾的两篇文档标记出来，</text>
+    <text x="720" y="248" font-size="14" fill="#C9D4DF">让管理员重新审核合并。</text>
+    <text x="720" y="284" font-size="22" font-weight="700" fill="#FFFFFF">30 分钟解决。</text>
+    <text x="720" y="316" font-size="13" fill="#C9D4DF">排障直接跳「模型是不是有问题」＝调 Prompt、</text>
+    <text x="720" y="336" font-size="13" fill="#C9D4DF">换参数两小时——根因在别处</text>
+    <rect x="700" y="360" width="440" height="120" rx="10" fill="#E8F0FB"/>
+    <text x="720" y="390" font-size="15" font-weight="700" fill="#2B6CB0">两层不依赖 LLM 的监控（案例 A 补救）</text>
+    <text x="720" y="418" font-size="14" fill="#1F2933">检索质量监控：命中过期文档超 5% → 告警</text>
+    <text x="720" y="444" font-size="14" fill="#1F2933">业务规则验证：关键字段定期与源数据自动比对</text>
+    <text x="720" y="470" font-size="13" fill="#5B6B7C">在质量恶化到被用户感知之前抓住</text>
+  </g>
+</svg>

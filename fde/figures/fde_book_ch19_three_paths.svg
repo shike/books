@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">三条转型路径：你的强项，正是你的盲区</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">第一年刻意练习的清单比任何理论都重要——FDE 不是学出来的，是在项目里被打出来的</text>
+
+  <!-- 三列 -->
+  <g font-size="14">
+    <g transform="translate(70,110)">
+      <rect width="330" height="66" rx="10" fill="#2B6CB0"/>
+      <text x="165" y="28" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">后端工程师 → FDE</text>
+      <text x="165" y="50" font-size="12" fill="#DCE9F7" text-anchor="middle">系统设计·工程纪律·交付能力</text>
+      <rect y="80" width="330" height="88" rx="10" fill="#FBEAEA"/>
+      <text x="16" y="106" font-weight="600" fill="#C53030">盲区</text>
+      <text x="16" y="128">本能把一切看成「搭系统」；</text>
+      <text x="16" y="150">第一反应是设计架构选型写代码——</text>
+      <text x="16" y="172">但这个问题可能根本不需要系统</text>
+      <rect y="180" width="330" height="80" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="16" y="206" font-weight="600" fill="#1F2933">补什么</text>
+      <text x="16" y="230">问题定义·把技术翻译成业务语言·</text>
+      <text x="16" y="252">「够好就行」与「不需要 AI」的直觉</text>
+      <rect y="272" width="330" height="100" rx="10" fill="#E8F0FB"/>
+      <text x="16" y="298" font-weight="600" fill="#2B6CB0">第一年刻意练习</text>
+      <text x="16" y="322">坐一线旁边（不是开会）；每个需求先写</text>
+      <text x="16" y="344">500 字问题陈述——不含任何技术名词；</text>
+      <text x="16" y="366">找业务侧的人在评审时说「没人会用」</text>
+    </g>
+    <g transform="translate(435,110)">
+      <rect width="330" height="66" rx="10" fill="#2F855A"/>
+      <text x="165" y="28" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">算法 / ML 工程师 → FDE</text>
+      <text x="165" y="50" font-size="12" fill="#D9EDE2" text-anchor="middle">模型能力·数据处理·评估思维</text>
+      <rect y="80" width="330" height="88" rx="10" fill="#FBEAEA"/>
+      <text x="16" y="106" font-weight="600" fill="#C53030">盲区</text>
+      <text x="16" y="128">把问题变成模型优化问题；「精度升 2 个点」</text>
+      <text x="16" y="150">是用户不在乎的语言；估不到 70% 的</text>
+      <text x="16" y="172">模型之外的工程量</text>
+      <rect y="180" width="330" height="80" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="16" y="206" font-weight="600" fill="#1F2933">补什么</text>
+      <text x="16" y="230">系统思维（模型是零件）·价值判断·</text>
+      <text x="16" y="252">交付纪律——到上线运营为止</text>
+      <rect y="272" width="330" height="100" rx="10" fill="#E6F4EC"/>
+      <text x="16" y="298" font-weight="600" fill="#2F855A">第一年刻意练习</text>
+      <text x="16" y="322">主导一次完整交付（需求→上线→运营）；</text>
+      <text x="16" y="344">优化价值只用「用户感知」「业务指标」表述；</text>
+      <text x="16" y="366">每周一小时看生产日志全链路</text>
+    </g>
+    <g transform="translate(800,110)">
+      <rect width="330" height="66" rx="10" fill="#C05621"/>
+      <text x="165" y="28" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">产品经理 → FDE</text>
+      <text x="165" y="50" font-size="12" fill="#FCEFDD" text-anchor="middle">需求挖掘·同理心·预期管理</text>
+      <rect y="80" width="330" height="88" rx="10" fill="#FBEAEA"/>
+      <text x="16" y="106" font-weight="600" fill="#C53030">盲区</text>
+      <text x="16" y="128">技术判断力不足；不知道该分类还是检索</text>
+      <text x="16" y="150">还是生成；看不出「看起来可行」的方案</text>
+      <text x="16" y="172">在生产中的隐藏成本</text>
+      <rect y="180" width="330" height="80" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="16" y="206" font-weight="600" fill="#1F2933">补什么</text>
+      <text x="16" y="230">六类 AI 任务的能力边界·动手（RAG demo、</text>
+      <text x="16" y="252">Prompt、评估）·数据流与组件架构感</text>
+      <rect y="272" width="330" height="100" rx="10" fill="#FCEFDD"/>
+      <text x="16" y="298" font-weight="600" fill="#C05621">第一年刻意练习</text>
+      <text x="16" y="322">三个一周小项目：规则引擎／RAG／Agent；</text>
+      <text x="16" y="344">技术方案自己先写再找工程师验证；</text>
+      <text x="16" y="366">资深工程师结对三月——你做他改</text>
+    </g>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="70" y="520" width="1070" height="120" rx="12" fill="#1F2933"/>
+  <text x="605" y="554" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">好的第一个前线项目：有明确成功标准 · 有能约到的真实用户 · 有可接受的失败空间</text>
+  <text x="605" y="584" font-size="14" fill="#C9D4DF" text-anchor="middle">书本 20 个概念两天读完，变成肌肉记忆需要至少两年——书本是把地图给了你，地图不是地形</text>
+  <text x="605" y="612" font-size="14" fill="#C9D4DF" text-anchor="middle">Mentor 缺位时的替代：跨领域三个 mentor · 同行 peer group · 每个项目的事后自复盘（半年回看）</text>
+</svg>

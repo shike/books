@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">AI 优化的边际成本-收益曲线</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">两条曲线的交叉点＝「该停了」的位置——每多花一小时，先问多产生了什么价值</text>
+
+  <!-- 坐标系 -->
+  <line x1="140" y1="120" x2="140" y2="560" stroke="#1F2933" stroke-width="2"/>
+  <polygon points="134,120 140,104 146,120" fill="#1F2933"/>
+  <line x1="140" y1="560" x2="1080" y2="560" stroke="#1F2933" stroke-width="2"/>
+  <polygon points="1080,554 1096,560 1080,566" fill="#1F2933"/>
+  <text x="96" y="140" font-size="15" fill="#1F2933" transform="rotate(-90 96 140)" text-anchor="end">效果（业务指标）</text>
+  <text x="620" y="600" font-size="15" fill="#1F2933" text-anchor="middle">优化投入（时间·人力·算力·标注）</text>
+
+  <!-- 拐点后区域 -->
+  <rect x="620" y="120" width="460" height="440" fill="#FBEAEA" opacity="0.55"/>
+  <text x="850" y="150" font-size="14" fill="#C53030" text-anchor="middle">拐点之后：用递增的成本买递减的收益</text>
+
+  <!-- 收益曲线：先陡后平 -->
+  <path d="M 140 560 Q 240 300 400 220 Q 560 165 1000 150" fill="none" stroke="#2F855A" stroke-width="3.5"/>
+  <text x="330" y="270" font-size="15" font-weight="600" fill="#2F855A">收益曲线（先陡峭，后平缓）</text>
+
+  <!-- 成本曲线：先平后陡 -->
+  <path d="M 140 545 Q 380 520 560 470 Q 720 415 900 240 Q 980 160 1030 130" fill="none" stroke="#C53030" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <text x="760" y="480" font-size="15" font-weight="600" fill="#C53030">成本曲线（先平缓，后陡峭）</text>
+
+  <!-- 交叉点 -->
+  <line x1="620" y1="120" x2="620" y2="560" stroke="#1F2933" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="620" cy="196" r="9" fill="#1F2933"/>
+  <rect x="500" y="196" width="240" height="66" rx="10" fill="#1F2933"/>
+  <text x="620" y="222" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">交叉点＝该停了</text>
+  <text x="620" y="246" font-size="13" fill="#C9D4DF" text-anchor="middle">前期便宜的手段用尽的位置</text>
+
+  <!-- 两段注释 -->
+  <g>
+    <rect x="180" y="360" width="300" height="92" rx="10" fill="#E6F4EC"/>
+    <text x="330" y="392" font-size="15" font-weight="600" fill="#2F855A" text-anchor="middle">交叉点之前：值得做</text>
+    <text x="330" y="416" font-size="13" fill="#1F2933" text-anchor="middle">调 Prompt、加规则、修 Bug——</text>
+    <text x="330" y="436" font-size="13" fill="#1F2933" text-anchor="middle">几分钟到几小时，收益显著</text>
+  </g>
+  <g>
+    <rect x="700" y="330" width="330" height="110" rx="10" fill="#FCEFDD"/>
+    <text x="865" y="362" font-size="15" font-weight="600" fill="#C05621" text-anchor="middle">交叉点之后：精度执念症</text>
+    <text x="865" y="386" font-size="13" fill="#1F2933" text-anchor="middle">微调、扩标注、换更大模型——</text>
+    <text x="865" y="406" font-size="13" fill="#1F2933" text-anchor="middle">成本指数级上升，收益只有微弱增量</text>
+    <text x="865" y="426" font-size="13" fill="#C05621" text-anchor="middle">「因为 93 比 89 好看」——别做</text>
+  </g>
+  <text x="600" y="646" font-size="14" fill="#5B6B7C" text-anchor="middle">案例：700 条错误样本中 470 条本质模糊——换什么模型都一样；230 条可解——改 Prompt 一周解决</text>
+</svg>

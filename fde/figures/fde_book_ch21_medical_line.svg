@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">医疗 AI：人机协作线与诊疗链路闭环</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">这条分割不是「AI 不够好」——是法律和伦理的要求；AI 是诊断链的一个环节，不是终点</text>
+
+  <!-- 三档线 -->
+  <rect x="80" y="120" width="340" height="150" rx="12" fill="#2F855A"/>
+  <text x="250" y="152" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI 自主</text>
+  <g font-size="14" fill="#D9EDE2" text-anchor="middle">
+    <text x="250" y="184">预处理</text>
+    <text x="250" y="208">历史影像调取和配准</text>
+    <text x="250" y="240" font-size="12">「告诉我参数」的事</text>
+  </g>
+  <rect x="440" y="120" width="340" height="150" rx="12" fill="#C05621"/>
+  <text x="610" y="152" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI 建议＋人确认</text>
+  <g font-size="14" fill="#FCEFDD" text-anchor="middle">
+    <text x="610" y="184">结节检测 · 测量 · 分类</text>
+    <text x="610" y="208">报告草稿生成</text>
+    <text x="610" y="240" font-size="12">AI 对 5mm 以下磨玻璃结节敏感度较低——写进报告</text>
+  </g>
+  <rect x="800" y="120" width="330" height="150" rx="12" fill="#C53030"/>
+  <text x="965" y="152" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">永远人做</text>
+  <g font-size="14" fill="#F6D9D9" text-anchor="middle">
+    <text x="965" y="184">最终诊断 · 随访建议</text>
+    <text x="965" y="208">与患者的沟通</text>
+    <text x="965" y="240" font-size="12">缺陷被承认、被标注＝信任的来源</text>
+  </g>
+  <g font-size="13" fill="#8C2F2F" text-anchor="middle">
+    <text x="330" y="300">三条红线：永远不要全自动 ｜ 不确定就转人工 ｜ 错误主动暴露不要隐藏</text>
+  </g>
+
+  <!-- 诊疗链路闭环 -->
+  <text x="80" y="352" font-size="16" font-weight="700" fill="#1F2933">「AI 出结果」不是终点——链路断了，精度再高也是纸上谈兵（东南亚筛查反例：标记 8000 人，60% 没有后续）</text>
+  <g font-size="14">
+    <rect x="80" y="372" width="180" height="60" rx="10" fill="#E8F0FB" stroke="#2B6CB0" stroke-width="1.5"/>
+    <text x="170" y="398" text-anchor="middle" font-weight="600">AI 筛查标记</text>
+    <text x="170" y="418" text-anchor="middle" font-size="12" fill="#5B6B7C">疑似病变 8000 人</text>
+    <polygon points="272,395 286,402 272,409" fill="#5B6B7C"/>
+    <rect x="290" y="372" width="180" height="60" rx="10" fill="#FBEAEA"/>
+    <text x="380" y="398" text-anchor="middle" font-weight="600">转诊建议</text>
+    <text x="380" y="418" text-anchor="middle" font-size="12" fill="#8C2F2F">仅 40% 真的去检查</text>
+    <polygon points="482,395 496,402 482,409" fill="#5B6B7C"/>
+    <rect x="500" y="372" width="180" height="60" rx="10" fill="#FBEAEA"/>
+    <text x="590" y="398" text-anchor="middle" font-weight="600">眼科复核</text>
+    <text x="590" y="418" text-anchor="middle" font-size="12" fill="#8C2F2F">60% 的链路在这里断了</text>
+    <polygon points="692,395 706,402 692,409" fill="#5B6B7C"/>
+    <rect x="710" y="372" width="180" height="60" rx="10" fill="#E6F4EC"/>
+    <text x="800" y="398" text-anchor="middle" font-weight="600">确诊与治疗</text>
+    <text x="800" y="418" text-anchor="middle" font-size="12" fill="#2F855A">有人负责追踪到底</text>
+    <rect x="910" y="372" width="220" height="60" rx="10" fill="#1F2933"/>
+    <text x="1020" y="398" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="600">FDE 要盯的：</text>
+    <text x="1020" y="418" text-anchor="middle" fill="#C9D4DF" font-size="12">标记之后发生了什么</text>
+  </g>
+
+  <!-- 数据轴黄 + 亚群陷阱 -->
+  <g font-size="14">
+    <g transform="translate(80,470)">
+      <rect width="500" height="170" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#C05621">医疗的数据轴几乎永远是黄</text>
+      <text x="20" y="62">DICOM 碎片化：七厂商七实现——先做设备型号兼容性矩阵</text>
+      <text x="20" y="88">标注天价：5000 例＝50 万起，且每次业务变更都要维护</text>
+      <text x="20" y="114">数据不出医院是法律红线：院内推理或脱敏静态出院</text>
+      <text x="20" y="146" fill="#5B6B7C" font-size="13">苏敏的第一周：坐在刘医生旁边——诊断是在「时间」上做的，</text>
+      <text x="20" y="166" fill="#5B6B7C" font-size="13">去年片子与今年片子的对比才是核心依据</text>
+    </g>
+    <g transform="translate(610,470)">
+      <rect width="520" height="170" rx="10" fill="#FBEAEA"/>
+      <text x="20" y="34" font-size="15" font-weight="700" fill="#C53030">亚群陷阱（案例）</text>
+      <text x="20" y="62">整体敏感度 92%——看起来很好；</text>
+      <text x="20" y="88">＞70 岁白内障患者亚群只有 78%——训练集中代表性不足</text>
+      <text x="20" y="114">评估是矩阵不是数字：敏感度·特异度·假阴性临床后果·</text>
+      <text x="20" y="140">假阳性分布·阅片时间影响——每个数字附「临床解释」</text>
+      <text x="20" y="166" font-size="13" fill="#8C2F2F">别把敏感度当唯一指标</text>
+    </g>
+  </g>
+</svg>

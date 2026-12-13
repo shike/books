@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">四种独特故障模式</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">AI 系统的故障经常是沉默的——API 200、延迟正常、吞吐达标，输出质量已经在掉；每种都要有自己的检测机制</text>
+
+  <!-- 表 -->
+  <line x1="70" y1="116" x2="1140" y2="116" stroke="#1F2933" stroke-width="2"/>
+  <g font-size="14" font-weight="700" fill="#5B6B7C">
+    <text x="90" y="142">模式</text><text x="330" y="142">长什么样</text><text x="760" y="142">怎么检测</text><text x="1000" y="142">怎么缓解</text>
+  </g>
+  <line x1="70" y1="152" x2="1140" y2="152" stroke="#C9D4DF" stroke-width="1.5"/>
+
+  <g font-size="14" fill="#1F2933">
+    <text x="90" y="196" font-weight="700" fill="#C53030">① 幻觉</text>
+    <text x="90" y="218" font-size="13" fill="#5B6B7C">自信地胡说</text>
+    <text x="330" y="196">输出流畅、句式完整、语气自信——</text>
+    <text x="330" y="218">从语言层面比正确答案更像正确答案</text>
+    <text x="760" y="196">可验证事实反查知识库</text>
+    <text x="760" y="218">做事实性校验</text>
+    <text x="1000" y="196">约束 Prompt＋检索增强</text>
+    <text x="1000" y="218">＋事实校验层</text>
+    <line x1="70" y1="236" x2="1140" y2="236" stroke="#E3EAF1"/>
+
+    <text x="90" y="286" font-weight="700" fill="#C53030">② 质量漂移</text>
+    <text x="90" y="308" font-size="13" fill="#5B6B7C">慢慢变差</text>
+    <text x="330" y="286">一周比一周差一点，发生在监控盲区；</text>
+    <text x="330" y="308">4.2 → 4.0 → 3.8 → 3.5，等发现已两月</text>
+    <text x="760" y="286">独立输出质量指标，</text>
+    <text x="760" y="308">不只看绝对值看趋势</text>
+    <text x="1000" y="286">连续两周下降</text>
+    <text x="1000" y="308">即触发警报</text>
+    <line x1="70" y1="326" x2="1140" y2="326" stroke="#E3EAF1"/>
+
+    <text x="90" y="376" font-weight="700" fill="#C53030">③ 偏见放大</text>
+    <text x="90" y="398" font-size="13" fill="#5B6B7C">对特定群体作恶</text>
+    <text x="330" y="376">被筛掉的人永远不会知道；</text>
+    <text x="330" y="398">规模效应——AI 的偏见影响所有投递者</text>
+    <text x="760" y="376">定期切片分析：</text>
+    <text x="760" y="398">按群体统计输出差异</text>
+    <text x="1000" y="396">歧视性特征清理</text>
+    <line x1="70" y1="416" x2="1140" y2="416" stroke="#E3EAF1"/>
+
+    <text x="90" y="466" font-weight="700" fill="#C53030">④ 过度依赖</text>
+    <text x="90" y="488" font-size="13" fill="#5B6B7C">用户不再思考</text>
+    <text x="330" y="466">修改率从 30% 降到 3%——不一定</text>
+    <text x="330" y="488">是 AI 变好，可能是人不看了；错误不再被纠正</text>
+    <text x="760" y="466">追踪人工修改率；抽样</text>
+    <text x="760" y="488">「未修改就发送」的输出</text>
+    <text x="1000" y="476">设计让用户保持注意力：</text>
+    <text x="1000" y="498">事实性信息高亮确认</text>
+  </g>
+  <line x1="70" y1="516" x2="1140" y2="516" stroke="#C9D4DF" stroke-width="1.5"/>
+
+  <!-- 底条 -->
+  <rect x="70" y="546" width="1070" height="100" rx="10" fill="#1F2933"/>
+  <text x="605" y="580" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">设计优先级：宁可不说，不说错的</text>
+  <text x="605" y="606" font-size="14" fill="#C9D4DF" text-anchor="middle">「查不到」是诚实的，「应该支持」是坑人——这种体验发生一次，整个 AI 信任崩塌</text>
+  <text x="605" y="628" font-size="14" fill="#C9D4DF" text-anchor="middle">Prompt 明确约束「不确定不要猜」；让「不确定」是正常可接受的回复，不是失败</text>
+</svg>

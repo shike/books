@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">一个 FDE 的一天：三顶帽子</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">能切是基本素养；知道什么时刻戴哪顶，是经验</text>
+
+  <!-- 时间轴 -->
+  <line x1="90" y1="130" x2="1130" y2="130" stroke="#C9D4DF" stroke-width="2"/>
+  <polygon points="1130,124 1146,130 1130,136" fill="#C9D4DF"/>
+  <g font-size="14" fill="#5B6B7C">
+    <circle cx="150" cy="130" r="6" fill="#2B6CB0"/><text x="132" y="112">上午 10:00</text>
+    <circle cx="560" cy="130" r="6" fill="#2B6CB0"/><text x="542" y="112">下午 14:00</text>
+    <circle cx="960" cy="130" r="6" fill="#2B6CB0"/><text x="942" y="112">下午 16:00</text>
+  </g>
+
+  <!-- 卡一：翻译 -->
+  <g>
+    <rect x="70" y="160" width="330" height="400" rx="12" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <rect x="70" y="160" width="330" height="64" rx="12" fill="#2B6CB0"/>
+    <rect x="70" y="200" width="330" height="24" fill="#2B6CB0"/>
+    <text x="92" y="200" font-size="21" font-weight="700" fill="#FFFFFF">第一顶：翻译</text>
+    <text x="284" y="200" font-size="14" fill="#DCE9F7">业务 VP 会议</text>
+    <text x="92" y="256" font-size="15" fill="#1F2933">听到的</text>
+    <rect x="92" y="266" width="286" height="52" rx="8" fill="#FFFFFF" stroke="#C9D4DF"/>
+    <text x="104" y="288" font-size="14" fill="#5B6B7C">「希望 AI 能理解客户的</text>
+    <text x="104" y="308" font-size="14" fill="#5B6B7C">真正意图。」</text>
+    <text x="92" y="350" font-size="15" fill="#1F2933">译出的</text>
+    <rect x="92" y="360" width="286" height="110" rx="8" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.5"/>
+    <text x="104" y="384" font-size="14" fill="#1F2933">多分类器 · 8–12 个意图标签</text>
+    <text x="104" y="406" font-size="14" fill="#1F2933">输入：客户消息原文</text>
+    <text x="104" y="428" font-size="14" fill="#1F2933">置信度低于 0.7 → 转人工</text>
+    <text x="104" y="450" font-size="14" fill="#1F2933">退换货再分二级：退货 / 换货</text>
+    <rect x="92" y="488" width="286" height="52" rx="8" fill="#E8F0FB"/>
+    <text x="104" y="510" font-size="14" font-weight="600" fill="#2B6CB0">产出：双方确认的任务定义</text>
+    <text x="104" y="530" font-size="13" fill="#5B6B7C">VP：「对，我说的就是这个意思。」</text>
+  </g>
+
+  <!-- 卡二：架构 -->
+  <g>
+    <rect x="435" y="160" width="330" height="400" rx="12" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <rect x="435" y="160" width="330" height="64" rx="12" fill="#2F855A"/>
+    <rect x="435" y="200" width="330" height="24" fill="#2F855A"/>
+    <text x="457" y="200" font-size="21" font-weight="700" fill="#FFFFFF">第二顶：架构</text>
+    <text x="660" y="200" font-size="14" fill="#D9EDE2">工程方案会</text>
+    <text x="457" y="256" font-size="15" fill="#1F2933">同一个问题的三条路</text>
+    <g font-size="14" fill="#1F2933">
+      <rect x="457" y="268" width="286" height="44" rx="8" fill="#FFFFFF" stroke="#C9D4DF"/>
+      <text x="469" y="294">全量 LLM Agent —— 灵活·不可靠</text>
+      <rect x="457" y="322" width="286" height="44" rx="8" fill="#E6F4EC" stroke="#2F855A" stroke-width="2"/>
+      <text x="469" y="348" font-weight="600">规则＋LLM 混合 ← 选它</text>
+      <rect x="457" y="376" width="286" height="44" rx="8" fill="#FFFFFF" stroke="#C9D4DF"/>
+      <text x="469" y="402">纯规则＋人工 —— 稳·不覆盖开放域</text>
+    </g>
+    <text x="457" y="452" font-size="14" fill="#5B6B7C">60% 问题规则覆盖 · 40% 交给 LLM</text>
+    <text x="457" y="474" font-size="14" fill="#5B6B7C">确定性零出错 × 开放域有弹性</text>
+    <rect x="457" y="488" width="286" height="52" rx="8" fill="#E6F4EC"/>
+    <text x="469" y="510" font-size="14" font-weight="600" fill="#2F855A">产出：方案选型与理由</text>
+    <text x="469" y="530" font-size="13" fill="#5B6B7C">在可行解里找最不差的那个</text>
+  </g>
+
+  <!-- 卡三：谈判 -->
+  <g>
+    <rect x="800" y="160" width="330" height="400" rx="12" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <rect x="800" y="160" width="330" height="64" rx="12" fill="#C05621"/>
+    <rect x="800" y="200" width="330" height="24" fill="#C05621"/>
+    <text x="822" y="200" font-size="21" font-weight="700" fill="#FFFFFF">第三顶：谈判</text>
+    <text x="1028" y="200" font-size="14" fill="#FCEFDD">老板最后通牒</text>
+    <text x="822" y="256" font-size="15" fill="#1F2933">「两周做不了就让能做的人做」</text>
+    <text x="822" y="298" font-size="15" fill="#1F2933">两周交三件确定的事</text>
+    <g font-size="14" fill="#1F2933">
+      <rect x="822" y="310" width="286" height="40" rx="8" fill="#FFFFFF" stroke="#C9D4DF"/>
+      <text x="834" y="335">知识库上线 · 五类高频即查即用</text>
+      <rect x="822" y="358" width="286" height="40" rx="8" fill="#FFFFFF" stroke="#C9D4DF"/>
+      <text x="834" y="383">物流/积分自助查询 · 来电 2000→1400</text>
+      <rect x="822" y="406" width="286" height="40" rx="8" fill="#FFFFFF" stroke="#C9D4DF"/>
+      <text x="834" y="431">退换货 AI 辅助草稿 · 客服审核后发</text>
+    </g>
+    <text x="822" y="470" font-size="14" fill="#5B6B7C">全功能自动回复：＋五周，用数据调优后放开</text>
+    <rect x="822" y="488" width="286" height="52" rx="8" fill="#FCEFDD"/>
+    <text x="834" y="510" font-size="14" font-weight="600" fill="#C05621">产出：可兑现的小承诺</text>
+    <text x="834" y="530" font-size="13" fill="#5B6B7C">不说「做不到」，说「能得到什么」</text>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="70" y="586" width="1060" height="56" rx="10" fill="#1F2933"/>
+  <text x="600" y="620" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="middle">FDE 的产出不是代码——是「问题被解决了」这个事实</text>
+</svg>

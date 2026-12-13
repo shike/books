@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">从 FDE 出发的五个方向</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">FDE 不是一个终极岗位——是积累特定能力组合的阶段；能力在下一阶段换一种方式被使用</text>
+
+  <!-- 中心 -->
+  <circle cx="600" cy="330" r="86" fill="#2B6CB0"/>
+  <text x="600" y="322" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">FDE</text>
+  <text x="600" y="348" font-size="13" fill="#DCE9F7" text-anchor="middle">问题定义＋技术判断</text>
+  <text x="600" y="368" font-size="13" fill="#DCE9F7" text-anchor="middle">＋交付纪律</text>
+
+  <!-- 五个方向 -->
+  <g font-size="14">
+    <g transform="translate(80,120)">
+      <rect width="300" height="118" rx="12" fill="#2F855A"/>
+      <text x="150" y="34" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">CTO / 技术合伙人</text>
+      <text x="150" y="60" font-size="13" fill="#D9EDE2" text-anchor="middle">早期创业适配度极高</text>
+      <text x="150" y="82" font-size="13" fill="#D9EDE2" text-anchor="middle">自建／买／API／开源／等等</text>
+      <text x="150" y="104" font-size="13" fill="#D9EDE2" text-anchor="middle">——最短路径判断力</text>
+    </g>
+    <g transform="translate(450,110)">
+      <rect width="300" height="118" rx="12" fill="#4A9E6F"/>
+      <text x="150" y="34" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">独立 Builder</text>
+      <text x="150" y="60" font-size="13" fill="#DFF0E6" text-anchor="middle">一个人＝微型 AI 落地团队</text>
+      <text x="150" y="82" font-size="13" fill="#DFF0E6" text-anchor="middle">三种核心能力你三样都练过</text>
+      <text x="150" y="104" font-size="13" fill="#DFF0E6" text-anchor="middle">五年前不可想象，今天可行</text>
+    </g>
+    <g transform="translate(820,120)">
+      <rect width="300" height="118" rx="12" fill="#C05621"/>
+      <text x="150" y="34" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI 解决方案顾问</text>
+      <text x="150" y="60" font-size="13" fill="#FCEFDD" text-anchor="middle">3–6 个月一个新项目</text>
+      <text x="150" y="82" font-size="13" fill="#FCEFDD" text-anchor="middle">案例密度极高</text>
+      <text x="150" y="104" font-size="13" fill="#FCEFDD" text-anchor="middle">代价：学不到「后来被验证」</text>
+    </g>
+    <g transform="translate(260,500)">
+      <rect width="300" height="118" rx="12" fill="#B7791F"/>
+      <text x="150" y="34" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">平台产品经理</text>
+      <text x="150" y="60" font-size="13" fill="#FCEFDD" text-anchor="middle">把重复劳动变成产品：</text>
+      <text x="150" y="82" font-size="13" fill="#FCEFDD" text-anchor="middle">RAG／评估框架／停止条件</text>
+      <text x="150" y="104" font-size="13" fill="#FCEFDD" text-anchor="middle">自己就是用户，不被 demo 骗</text>
+    </g>
+    <g transform="translate(650,500)">
+      <rect width="300" height="118" rx="12" fill="#2B6CB0"/>
+      <text x="150" y="34" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">写书 / 教学 / 布道</text>
+      <text x="150" y="60" font-size="13" fill="#DCE9F7" text-anchor="middle">把案例和方法论整理成</text>
+      <text x="150" y="82" font-size="13" fill="#DCE9F7" text-anchor="middle">可被更多人使用的东西——</text>
+      <text x="150" y="104" font-size="13" fill="#DCE9F7" text-anchor="middle">「我做过，这些对那些错」</text>
+    </g>
+  </g>
+
+  <!-- 连线 -->
+  <g stroke="#9DB2C6" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="380" y1="190" x2="526" y2="290"/>
+    <line x1="600" y1="244" x2="600" y2="244"/>
+    <line x1="600" y1="282" x2="970" y2="190"/>
+    <line x1="526" y1="374" x2="430" y2="500"/>
+    <line x1="676" y1="374" x2="790" y2="500"/>
+  </g>
+
+  <!-- 终点宣言 -->
+  <rect x="80" y="300" width="270" height="160" rx="12" fill="#1F2933"/>
+  <text x="215" y="336" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">最好的 FDE</text>
+  <text x="215" y="366" font-size="14" fill="#C9D4DF" text-anchor="middle">是让 FDE 不再需要的人——</text>
+  <text x="215" y="390" font-size="14" fill="#C9D4DF" text-anchor="middle">方法论刻进组织和产品，</text>
+  <text x="215" y="414" font-size="14" fill="#C9D4DF" text-anchor="middle">人人用 FDE 的方式看问题</text>
+  <text x="215" y="444" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">不是你变成了什么，</text>
+  <text x="215" y="464" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">是你改变了什么</text>
+</svg>

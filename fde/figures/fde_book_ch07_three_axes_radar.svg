@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">三轴验证：技术 × 数据 × 组织</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">三根轴分别打绿／黄／红，不打「差不多」——任一轴进红区 → No-Go</text>
+
+  <!-- 雷达三区 -->
+  <polygon points="400,160 200.8,505 599.2,505" fill="#E6F4EC" stroke="#C9D4DF" stroke-width="1"/>
+  <polygon points="400,230 261.4,470 538.6,470" fill="#FCEFDD"/>
+  <polygon points="400,300 322.1,435 477.9,435" fill="#FBEAEA"/>
+  <!-- 轴线 -->
+  <line x1="400" y1="390" x2="400" y2="160" stroke="#9DB2C6" stroke-width="1.5"/>
+  <line x1="400" y1="390" x2="200.8" y2="505" stroke="#9DB2C6" stroke-width="1.5"/>
+  <line x1="400" y1="390" x2="599.2" y2="505" stroke="#9DB2C6" stroke-width="1.5"/>
+
+  <!-- 轴标签 -->
+  <g font-size="16" font-weight="700" fill="#1F2933">
+    <text x="400" y="140" text-anchor="middle">技术轴</text>
+    <text x="400" y="118" font-size="12" font-weight="400" fill="#5B6B7C" text-anchor="middle">在当前约束下能做到吗</text>
+    <text x="188" y="540" text-anchor="middle">数据轴</text>
+    <text x="188" y="562" font-size="12" font-weight="400" fill="#5B6B7C" text-anchor="middle">数据能支撑吗——最易忽视</text>
+    <text x="622" y="540" text-anchor="middle">组织轴</text>
+    <text x="622" y="562" font-size="12" font-weight="400" fill="#5B6B7C" text-anchor="middle">有人真的想让它成吗</text>
+  </g>
+
+  <!-- 区带说明 -->
+  <g font-size="13">
+    <rect x="118" y="436" width="14" height="14" fill="#FBEAEA"/><text x="140" y="448" fill="#8C2F2F">红区：没有地基</text>
+    <rect x="118" y="386" width="14" height="14" fill="#FCEFDD"/><text x="140" y="398" fill="#8A4B1D">黄区：有路径需时间</text>
+    <rect x="118" y="336" width="14" height="14" fill="#E6F4EC"/><text x="140" y="348" fill="#2F855A">绿区：可以走</text>
+  </g>
+
+  <!-- 案例打分点 -->
+  <circle cx="400" cy="185" r="10" fill="#2F855A" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="288" cy="461" r="10" fill="#C05621" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="582" cy="495" r="10" fill="#2F855A" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="416" y="182" font-size="13" fill="#1F2933">案例 A 技术 🟢 成熟 LLM 范式</text>
+  <text x="302" y="484" font-size="13" fill="#1F2933">案例 A 数据 🟡 有路径需时间</text>
+  <text x="568" y="526" font-size="13" fill="#1F2933" text-anchor="end">案例 A 组织 🟢 调整定位后转绿</text>
+
+  <!-- 右侧：两轴要点卡 -->
+  <g>
+    <rect x="700" y="120" width="440" height="150" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="720" y="150" font-size="16" font-weight="700" fill="#C05621">数据轴最常见的误判</text>
+    <text x="720" y="178" font-size="14" fill="#1F2933">「数据在」≠「数据能用」——样本没拿到、</text>
+    <text x="720" y="200" font-size="14" fill="#1F2933">格式没读过，数据轴就是红的</text>
+    <text x="720" y="228" font-size="14" fill="#1F2933">数据量不是问题，数据分布才是问题；</text>
+    <text x="720" y="250" font-size="14" fill="#1F2933">标注是负债——每次业务变更都要维护</text>
+  </g>
+  <g>
+    <rect x="700" y="290" width="440" height="150" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="720" y="320" font-size="16" font-weight="700" fill="#2B6CB0">组织轴的信号清单</text>
+    <text x="720" y="348" font-size="14" fill="#1F2933">积极：Sponsor 的 KPI 与项目直接挂钩、</text>
+    <text x="720" y="370" font-size="14" fill="#1F2933">有专职对接人、一线亲口说过痛</text>
+    <text x="720" y="398" font-size="14" fill="#1F2933">危险：「试试看」态度、无 deadline、</text>
+    <text x="720" y="420" font-size="14" fill="#1F2933">有利益受损方且无沟通机制</text>
+  </g>
+  <rect x="700" y="460" width="440" height="86" rx="10" fill="#1F2933"/>
+  <text x="920" y="494" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">案例 B 是 FDE 的典型工作方式：</text>
+  <text x="920" y="520" font-size="14" fill="#C9D4DF" text-anchor="middle">先识别红轴 → 不硬推 → 把红轴变绿 → 再 Go</text>
+  <text x="920" y="538" font-size="13" fill="#C9D4DF" text-anchor="middle">「随缘」的 AI 项目百分之百死半路</text>
+</svg>

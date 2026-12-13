@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">方案决策树：从最便宜的方案开始</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">每个跳到下一级的决定都需要一个具体的、可验证的理由——不是「微调更好」，是「API 失败率 23% 压不下去」</text>
+
+  <!-- 决策流 -->
+  <g>
+    <g transform="translate(80,120)">
+      <rect width="240" height="120" rx="12" fill="#2F855A"/>
+      <text x="120" y="42" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">API 调用</text>
+      <text x="120" y="68" font-size="13" fill="#D9EDE2" text-anchor="middle">需求变化快·无 ML 运维</text>
+      <text x="120" y="88" font-size="13" fill="#D9EDE2" text-anchor="middle">调用量中等·延迟不极端</text>
+      <text x="120" y="108" font-size="12" fill="#D9EDE2" text-anchor="middle">不适合：数据不出内网·&lt;200ms</text>
+    </g>
+    <g transform="translate(80,290)">
+      <rect width="240" height="120" rx="12" fill="#4A9E6F"/>
+      <text x="120" y="42" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">自部署开源模型</text>
+      <text x="120" y="68" font-size="13" fill="#DFF0E6" text-anchor="middle">数据不出内网·量大摊薄成本</text>
+      <text x="120" y="88" font-size="13" fill="#DFF0E6" text-anchor="middle">需深度定制推理流程</text>
+      <text x="120" y="108" font-size="12" fill="#DFF0E6" text-anchor="middle">不适合：无 GPU 运维能力</text>
+    </g>
+    <g transform="translate(80,460)">
+      <rect width="240" height="120" rx="12" fill="#C05621"/>
+      <text x="120" y="42" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">微调</text>
+      <text x="120" y="68" font-size="13" fill="#FCEFDD" text-anchor="middle">垂直场景通用模型不够好</text>
+      <text x="120" y="88" font-size="13" fill="#FCEFDD" text-anchor="middle">有 ≥500 条高质量标注</text>
+      <text x="120" y="108" font-size="12" fill="#FCEFDD" text-anchor="middle">每次微调＝一次小型训练项目</text>
+    </g>
+    <g transform="translate(80,610)" height="40">
+      <rect width="240" height="50" rx="12" fill="#C53030"/>
+      <text x="120" y="24" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">从零训练</text>
+      <text x="120" y="42" font-size="12" fill="#F6D9D9" text-anchor="middle">几乎不适合任何 FDE 项目</text>
+    </g>
+  </g>
+
+  <!-- 判定问题 -->
+  <g font-size="14" fill="#1F2933">
+    <g transform="translate(360,120)">
+      <rect width="560" height="120" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-weight="600" fill="#C53030">API 能解决吗？</text>
+      <text x="20" y="62">Prompt engineering 全试过、失败率可接受、</text>
+      <text x="20" y="84">成本可控 → 停在这里。90% 的项目终点在这层。</text>
+    </g>
+    <g transform="translate(360,290)">
+      <rect width="560" height="120" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-weight="600" fill="#C53030">自部署能解决吗？</text>
+      <text x="20" y="62">合规硬约束／量大到 API 贵过 GPU ／需要控制</text>
+      <text x="20" y="84">推理流程 → 升级。团队没有 GPU 运维就不许升。</text>
+    </g>
+    <g transform="translate(360,460)">
+      <rect width="560" height="120" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+      <text x="20" y="34" font-weight="600" fill="#C53030">微调能解决吗？</text>
+      <text x="20" y="62">通用模型差距明确、标注够、有人长期维护 →</text>
+      <text x="20" y="84">升级。Prompt 能解决的不微调。</text>
+    </g>
+  </g>
+
+  <!-- 升级箭头 -->
+  <g stroke="#5B6B7C" stroke-width="2" fill="#5B6B7C">
+    <line x1="200" y1="246" x2="200" y2="282"/><polygon points="194,282 200,296 206,282"/>
+    <line x1="200" y1="416" x2="200" y2="452"/><polygon points="194,452 200,466 206,452"/>
+    <line x1="200" y1="586" x2="200" y2="604"/><polygon points="194,604 200,618 206,604"/>
+  </g>
+  <g font-size="12" fill="#8C2F2F">
+    <text x="216" y="272">失败率 23% 压不下去</text>
+    <text x="216" y="442">合规红线／成本交叉点</text>
+    <text x="216" y="602">通用模型学不会的领域知识</text>
+  </g>
+
+  <!-- 倒三角原则 -->
+  <rect x="940" y="120" width="200" height="460" rx="12" fill="#E8F0FB"/>
+  <text x="1040" y="152" font-size="15" font-weight="700" fill="#2B6CB0" text-anchor="middle">推导方向要倒过来</text>
+  <g font-size="14" fill="#1F2933" text-anchor="middle">
+    <text x="1040" y="196">用户需要什么体验</text>
+    <text x="1040" y="222">↓</text>
+    <text x="1040" y="248">系统需要什么能力</text>
+    <text x="1040" y="274">↓</text>
+    <text x="1040" y="300">AI 承担哪一部分</text>
+    <text x="1040" y="326">↓</text>
+    <text x="1040" y="352">模型选型</text>
+  </g>
+  <rect x="960" y="390" width="160" height="86" rx="8" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.5"/>
+  <text x="1040" y="418" font-size="13" fill="#1F2933" text-anchor="middle">案例 A 五个能力中</text>
+  <text x="1040" y="440" font-size="13" fill="#1F2933" text-anchor="middle">只有两个半需要 AI</text>
+  <text x="1040" y="462" font-size="13" fill="#5B6B7C" text-anchor="middle">选型是执行细节</text>
+</svg>

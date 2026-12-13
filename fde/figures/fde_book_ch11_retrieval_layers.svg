@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">检索三层架构</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">关键词管精确、语义管意图、重排管最后一刀——三层递进，不是三层都要上</text>
+
+  <!-- 查询入口 -->
+  <rect x="80" y="130" width="1040" height="70" rx="10" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+  <text x="600" y="158" font-size="15" fill="#1F2933" text-anchor="middle">用户查询：「机器开机黑屏」／「RTX-4090 多少钱」／「那个退的货咋样了」</text>
+  <text x="600" y="182" font-size="13" fill="#5B6B7C" text-anchor="middle">同一套查询，三种命中方式</text>
+
+  <!-- 三层 -->
+  <g>
+    <g transform="translate(80,230)">
+      <rect width="320" height="250" rx="12" fill="#2F855A"/>
+      <text x="160" y="44" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">第一层｜关键词 BM25</text>
+      <rect x="24" y="64" width="272" height="72" rx="8" fill="#FFFFFF" opacity="0.95"/>
+      <text x="160" y="92" font-size="13" fill="#1F2933" text-anchor="middle">毫秒级 · 精确匹配</text>
+      <text x="160" y="114" font-size="13" fill="#5B6B7C" text-anchor="middle">型号·工单号·人名</text>
+      <text x="160" y="170" font-size="13" fill="#D9EDE2" text-anchor="middle">「RTX-4090」精确命中；</text>
+      <text x="160" y="192" font-size="13" fill="#D9EDE2" text-anchor="middle">语义可能返回 4080「相似」</text>
+      <rect x="24" y="210" width="272" height="30" rx="6" fill="#2F855A"/>
+      <text x="160" y="230" font-size="12" fill="#FFFFFF" text-anchor="middle">成本最低 · 覆盖精确匹配</text>
+    </g>
+    <g transform="translate(440,230)">
+      <rect width="320" height="250" rx="12" fill="#2B6CB0"/>
+      <text x="160" y="44" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">第二层｜语义检索</text>
+      <rect x="24" y="64" width="272" height="72" rx="8" fill="#FFFFFF" opacity="0.95"/>
+      <text x="160" y="92" font-size="13" fill="#1F2933" text-anchor="middle">稍慢 · 捕获意图</text>
+      <text x="160" y="114" font-size="13" fill="#5B6B7C" text-anchor="middle">同义词·口语化</text>
+      <text x="160" y="170" font-size="13" fill="#DCE9F7" text-anchor="middle">「开机黑屏」vs「启动后显示器</text>
+      <text x="160" y="192" font-size="13" fill="#DCE9F7" text-anchor="middle">不亮」关键词零重叠语义相同</text>
+      <rect x="24" y="210" width="272" height="30" rx="6" fill="#2B6CB0"/>
+      <text x="160" y="230" font-size="12" fill="#FFFFFF" text-anchor="middle">只补关键词低于阈值的部分</text>
+    </g>
+    <g transform="translate(800,230)">
+      <rect width="320" height="250" rx="12" fill="#C05621"/>
+      <text x="160" y="44" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">第三层｜重排序 Reranker</text>
+      <rect x="24" y="64" width="272" height="72" rx="8" fill="#FFFFFF" opacity="0.95"/>
+      <text x="160" y="92" font-size="13" fill="#1F2933" text-anchor="middle">合并候选 top 20–30</text>
+      <text x="160" y="114" font-size="13" fill="#5B6B7C" text-anchor="middle">更强模型精排取 top 3–5</text>
+      <text x="160" y="170" font-size="13" fill="#FCEFDD" text-anchor="middle">质量远高于初排——</text>
+      <text x="160" y="192" font-size="13" fill="#FCEFDD" text-anchor="middle">贵，但只跑 20 条不跑 100 万条</text>
+      <rect x="24" y="210" width="272" height="30" rx="6" fill="#C05621"/>
+      <text x="160" y="230" font-size="12" fill="#FFFFFF" text-anchor="middle">最后一刀交给最强模型</text>
+    </g>
+  </g>
+
+  <!-- 幻觉提醒 -->
+  <rect x="80" y="510" width="1040" height="130" rx="10" fill="#FBEAEA"/>
+  <text x="600" y="542" font-size="16" font-weight="700" fill="#C53030" text-anchor="middle">RAG 的幻觉主要来源是检索端，不是生成端</text>
+  <text x="600" y="568" font-size="14" fill="#1F2933" text-anchor="middle">模型忠实地基于错误检索结果生成答案——没在编，是被喂了错误食材做了菜</text>
+  <text x="600" y="594" font-size="14" font-weight="600" fill="#8C2F2F" text-anchor="middle">排查 RAG 第一站不看模型输出，看检索日志：命中了什么？包含正确答案吗？模型用没用？</text>
+  <text x="600" y="618" font-size="14" fill="#5B6B7C" text-anchor="middle">失败的不是检索——是信息在被检索之前就已经坏了（切片切断·新旧并存·表格毁掉）</text>
+</svg>

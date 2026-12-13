@@ -32,7 +32,7 @@ Agent 的"智能"不在于推理链多复杂。在于你设计的停止条件和
 
 ## 可靠性乘法法则
 
-[此处配图：Agent 可靠性乘法法则]
+![Agent 可靠性乘法法则](../figures/fde_book_ch12_reliability_multiplication.svg)
 
 每步独立成功率相乘。
 
@@ -60,7 +60,7 @@ FDE 设计 Agent 第一反应不是"能加多少步"。是"最少需要多少步
 
 ## 人机协作黄金分割线
 
-[此处配图：人机协作黄金分割线——什么全自动、什么要审批、什么永远人做]
+![人机协作黄金分割线](../figures/fde_book_ch12_human_ai_line.svg)
 
 FDE 设计 Agent 最重要的决策，也是业界谈得最少的。
 

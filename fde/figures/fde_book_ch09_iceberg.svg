@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">AI 冰山模型</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">水面以上 15–20%，水面以下 80–85%——不性感、没 demo 效果，但水面以下才决定生死</text>
+
+  <!-- 海面 -->
+  <rect x="70" y="180" width="1060" height="430" rx="14" fill="#E8F0FB"/>
+  <line x1="70" y1="180" x2="1130" y2="180" stroke="#2B6CB0" stroke-width="2"/>
+  <text x="90" y="170" font-size="14" fill="#2B6CB0">水面上——外界看到的</text>
+  <text x="1108" y="596" font-size="14" fill="#2B6CB0" text-anchor="end">水面下——FDE 的真实工作量</text>
+
+  <!-- 冰山尖 -->
+  <polygon points="600,182 520,180 560,120 600,140 640,110 680,180" fill="#B9CFEA" stroke="#2B6CB0" stroke-width="1.5"/>
+  <g font-size="14" fill="#1F2933" text-anchor="middle">
+    <text x="905" y="150">模型推理 · API 调用 · 输出结果</text>
+    <text x="905" y="172" font-size="13" fill="#5B6B7C">demo 给老板看的就是这一角（15–20%）</text>
+    <line x1="688" y1="150" x2="790" y2="152" stroke="#9DB2C6" stroke-width="1.5"/>
+  </g>
+
+  <!-- 冰山水下主体 -->
+  <polygon points="520,180 680,180 800,420 740,600 460,600 380,400" fill="#7A9CC6" opacity="0.55"/>
+
+  <!-- 水下清单 -->
+  <g font-size="15" fill="#1F2933">
+    <g transform="translate(150,230)">
+      <rect width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="29" text-anchor="middle">数据清洗与预处理</text>
+      <rect y="56" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="85" text-anchor="middle">输入输出格式规范</text>
+      <rect y="112" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="141" text-anchor="middle">Prompt 版本管理</text>
+      <rect y="168" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="197" text-anchor="middle">评估框架与测试集</text>
+    </g>
+    <g transform="translate(480,230)">
+      <rect width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="29" text-anchor="middle">异常检测与兜底策略</text>
+      <rect y="56" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="85" text-anchor="middle">延迟与成本监控</text>
+      <rect y="112" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="141" text-anchor="middle">用户反馈搜集</text>
+      <rect y="168" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="197" text-anchor="middle">知识库维护</text>
+    </g>
+    <g transform="translate(810,230)">
+      <rect width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="29" text-anchor="middle">权限与安全</text>
+      <rect y="56" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="85" text-anchor="middle">运维文档与 Runbook</text>
+      <rect y="112" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#C9D4DF" stroke-width="1.5"/><text x="150" y="141" text-anchor="middle">用户培训与预期管理</text>
+      <rect y="168" width="300" height="46" rx="8" fill="#FCEFDD" stroke="#C05621" stroke-width="1.5"/><text x="150" y="197" text-anchor="middle" fill="#8A4B1D">时间表里只排模型＝只完成 20%</text>
+    </g>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="70" y="540" width="1060" height="56" rx="10" fill="#1F2933"/>
+  <text x="600" y="574" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">模型是 AI 系统里最不值钱的零件——可以换；水下的东西跟业务、用户、数据长在一起，换不掉</text>
+</svg>

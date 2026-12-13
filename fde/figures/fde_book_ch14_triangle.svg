@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="60" y="58" font-size="24" font-weight="700" fill="#1F2933">AI 三元悖论：成本 · 延迟 · 质量，只能挑两角</text>
+  <text x="60" y="86" font-size="15" fill="#5B6B7C">选两角，第三角自动确定；最差状况是没意识到在做权衡，以为三个都能好</text>
+
+  <!-- 三角 -->
+  <polygon points="600,140 300,540 900,540" fill="#F7FAFC" stroke="#1F2933" stroke-width="2"/>
+  <g font-size="20" font-weight="700" fill="#1F2933" text-anchor="middle">
+    <text x="600" y="122">质量</text>
+    <text x="252" y="570">成本</text>
+    <text x="948" y="570">延迟</text>
+  </g>
+  <!-- 三条边组合 -->
+  <g font-size="15" font-weight="600">
+    <rect x="380" y="300" width="210" height="76" rx="10" fill="#E8F0FB" stroke="#2B6CB0" stroke-width="1.5"/>
+    <text x="485" y="330" fill="#2B6CB0" text-anchor="middle">低成本＋高质量</text>
+    <text x="485" y="356" fill="#5B6B7C" text-anchor="middle" font-weight="400">＝ 高延迟（便宜模型反复验证）</text>
+    <rect x="620" y="300" width="210" height="76" rx="10" fill="#E6F4EC" stroke="#2F855A" stroke-width="1.5"/>
+    <text x="725" y="330" fill="#2F855A" text-anchor="middle">低延迟＋高质量</text>
+    <text x="725" y="356" fill="#5B6B7C" text-anchor="middle" font-weight="400">＝ 高成本（GPU 专用推理）</text>
+    <rect x="500" y="450" width="210" height="76" rx="10" fill="#FBEAEA" stroke="#C53030" stroke-width="1.5"/>
+    <text x="605" y="480" fill="#C53030" text-anchor="middle">低成本＋低延迟</text>
+    <text x="605" y="506" fill="#5B6B7C" text-anchor="middle" font-weight="400">＝ 低质量（小模型省计算）</text>
+  </g>
+
+  <!-- 中心结论 -->
+  <text x="600" y="620" font-size="14" fill="#5B6B7C" text-anchor="middle">大多数场景选「低成本＋高质量」接受延迟；规模化阶段切到「低延迟＋高质量」接受成本</text>
+
+  <!-- 右侧案例卡 -->
+  <g>
+    <rect x="960" y="120" width="180" height="500" rx="12" fill="#F7FAFC" stroke="#C9D4DF" stroke-width="1.5"/>
+    <text x="1050" y="152" font-size="15" font-weight="700" fill="#1F2933" text-anchor="middle">案例 B：3.2 秒要不要压到 1 秒</text>
+    <g font-size="13" fill="#1F2933">
+      <rect x="976" y="170" width="148" height="90" rx="8" fill="#FBEAEA"/>
+      <text x="1050" y="196" text-anchor="middle">换小模型</text>
+      <text x="1050" y="220" text-anchor="middle">延迟 0.8 秒</text>
+      <text x="1050" y="242" text-anchor="middle">可发送率 67→51%</text>
+      <rect x="976" y="272" width="148" height="90" rx="8" fill="#FCEFDD"/>
+      <text x="1050" y="298" text-anchor="middle">GPU 自部署</text>
+      <text x="1050" y="322" text-anchor="middle">延迟 0.9 秒</text>
+      <text x="1050" y="344" text-anchor="middle">月成本＋4000 刀</text>
+      <rect x="976" y="374" width="148" height="90" rx="8" fill="#E6F4EC" stroke="#2F855A" stroke-width="2"/>
+      <text x="1050" y="400" text-anchor="middle" font-weight="700">保持现状 ✓</text>
+      <text x="1050" y="424" text-anchor="middle">延迟 3.2 秒</text>
+      <text x="1050" y="446" text-anchor="middle">写邮件要 12 分钟</text>
+      <text x="1050" y="486" text-anchor="middle" font-size="12" fill="#5B6B7C">3 秒等待在 12 分钟</text>
+      <text x="1050" y="504" text-anchor="middle" font-size="12" fill="#5B6B7C">工作流里不是瓶颈</text>
+      <text x="1050" y="536" text-anchor="middle" font-size="12" fill="#2F855A" font-weight="600">设成本交叉点</text>
+      <text x="1050" y="554" text-anchor="middle" font-size="12" fill="#2F855A" font-weight="600">作为切换条件</text>
+    </g>
+  </g>
+
+  <!-- 感知阈值 -->
+  <g font-size="13" fill="#5B6B7C">
+    <text x="70" y="646">感知阈值：&lt;200ms 即时 ｜ 200ms–1s 有点延迟 ｜ 1–3s 可接受 ｜ 3–10s 烦躁 ｜ &gt;10s 以为系统坏了</text>
+  </g>
+</svg>

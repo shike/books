@@ -55,7 +55,9 @@
 
 没人能一次写出好 Prompt。和代码一样。
 
-FDE 的 Prompt 工作流：[此处配图：Prompt 迭代工作流]
+FDE 的 Prompt 工作流：
+
+![Prompt 迭代工作流](../figures/fde_book_ch10_prompt_workflow.svg)
 
 1. 写第一版，基于对任务的理解
 2. 在 20 条真实 case 上测试
