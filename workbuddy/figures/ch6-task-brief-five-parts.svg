@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">任务书的五个部分</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">你不说出口的那句，它不会问，只会替你猜</text>
+
+  <!-- 任务书版面 -->
+  <rect x="50" y="100" width="590" height="360" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="50" y="100" width="590" height="40" rx="10" fill="#0e2a47"/>
+  <rect x="50" y="126" width="590" height="14" fill="#0e2a47"/>
+  <text x="70" y="126" font-size="16" font-weight="700" fill="#FFFFFF">一份完整的任务书 · 以周报任务书为例</text>
+
+  <!-- 第一部分 -->
+  <circle cx="78" cy="172" r="13" fill="#f2a33c"/><text x="78" y="177" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">1</text>
+  <text x="104" y="177" font-size="15" font-weight="700" fill="#0e2a47">背景与材料</text>
+  <text x="250" y="166" font-size="14" fill="#3d4d5d">读素材目录，四类文件</text>
+  <text x="250" y="188" font-size="14" fill="#3d4d5d">群记录优先级放最低</text>
+  <line x1="50" y1="204" x2="640" y2="204" stroke="#e2e8ee" stroke-width="1"/>
+
+  <!-- 第二部分 -->
+  <circle cx="78" cy="236" r="13" fill="#f2a33c"/><text x="78" y="241" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">2</text>
+  <text x="104" y="241" font-size="15" font-weight="700" fill="#0e2a47">目标与读者</text>
+  <text x="250" y="230" font-size="14" fill="#3d4d5d">给直属老板，早会两分钟</text>
+  <text x="250" y="252" font-size="14" fill="#3d4d5d">之后可能拿去向上汇报</text>
+  <line x1="50" y1="268" x2="640" y2="268" stroke="#e2e8ee" stroke-width="1"/>
+
+  <!-- 第三部分 -->
+  <circle cx="78" cy="300" r="13" fill="#f2a33c"/><text x="78" y="305" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">3</text>
+  <text x="104" y="305" font-size="15" font-weight="700" fill="#0e2a47">约束</text>
+  <text x="250" y="294" font-size="14" fill="#3d4d5d">600 字内，最坏事放首段</text>
+  <text x="250" y="316" font-size="14" fill="#3d4d5d">推测一律标（未证实）</text>
+  <line x1="50" y1="332" x2="640" y2="332" stroke="#e2e8ee" stroke-width="1"/>
+
+  <!-- 第四部分 -->
+  <circle cx="78" cy="364" r="13" fill="#f2a33c"/><text x="78" y="369" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">4</text>
+  <text x="104" y="369" font-size="15" font-weight="700" fill="#0e2a47">交付格式</text>
+  <text x="250" y="358" font-size="14" fill="#3d4d5d">Markdown，行动项用表</text>
+  <text x="250" y="380" font-size="14" fill="#3d4d5d">存为「周报-1220-初稿」</text>
+  <line x1="50" y1="396" x2="640" y2="396" stroke="#e2e8ee" stroke-width="1"/>
+
+  <!-- 第五部分 -->
+  <circle cx="78" cy="428" r="13" fill="#f2a33c"/><text x="78" y="433" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">5</text>
+  <text x="104" y="433" font-size="15" font-weight="700" fill="#0e2a47">验收标准</text>
+  <text x="250" y="422" font-size="14" fill="#3d4d5d">四个动词逐处给出处</text>
+  <text x="250" y="444" font-size="14" fill="#3d4d5d">查不到的列进待核清单</text>
+
+  <!-- 右侧三张注卡 -->
+  <g>
+    <rect x="660" y="100" width="250" height="104" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="676" y="118" width="10" height="10" fill="#f2a33c"/>
+    <text x="694" y="128" font-size="15" font-weight="700" fill="#0e2a47">快速检验法</text>
+    <text x="676" y="154" font-size="14" fill="#3d4d5d">递给不知情的同事</text>
+    <text x="676" y="175" font-size="14" fill="#3d4d5d">他开口问的第一个问题</text>
+    <text x="676" y="196" font-size="14" font-weight="700" fill="#a86112">就是缺的那部分</text>
+  </g>
+  <g>
+    <rect x="660" y="216" width="250" height="104" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="676" y="234" width="10" height="10" fill="#f2a33c"/>
+    <text x="694" y="244" font-size="15" font-weight="700" fill="#0e2a47">任务书的复利</text>
+    <text x="676" y="270" font-size="14" fill="#3d4d5d">存进收藏，改日期即用</text>
+    <text x="676" y="291" font-size="14" fill="#3d4d5d">删掉 AI 指令即交办单</text>
+    <text x="676" y="312" font-size="14" fill="#3d4d5d">一份成本，两处收益</text>
+  </g>
+  <g>
+    <rect x="660" y="332" width="250" height="104" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="676" y="350" width="10" height="10" fill="#f2a33c"/>
+    <text x="694" y="360" font-size="15" font-weight="700" fill="#0e2a47">长短跟着分量走</text>
+    <text x="676" y="386" font-size="14" fill="#3d4d5d">署名出去的用完整版</text>
+    <text x="676" y="407" font-size="14" fill="#3d4d5d">顺手小事一句话就够</text>
+    <text x="676" y="428" font-size="14" fill="#3d4d5d">别让仪式感拖住你</text>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="50" y="484" width="860" height="48" rx="10" fill="#0e2a47"/>
+  <text x="480" y="514" font-size="15" fill="#FFFFFF" text-anchor="middle">派活，不是问问题——验收人只能是你</text>
+</svg>

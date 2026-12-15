@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="500" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">个人成本盘点的输入与产出</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">一次二十分钟——产出只有一句话：最贵的习惯，连同改法</text>
+
+  <!-- 输入 -->
+  <g>
+    <rect x="50" y="100" width="260" height="270" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="50" y="100" width="260" height="38" rx="10" fill="#0e2a47"/>
+    <rect x="50" y="124" width="260" height="14" fill="#0e2a47"/>
+    <text x="66" y="125" font-size="15" font-weight="700" fill="#FFFFFF">输入 · 二十分钟的原料</text>
+    <rect x="64" y="150" width="232" height="64" rx="8" fill="#FFFFFF" stroke="#dfe6ec" stroke-width="1"/>
+    <text x="76" y="174" font-size="15" font-weight="700" fill="#0e2a47">右栏 · 消耗分布</text>
+    <text x="76" y="198" font-size="14" fill="#3d4d5d">各场景本月消耗与次数</text>
+    <rect x="64" y="224" width="232" height="84" rx="8" fill="#FFFFFF" stroke="#dfe6ec" stroke-width="1"/>
+    <text x="76" y="248" font-size="15" font-weight="700" fill="#0e2a47">设置 · 报表导出</text>
+    <text x="76" y="272" font-size="14" fill="#3d4d5d">日期 · 类型 · 模型</text>
+    <text x="76" y="294" font-size="14" fill="#3d4d5d">用量 · Credits · 时长</text>
+    <text x="66" y="336" font-size="14" fill="#7a8a99">导出一周明细就够盘点</text>
+  </g>
+  <line x1="312" y1="235" x2="352" y2="235" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="352,229 360,235 352,241" fill="#0e2a47"/>
+
+  <!-- 加工 -->
+  <g>
+    <rect x="360" y="100" width="260" height="270" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="360" y="100" width="260" height="38" rx="10" fill="#0e2a47"/>
+    <rect x="360" y="124" width="260" height="14" fill="#0e2a47"/>
+    <text x="376" y="125" font-size="15" font-weight="700" fill="#FFFFFF">加工 · 算两笔数，问一句</text>
+    <text x="490" y="166" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">先归进你的场景桶</text>
+    <text x="490" y="190" font-size="14" fill="#3d4d5d" text-anchor="middle">周报·材料·数据·问答·长任务</text>
+    <rect x="374" y="208" width="232" height="64" rx="8" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="490" y="234" font-size="15" font-weight="700" fill="#a86112" text-anchor="middle">单次平均成本 × 频次</text>
+    <text x="490" y="258" font-size="14" fill="#3d4d5d" text-anchor="middle">＝这一桶的真实开销</text>
+    <text x="490" y="300" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">只答一个问题：</text>
+    <text x="490" y="326" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">最贵的桶，值不值？</text>
+  </g>
+  <line x1="622" y1="235" x2="662" y2="235" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="662,229 670,235 662,241" fill="#0e2a47"/>
+
+  <!-- 产出 -->
+  <g>
+    <rect x="670" y="100" width="260" height="270" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="670" y="100" width="260" height="38" rx="10" fill="#0e2a47"/>
+    <rect x="670" y="124" width="260" height="14" fill="#0e2a47"/>
+    <text x="686" y="125" font-size="15" font-weight="700" fill="#FFFFFF">产出 · 一句话</text>
+    <rect x="684" y="150" width="232" height="72" rx="8" fill="#f2a33c"/>
+    <text x="800" y="182" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">最贵的一个习惯＋改法</text>
+    <text x="800" y="208" font-size="14" fill="#0e2a47" text-anchor="middle">一次改一个，观察一周</text>
+    <rect x="684" y="236" width="232" height="76" rx="8" fill="#FFFFFF" stroke="#dfe6ec" stroke-width="1"/>
+    <text x="696" y="260" font-size="15" font-weight="700" fill="#0e2a47">顺手查：工作目录</text>
+    <text x="696" y="284" font-size="14" fill="#3d4d5d">堆得太满，开头白扫</text>
+    <text x="696" y="304" font-size="14" fill="#3d4d5d">每周五清一次目录</text>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="50" y="400" width="860" height="70" rx="10" fill="#0e2a47"/>
+  <text x="480" y="428" font-size="15" fill="#FFFFFF" text-anchor="middle">三处仪表盘：平时不看 · 一周看一次分布 · 一月对一次总账</text>
+  <text x="480" y="454" font-size="14" fill="#f2d9b0" text-anchor="middle">换算：1 元 ≈ 一千 Credits——先问换回来的时间值不值</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">锯齿状边界</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">边界不是平滑直线，是锯齿线</text>
+  <text x="48" y="84" font-size="14" fill="#5b6b7c">只差一小步，两侧隔着一条沟</text>
+
+  <!-- 亮侧 / 暗侧 标记 -->
+  <text x="56" y="170" font-size="14" font-weight="700" fill="#b26a12">亮侧</text>
+  <text x="56" y="352" font-size="14" font-weight="700" fill="#0e2a47">暗侧</text>
+
+  <!-- 锯齿线 -->
+  <path d="M110,260 L170,190 L232,330 L294,190 L356,330 L418,190 L480,330 L542,190 L604,330 L666,190 L728,330 L790,190 L852,330 L912,260" fill="none" stroke="#0e2a47" stroke-width="2.5"/>
+
+  <!-- 亮侧任务（峰） -->
+  <g text-anchor="middle" font-size="14" fill="#b26a12">
+    <rect x="120" y="148" width="100" height="30" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="170" y="168">周报初稿</text>
+    <rect x="244" y="148" width="100" height="30" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="294" y="168">违约金检索</text>
+    <rect x="368" y="148" width="100" height="30" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="418" y="168">报告摘要</text>
+    <rect x="492" y="148" width="100" height="30" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="542" y="168">催款函措辞</text>
+    <rect x="616" y="148" width="100" height="30" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="666" y="168">投标文件通读</text>
+    <rect x="740" y="148" width="100" height="30" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="790" y="168">查订单状态</text>
+  </g>
+  <g stroke="#b9c2cc" stroke-width="1">
+    <line x1="170" y1="178" x2="170" y2="190"/>
+    <line x1="294" y1="178" x2="294" y2="190"/>
+    <line x1="418" y1="178" x2="418" y2="190"/>
+    <line x1="542" y1="178" x2="542" y2="190"/>
+    <line x1="666" y1="178" x2="666" y2="190"/>
+    <line x1="790" y1="178" x2="790" y2="190"/>
+  </g>
+
+  <!-- 暗侧任务（谷） -->
+  <g text-anchor="middle" font-size="14" fill="#ffffff">
+    <rect x="176" y="336" width="112" height="30" rx="6" fill="#0e2a47"/>
+    <text x="232" y="356">战略复盘</text>
+    <rect x="300" y="336" width="112" height="30" rx="6" fill="#0e2a47"/>
+    <text x="356" y="356">最不利条款</text>
+    <rect x="424" y="336" width="112" height="30" rx="6" fill="#0e2a47"/>
+    <text x="480" y="356">数字有没有错</text>
+    <rect x="548" y="336" width="112" height="30" rx="6" fill="#0e2a47"/>
+    <text x="604" y="356">该不该发函</text>
+    <rect x="672" y="336" width="112" height="30" rx="6" fill="#0e2a47"/>
+    <text x="728" y="356">星号条款判定</text>
+    <rect x="796" y="336" width="112" height="30" rx="6" fill="#0e2a47"/>
+    <text x="852" y="356">谈补偿方案</text>
+  </g>
+  <g stroke="#b9c2cc" stroke-width="1">
+    <line x1="232" y1="330" x2="232" y2="336"/>
+    <line x1="356" y1="330" x2="356" y2="336"/>
+    <line x1="480" y1="330" x2="480" y2="336"/>
+    <line x1="604" y1="330" x2="604" y2="336"/>
+    <line x1="728" y1="330" x2="728" y2="336"/>
+    <line x1="852" y1="330" x2="852" y2="336"/>
+  </g>
+
+  <text x="908" y="402" text-anchor="end" font-size="14" fill="#5b6b7c">锯齿会外推，「上次不行」会过期</text>
+
+  <!-- 判据与三堆 -->
+  <rect x="48" y="428" width="864" height="104" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="72" y="466" font-size="16" font-weight="700" fill="#0e2a47">两把尺子</text>
+  <text x="72" y="492" font-size="14" fill="#5b6b7c">一看：错了多久被发现</text>
+  <text x="72" y="514" font-size="14" fill="#5b6b7c">二算：错了要赔多少</text>
+  <rect x="330" y="446" width="170" height="68" rx="8" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="415" y="472" text-anchor="middle" font-size="16" font-weight="700" fill="#b26a12">交</text>
+  <text x="415" y="496" text-anchor="middle" font-size="14" fill="#0e2a47">错一眼可见，重做结清</text>
+  <rect x="516" y="446" width="170" height="68" rx="8" fill="#0e2a47"/>
+  <text x="601" y="472" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">留</text>
+  <text x="601" y="496" text-anchor="middle" font-size="14" fill="#d7e0ea">错了晚发现，代价是事故</text>
+  <rect x="702" y="446" width="170" height="68" rx="8" fill="#ffffff" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="787" y="472" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">试</text>
+  <text x="787" y="496" text-anchor="middle" font-size="14" fill="#5b6b7c">拿不准，试点回填</text>
+</svg>

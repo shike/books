@@ -2,8 +2,8 @@
 
 > 让非技术人用 AI 做出真实、可收款、可维护的产品
 
-**作者**:[施可 (Shi Ke)](https://shike.github.io/) — 水滴跃动 Dropleap 创始人 / 中科大软工硕士
-**联系**:shike@dropleap.cn | [官网](https://dropleap.cn/) | [GitHub](https://github.com/shike)
+**作者**：[施可 (Shi Ke)](https://shike.github.io/) — 水滴跃动 Dropleap 创始人 / 中科大软工硕士
+**联系**：shike@dropleap.cn | [官网](https://dropleap.cn/) | [GitHub](https://github.com/shike)
 
 ---
 
@@ -27,16 +27,16 @@
 
 ## 📑 如何阅读
 
-- **在线阅读**:[目录 SUMMARY](./SUMMARY.md),从前言开始按章阅读
-- **整本下载**:[AI Coding：人人都是程序员.pdf](./AI Coding：人人都是程序员.pdf)
-- **配套资源**:[assets/](./assets/) — 每章 1 个完整提示词、4 张一页纸速查表，可单独取用
+- **在线阅读**：[目录 SUMMARY](./SUMMARY.md),从前言开始按章阅读
+- **整本下载**：[AI Coding：人人都是程序员.pdf](./AI Coding：人人都是程序员.pdf)
+- **配套资源**：[assets/](./assets/) — 每章 1 个完整提示词、4 张一页纸速查表，可单独取用
 
-书末资源:[关于作者](./promotion/about_author.md) · [工具清单](./promotion/tools.md) · [术语表](./promotion/glossary.md) · [后记](./promotion/epilogue.md)
+书末资源：[关于作者](./promotion/about_author.md) · [工具清单](./promotion/tools.md) · [术语表](./promotion/glossary.md) · [后记](./promotion/epilogue.md)
 
-发现内容错误?请通过[勘误表与反馈入口](./promotion/corrections.md)告诉我们。
+发现内容错误？请通过[勘误表与反馈入口](./promotion/corrections.md)告诉我们。
 
 ---
 
 ## 📜 许可证
 
-本书内容采用 **CC BY-NC-SA 4.0** 许可证 — 署名-非商业-相同方式共享,详见 [assets/LICENSE](./assets/LICENSE)(顶层 [LICENSE](../LICENSE) 同口径)。
+本书内容采用 **CC BY-NC-SA 4.0** 许可证 — 署名-非商业-相同方式共享，详见 [assets/LICENSE](./assets/LICENSE)(顶层 [LICENSE](../LICENSE) 同口径)。

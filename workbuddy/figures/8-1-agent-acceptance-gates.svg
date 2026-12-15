@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">Agent 任务验收的四道闸</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">让每一次「完成」自带证据——半分钟判断可信不可信</text>
+
+  <!-- 管线 -->
+  <rect x="50" y="104" width="125" height="52" rx="8" fill="#eef1f5" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="112" y="126" font-size="15" font-weight="700" fill="#3d4d5d" text-anchor="middle">任务跑完</text>
+  <text x="112" y="147" font-size="14" fill="#7a8a99" text-anchor="middle">状态：已完成</text>
+  <line x1="175" y1="130" x2="785" y2="130" stroke="#b9c2cc" stroke-width="3"/>
+  <rect x="785" y="104" width="125" height="52" rx="8" fill="#0e2a47"/>
+  <text x="847" y="126" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">你的验收位</text>
+  <text x="847" y="147" font-size="14" fill="#f2d9b0" text-anchor="middle">半分钟定可信</text>
+
+  <!-- 闸门 -->
+  <rect x="228" y="108" width="44" height="44" rx="8" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="250" y="136" font-size="18" font-weight="700" fill="#0e2a47" text-anchor="middle">1</text>
+  <line x1="250" y1="152" x2="250" y2="190" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="393" y="108" width="44" height="44" rx="8" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="415" y="136" font-size="18" font-weight="700" fill="#0e2a47" text-anchor="middle">2</text>
+  <line x1="415" y1="152" x2="415" y2="190" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="558" y="108" width="44" height="44" rx="8" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="580" y="136" font-size="18" font-weight="700" fill="#0e2a47" text-anchor="middle">3</text>
+  <line x1="580" y1="152" x2="580" y2="190" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="723" y="108" width="44" height="44" rx="8" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="745" y="136" font-size="18" font-weight="700" fill="#0e2a47" text-anchor="middle">4</text>
+  <line x1="745" y1="152" x2="745" y2="190" stroke="#b9c2cc" stroke-width="1.5"/>
+
+  <!-- 闸 1 -->
+  <g>
+    <rect x="175" y="190" width="150" height="178" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="250" y="216" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">通知带证据</text>
+    <g font-size="14" fill="#3d4d5d" text-anchor="middle">
+      <text x="250" y="246">读了哪些文件</text>
+      <text x="250" y="272">关键合计数</text>
+      <text x="250" y="298">产出路径</text>
+      <text x="250" y="324">模型与花费</text>
+      <text x="250" y="350" fill="#a86112" font-weight="700">看完有基本预期</text>
+    </g>
+  </g>
+
+  <!-- 闸 2 -->
+  <g>
+    <rect x="340" y="190" width="150" height="178" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="415" y="216" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">标准进任务书</text>
+    <g font-size="14" fill="#3d4d5d" text-anchor="middle">
+      <text x="415" y="246">与财务口径对账</text>
+      <text x="415" y="272">偏差超标标异常</text>
+      <text x="415" y="298">产出行数核对</text>
+      <text x="415" y="324">解析失败就中止</text>
+    </g>
+  </g>
+
+  <!-- 闸 3 -->
+  <g>
+    <rect x="505" y="190" width="150" height="178" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="580" y="216" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">重试有上限</text>
+    <g font-size="14" fill="#3d4d5d" text-anchor="middle">
+      <text x="580" y="246">重试 3–5 次</text>
+      <text x="580" y="272">间隔拉开躲风暴</text>
+      <text x="580" y="298">到顶显式提醒</text>
+      <text x="580" y="324">连续失败即暂停</text>
+    </g>
+  </g>
+
+  <!-- 闸 4 -->
+  <g>
+    <rect x="670" y="190" width="150" height="178" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="745" y="216" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">抽检是制度</text>
+    <g font-size="14" fill="#3d4d5d" text-anchor="middle">
+      <text x="745" y="246">每周抽一份</text>
+      <text x="745" y="272">对回源头数据</text>
+      <text x="745" y="298">每月翻运行记录</text>
+      <text x="745" y="324">一行字留痕</text>
+    </g>
+  </g>
+
+  <!-- 注 -->
+  <text x="480" y="404" font-size="14" fill="#5b6b7c" text-anchor="middle">四道闸不必一次装齐：先装一、三道，跑顺再补二、四道</text>
+
+  <!-- 底条 -->
+  <rect x="50" y="478" width="860" height="62" rx="10" fill="#0e2a47"/>
+  <text x="480" y="504" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">状态栏的「已完成」，证明不了结果能用</text>
+  <text x="480" y="528" font-size="14" fill="#f2d9b0" text-anchor="middle">失败处理是质量闸门，也是钱包闸门</text>
+</svg>

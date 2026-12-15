@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="40" y="46" font-size="20" font-weight="700" fill="#0e2a47">共享池的分法与三条权限线</text>
+  <text x="40" y="72" font-size="14" fill="#5b6b7c">先限速查账，再谈补预算</text>
+
+  <!-- 左：池子怎么分 -->
+  <text x="50" y="112" font-size="16" font-weight="700" fill="#0e2a47">池子怎么分</text>
+  <text x="50" y="136" font-size="14" fill="#5b6b7c">三种种法，各有各的病</text>
+
+  <rect x="50" y="152" width="205" height="60" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="152" y="178" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">全共享</text>
+  <text x="152" y="200" font-size="14" fill="#b5432e" text-anchor="middle">一条任务能烧穿</text>
+
+  <rect x="275" y="152" width="205" height="60" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="377" y="178" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">全拆分</text>
+  <text x="377" y="200" font-size="14" fill="#b5432e" text-anchor="middle">闲置·协作没人干</text>
+
+  <text x="50" y="246" font-size="15" font-weight="700" fill="#c0761f">混合制：二十人以上多选它</text>
+  <text x="50" y="282" font-size="14" fill="#33465c">席位个人额度</text>
+  <rect x="170" y="264" width="22" height="22" rx="4" fill="#3d5a78"/>
+  <rect x="200" y="264" width="22" height="22" rx="4" fill="#3d5a78"/>
+  <rect x="230" y="264" width="22" height="22" rx="4" fill="#3d5a78"/>
+  <rect x="260" y="264" width="22" height="22" rx="4" fill="#3d5a78"/>
+  <rect x="290" y="264" width="22" height="22" rx="4" fill="#3d5a78"/>
+  <rect x="320" y="264" width="22" height="22" rx="4" fill="#3d5a78"/>
+  <text x="354" y="281" font-size="14" fill="#5b6b7c">保日常</text>
+
+  <text x="50" y="340" font-size="14" fill="#33465c">共享池</text>
+  <rect x="130" y="316" width="180" height="36" fill="#0e2a47"/>
+  <rect x="310" y="316" width="90" height="36" fill="#3d5a78"/>
+  <rect x="400" y="316" width="70" height="36" fill="#f2a33c"/>
+  <text x="220" y="339" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">部门池</text>
+  <text x="355" y="339" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">项目池</text>
+  <text x="435" y="339" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">储备</text>
+
+  <text x="50" y="382" font-size="14" fill="#33465c">项目池到期就收回</text>
+  <text x="50" y="408" font-size="14" fill="#33465c">部门池按季度重算</text>
+  <text x="50" y="434" font-size="14" fill="#33465c">储备池接培训突发</text>
+  <text x="50" y="460" font-size="14" fill="#5b6b7c">个人额度月清不滚存</text>
+
+  <!-- 右：三条权限线 -->
+  <text x="530" y="112" font-size="16" font-weight="700" fill="#0e2a47">三条权限线</text>
+  <text x="530" y="136" font-size="14" fill="#5b6b7c">卡在上线之前</text>
+
+  <g>
+    <rect x="530" y="160" width="380" height="92" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="530" y="160" width="6" height="92" rx="3" fill="#f2a33c"/>
+    <text x="556" y="190" font-size="16" font-weight="700" fill="#0e2a47">① 谁能建共享任务</text>
+    <text x="556" y="216" font-size="14" fill="#33465c">管理员与各组负责人</text>
+    <text x="556" y="238" font-size="14" fill="#33465c">申请挂频率与月耗</text>
+  </g>
+  <g>
+    <rect x="530" y="268" width="380" height="92" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="530" y="268" width="6" height="92" rx="3" fill="#f2a33c"/>
+    <text x="556" y="298" font-size="16" font-weight="700" fill="#0e2a47">② 谁能审技能入库</text>
+    <text x="556" y="324" font-size="14" fill="#33465c">审任务书也审成本</text>
+    <text x="556" y="346" font-size="14" fill="#33465c">贵的先议价再上架</text>
+  </g>
+  <g>
+    <rect x="530" y="376" width="380" height="92" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="530" y="376" width="6" height="92" rx="3" fill="#f2a33c"/>
+    <text x="556" y="406" font-size="16" font-weight="700" fill="#0e2a47">③ 谁能看账单</text>
+    <text x="556" y="432" font-size="14" fill="#33465c">管理员财务两三名</text>
+    <text x="556" y="454" font-size="14" fill="#b5432e">看账不看内容</text>
+  </g>
+
+  <!-- 底部结论 -->
+  <rect x="50" y="492" width="860" height="52" rx="8" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="480" y="524" font-size="16" font-weight="700" fill="#8a5514" text-anchor="middle">额度跟场景价值，不跟人头</text>
+</svg>

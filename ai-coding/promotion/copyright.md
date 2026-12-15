@@ -92,3 +92,5 @@
 本作品的版权采用 **CC BY-NC-SA 4.0** 协议：署名—非商业性使用—相同方式共享。
 
 完整许可文本见：https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh
+
+**商标与第三方权利**：见 [trademark.md](./trademark.md)。

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="600" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">团队技能从上传到退役的流转</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">中心管审核、版本与分发</text>
+
+  <defs>
+    <marker id="aw6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97a5"/>
+    </marker>
+    <marker id="aw6r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b5432e"/>
+    </marker>
+  </defs>
+
+  <!-- 环形轨道 -->
+  <circle cx="480" cy="320" r="170" fill="none" stroke="#b9c2cc" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path d="M 549 165 A 170 170 0 0 1 606 206" fill="none" stroke="#8a97a5" stroke-width="2" marker-end="url(#aw6)"/>
+  <path d="M 649 338 A 170 170 0 0 1 627 405" fill="none" stroke="#8a97a5" stroke-width="2" marker-end="url(#aw6)"/>
+  <path d="M 515 486 A 170 170 0 0 1 445 486" fill="none" stroke="#8a97a5" stroke-width="2" marker-end="url(#aw6)"/>
+  <path d="M 333 405 A 170 170 0 0 1 311 338" fill="none" stroke="#8a97a5" stroke-width="2" marker-end="url(#aw6)"/>
+  <path d="M 354 206 A 170 170 0 0 1 411 165" fill="none" stroke="#8a97a5" stroke-width="2" marker-end="url(#aw6)"/>
+
+  <!-- 中心 -->
+  <circle cx="480" cy="320" r="88" fill="#0e2a47"/>
+  <text x="480" y="310" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">专家中心</text>
+  <text x="480" y="336" font-size="14" fill="#c9d6e2" text-anchor="middle">流程可以写死</text>
+  <text x="480" y="358" font-size="14" fill="#c9d6e2" text-anchor="middle">判断必须留活</text>
+
+  <!-- ① 上传 -->
+  <circle cx="480" cy="150" r="68" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="480" y="140" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">① 上传</text>
+  <text x="480" y="164" font-size="14" fill="#5b6b7c" text-anchor="middle">任何人可提交</text>
+  <text x="480" y="186" font-size="14" fill="#5b6b7c" text-anchor="middle">说明·样例·变更</text>
+
+  <!-- ② 审核 -->
+  <circle cx="642" cy="268" r="68" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="642" y="258" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">② 审核</text>
+  <text x="642" y="282" font-size="14" fill="#5b6b7c" text-anchor="middle">质量·安全·适配</text>
+  <text x="642" y="304" font-size="14" fill="#5b6b7c" text-anchor="middle">驳回须给理由</text>
+
+  <!-- ③ 发版 -->
+  <circle cx="580" cy="458" r="68" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="580" y="448" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">③ 发版</text>
+  <text x="580" y="472" font-size="14" fill="#5b6b7c" text-anchor="middle">灰度一周再全员</text>
+  <text x="580" y="494" font-size="14" fill="#5b6b7c" text-anchor="middle">出事回退上一版</text>
+
+  <!-- ④ 使用 -->
+  <circle cx="380" cy="458" r="68" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="380" y="448" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">④ 使用</text>
+  <text x="380" y="472" font-size="14" fill="#5b6b7c" text-anchor="middle">反馈挂详情页</text>
+  <text x="380" y="494" font-size="14" fill="#5b6b7c" text-anchor="middle">重度用户先发现</text>
+
+  <!-- ⑤ 季度复核 -->
+  <circle cx="318" cy="268" r="68" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="318" y="258" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">⑤ 季度复核</text>
+  <text x="318" y="282" font-size="14" fill="#5b6b7c" text-anchor="middle">还有人调用吗</text>
+  <text x="318" y="304" font-size="14" fill="#5b6b7c" text-anchor="middle">口径还作数吗</text>
+
+  <!-- 退役出口 -->
+  <path d="M 253 247 C 170 235 145 300 145 418" fill="none" stroke="#b5432e" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#aw6r)"/>
+  <rect x="75" y="425" width="150" height="88" rx="8" fill="#fbeee0" stroke="#b5432e" stroke-width="1.5"/>
+  <text x="150" y="455" font-size="15" font-weight="700" fill="#b5432e" text-anchor="middle">退役不删除</text>
+  <text x="150" y="479" font-size="14" fill="#8a3d2c" text-anchor="middle">归档三个月</text>
+  <text x="150" y="501" font-size="14" fill="#8a3d2c" text-anchor="middle">可申诉恢复</text>
+
+  <!-- 数据小盒 -->
+  <rect x="756" y="56" width="176" height="88" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="844" y="84" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">澜图首年的账</text>
+  <text x="844" y="108" font-size="14" fill="#5b6b7c" text-anchor="middle">提交14 · 上线9</text>
+  <text x="844" y="130" font-size="14" fill="#5b6b7c" text-anchor="middle">退役2 · 在用7</text>
+
+  <text x="480" y="580" font-size="14" fill="#5b6b7c" text-anchor="middle">只进不出，迟早堆满过期货</text>
+</svg>

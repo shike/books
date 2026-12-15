@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="460" fill="#ffffff"/>
+  <text x="480" y="52" text-anchor="middle" font-size="21" font-weight="700" fill="#0e2a47">出发前的三件事</text>
+  <text x="480" y="80" text-anchor="middle" font-size="15" fill="#5a6472">团队落地不是把个人经验放大，是另起一份清单</text>
+
+  <g>
+    <rect x="40" y="120" width="280" height="240" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="40" y="120" width="280" height="52" rx="10" fill="#0e2a47"/>
+    <rect x="40" y="152" width="280" height="20" fill="#0e2a47"/>
+    <text x="180" y="153" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">一 · 选谁先试点</text>
+    <text x="66" y="205" font-size="14" fill="#1c1c1c">热心且信誉好的人，</text>
+    <text x="66" y="228" font-size="14" fill="#1c1c1c">不是技术最强的。</text>
+    <text x="66" y="262" font-size="14" fill="#1c1c1c">试点人选决定第一个</text>
+    <text x="66" y="285" font-size="14" fill="#1c1c1c">故事是正面还是反面，</text>
+    <text x="66" y="308" font-size="14" fill="#1c1c1c">后续推广全靠它开局。</text>
+    <text x="180" y="344" text-anchor="middle" font-size="13" fill="#8a94a3">详见第二卷第 1、2 章</text>
+  </g>
+
+  <g>
+    <rect x="340" y="120" width="280" height="240" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="340" y="120" width="280" height="52" rx="10" fill="#0e2a47"/>
+    <rect x="340" y="152" width="280" height="20" fill="#0e2a47"/>
+    <text x="480" y="153" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">二 · 数据边界先画</text>
+    <text x="366" y="205" font-size="14" fill="#1c1c1c">个人纪律是一条条习惯，</text>
+    <text x="366" y="228" font-size="14" fill="#1c1c1c">团队边界要落成制度：</text>
+    <text x="366" y="262" font-size="14" fill="#1c1c1c">哪些材料能进 AI、</text>
+    <text x="366" y="285" font-size="14" fill="#1c1c1c">哪些目录允许读写、</text>
+    <text x="366" y="308" font-size="14" fill="#1c1c1c">出事找谁——先写下来。</text>
+    <text x="480" y="344" text-anchor="middle" font-size="13" fill="#8a94a3">详见第二卷第 3、4 章</text>
+  </g>
+
+  <g>
+    <rect x="640" y="120" width="280" height="240" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="640" y="120" width="280" height="52" rx="10" fill="#f2a33c"/>
+    <rect x="640" y="152" width="280" height="20" fill="#f2a33c"/>
+    <text x="780" y="153" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">三 · 预算从哪来</text>
+    <text x="666" y="205" font-size="14" fill="#1c1c1c">试点期的小钱从哪出，</text>
+    <text x="666" y="228" font-size="14" fill="#1c1c1c">规模化后按什么分摊，</text>
+    <text x="666" y="262" font-size="14" fill="#1c1c1c">预算谈崩的常见原因：</text>
+    <text x="666" y="285" font-size="14" fill="#1c1c1c">只报订阅价，没报</text>
+    <text x="666" y="308" font-size="14" fill="#1c1c1c">验收与培训的人力账。</text>
+    <text x="780" y="344" text-anchor="middle" font-size="13" fill="#8a94a3">详见第二卷第 9 章</text>
+  </g>
+
+  <path d="M 330 240 L 340 240" stroke="#b9c2cc" stroke-width="2"/>
+  <path d="M 630 240 L 640 240" stroke="#b9c2cc" stroke-width="2"/>
+  <rect x="300" y="392" width="360" height="40" rx="20" fill="#f5f7fa" stroke="#b9c2cc"/>
+  <text x="480" y="418" text-anchor="middle" font-size="15" fill="#0e2a47">三件事想清，再翻第二卷</text>
+</svg>

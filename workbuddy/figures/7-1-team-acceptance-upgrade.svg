@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="40" y="46" font-size="20" font-weight="700" fill="#0e2a47">从个人四道闸到团队验收</text>
+  <text x="40" y="72" font-size="14" fill="#5b6b7c">单次验收再严，架不住一跑一年</text>
+
+  <!-- 左：个人四道闸 -->
+  <text x="60" y="116" font-size="16" font-weight="700" fill="#0e2a47">个人级 · 管单次</text>
+  <text x="60" y="140" font-size="14" fill="#5b6b7c">验收人就是责任人</text>
+  <g>
+    <rect x="60" y="164" width="280" height="54" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="60" y="164" width="6" height="54" rx="3" fill="#0e2a47"/>
+    <text x="84" y="187" font-size="15" font-weight="700" fill="#0e2a47">证据闸</text>
+    <text x="84" y="207" font-size="14" fill="#5b6b7c">完成自带证据</text>
+  </g>
+  <g>
+    <rect x="60" y="230" width="280" height="54" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="60" y="230" width="6" height="54" rx="3" fill="#0e2a47"/>
+    <text x="84" y="253" font-size="15" font-weight="700" fill="#0e2a47">重试闸</text>
+    <text x="84" y="273" font-size="14" fill="#5b6b7c">失败重试有上限</text>
+  </g>
+  <g>
+    <rect x="60" y="296" width="280" height="54" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="60" y="296" width="6" height="54" rx="3" fill="#0e2a47"/>
+    <text x="84" y="319" font-size="15" font-weight="700" fill="#0e2a47">抽检闸</text>
+    <text x="84" y="339" font-size="14" fill="#5b6b7c">每周抽一次真货</text>
+  </g>
+  <g>
+    <rect x="60" y="362" width="280" height="54" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="60" y="362" width="6" height="54" rx="3" fill="#0e2a47"/>
+    <text x="84" y="385" font-size="15" font-weight="700" fill="#0e2a47">留痕闸</text>
+    <text x="84" y="405" font-size="14" fill="#5b6b7c">产出与账单留档</text>
+  </g>
+
+  <!-- 中：三个长期变量 -->
+  <rect x="392" y="168" width="176" height="180" rx="10" fill="#fbeee0" stroke="#b5432e" stroke-width="1.5"/>
+  <text x="480" y="198" font-size="15" font-weight="700" fill="#b5432e" text-anchor="middle">三个长期变量</text>
+  <text x="480" y="232" font-size="14" fill="#8a3d2c" text-anchor="middle">责任人休假</text>
+  <text x="480" y="262" font-size="14" fill="#8a3d2c" text-anchor="middle">推送把人淹掉</text>
+  <text x="480" y="292" font-size="14" fill="#8a3d2c" text-anchor="middle">流程悄悄变质</text>
+  <text x="480" y="372" font-size="14" fill="#b5432e" text-anchor="middle">五道闸样样对着它们</text>
+  <text x="480" y="404" font-size="16" font-weight="700" fill="#c0761f" text-anchor="middle">升级</text>
+  <defs>
+    <marker id="aw7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f2a33c"/>
+    </marker>
+  </defs>
+  <line x1="350" y1="420" x2="608" y2="420" stroke="#f2a33c" stroke-width="3" marker-end="url(#aw7)"/>
+
+  <!-- 右：团队五道闸 -->
+  <text x="620" y="116" font-size="16" font-weight="700" fill="#0e2a47">团队级 · 管一跑一年</text>
+  <text x="620" y="140" font-size="14" fill="#5b6b7c">靠制度不靠自觉</text>
+  <g>
+    <rect x="620" y="164" width="290" height="50" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="620" y="164" width="6" height="50" rx="3" fill="#f2a33c"/>
+    <text x="644" y="185" font-size="15" font-weight="700" fill="#0e2a47">共享证据库</text>
+    <text x="644" y="205" font-size="14" fill="#5b6b7c">运行记录人人可查</text>
+  </g>
+  <g>
+    <rect x="620" y="222" width="290" height="50" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="620" y="222" width="6" height="50" rx="3" fill="#f2a33c"/>
+    <text x="644" y="243" font-size="15" font-weight="700" fill="#0e2a47">责任人与备份</text>
+    <text x="644" y="263" font-size="14" fill="#5b6b7c">每条流程挂名字</text>
+  </g>
+  <g>
+    <rect x="620" y="280" width="290" height="50" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="620" y="280" width="6" height="50" rx="3" fill="#f2a33c"/>
+    <text x="644" y="301" font-size="15" font-weight="700" fill="#0e2a47">升级路径</text>
+    <text x="644" y="321" font-size="14" fill="#5b6b7c">半小时不应答升级</text>
+  </g>
+  <g>
+    <rect x="620" y="338" width="290" height="50" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="620" y="338" width="6" height="50" rx="3" fill="#f2a33c"/>
+    <text x="644" y="359" font-size="15" font-weight="700" fill="#0e2a47">推送量控制</text>
+    <text x="644" y="379" font-size="14" fill="#5b6b7c">默认沉默红条才推</text>
+  </g>
+  <g>
+    <rect x="620" y="396" width="290" height="50" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="620" y="396" width="6" height="50" rx="3" fill="#f2a33c"/>
+    <text x="644" y="417" font-size="15" font-weight="700" fill="#0e2a47">季度盘点</text>
+    <text x="644" y="437" font-size="14" fill="#5b6b7c">留改停三字判词</text>
+  </g>
+
+  <!-- 底部结论 -->
+  <rect x="60" y="486" width="850" height="58" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="485" y="510" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">机器只接判断周围的搬运</text>
+  <text x="485" y="534" font-size="14" fill="#5b6b7c" text-anchor="middle">判断留给挂名字的人</text>
+</svg>

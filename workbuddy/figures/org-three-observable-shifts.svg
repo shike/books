@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="520" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">组织形态的三个可观察方向</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">岗位名字没动，任务构成重写</text>
+  <text x="48" y="84" font-size="14" fill="#5b6b7c">别数人头，先拆任务清单</text>
+
+  <!-- 方向一：中间层先松 -->
+  <rect x="48" y="104" width="272" height="300" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="184" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">① 中间那层先松</text>
+  <rect x="156" y="150" width="56" height="28" rx="6" fill="#0e2a47"/>
+  <text x="184" y="169" text-anchor="middle" font-size="14" fill="#ffffff">高层</text>
+  <line x1="184" y1="178" x2="112" y2="206" stroke="#b9c2cc" stroke-width="1.5"/>
+  <line x1="184" y1="178" x2="184" y2="206" stroke="#b9c2cc" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="184" y1="178" x2="256" y2="206" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="86" y="206" width="52" height="28" rx="6" fill="#ffffff" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="112" y="225" text-anchor="middle" font-size="14" fill="#0e2a47">经理</text>
+  <rect x="158" y="206" width="52" height="28" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="184" y="225" text-anchor="middle" font-size="14" fill="#b26a12">中转</text>
+  <rect x="230" y="206" width="52" height="28" rx="6" fill="#ffffff" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="256" y="225" text-anchor="middle" font-size="14" fill="#0e2a47">经理</text>
+  <g stroke="#b9c2cc" stroke-width="1.5">
+    <line x1="112" y1="234" x2="88" y2="264"/>
+    <line x1="112" y1="234" x2="136" y2="264"/>
+    <line x1="184" y1="234" x2="184" y2="264" stroke-dasharray="4,3"/>
+    <line x1="256" y1="234" x2="232" y2="264"/>
+    <line x1="256" y1="234" x2="280" y2="264"/>
+  </g>
+  <g fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5">
+    <circle cx="88" cy="272" r="8"/><circle cx="136" cy="272" r="8"/><circle cx="184" cy="272" r="8"/><circle cx="232" cy="272" r="8"/><circle cx="280" cy="272" r="8"/>
+  </g>
+  <text x="184" y="296" text-anchor="middle" font-size="14" fill="#6b7684">一线</text>
+  <text x="184" y="330" text-anchor="middle" font-size="14" fill="#6b7684">收数、拼表、传话</text>
+  <line x1="120" y1="325" x2="248" y2="325" stroke="#b26a12" stroke-width="1.5"/>
+  <text x="184" y="352" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">被桌面 AI 接走</text>
+  <text x="184" y="384" text-anchor="middle" font-size="14" font-weight="700" fill="#0e2a47">层级不是被砍，是被抽空</text>
+
+  <!-- 方向二：跨度变大 -->
+  <rect x="344" y="104" width="272" height="300" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="480" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">② 跨度变大</text>
+  <circle cx="404" cy="172" r="11" fill="#0e2a47"/>
+  <text x="404" y="154" text-anchor="middle" font-size="14" fill="#0e2a47">经理</text>
+  <g stroke="#b9c2cc" stroke-width="1">
+    <line x1="404" y1="183" x2="362" y2="201"/><line x1="404" y1="183" x2="390" y2="201"/>
+    <line x1="404" y1="183" x2="418" y2="201"/><line x1="404" y1="183" x2="446" y2="201"/>
+    <line x1="404" y1="183" x2="362" y2="229"/><line x1="404" y1="183" x2="390" y2="229"/>
+    <line x1="404" y1="183" x2="418" y2="229"/><line x1="404" y1="183" x2="446" y2="229"/>
+  </g>
+  <g fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5">
+    <circle cx="362" cy="208" r="7"/><circle cx="390" cy="208" r="7"/><circle cx="418" cy="208" r="7"/><circle cx="446" cy="208" r="7"/>
+    <circle cx="362" cy="236" r="7"/><circle cx="390" cy="236" r="7"/><circle cx="418" cy="236" r="7"/><circle cx="446" cy="236" r="7"/>
+  </g>
+  <line x1="452" y1="190" x2="512" y2="190" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="512,184 524,190 512,196" fill="#f2a33c"/>
+  <text x="484" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">跨度上移</text>
+  <circle cx="580" cy="172" r="11" fill="#0e2a47"/>
+  <text x="580" y="154" text-anchor="middle" font-size="14" fill="#0e2a47">经理</text>
+  <g stroke="#b9c2cc" stroke-width="1">
+    <line x1="580" y1="183" x2="524" y2="201"/><line x1="580" y1="183" x2="546" y2="201"/>
+    <line x1="580" y1="183" x2="568" y2="201"/><line x1="580" y1="183" x2="590" y2="201"/>
+    <line x1="580" y1="183" x2="612" y2="201"/><line x1="580" y1="183" x2="634" y2="201"/>
+    <line x1="580" y1="183" x2="535" y2="229"/><line x1="580" y1="183" x2="557" y2="229"/>
+    <line x1="580" y1="183" x2="579" y2="229"/><line x1="580" y1="183" x2="601" y2="229"/>
+    <line x1="580" y1="183" x2="623" y2="229"/>
+  </g>
+  <g fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5">
+    <circle cx="524" cy="208" r="7"/><circle cx="546" cy="208" r="7"/><circle cx="568" cy="208" r="7"/><circle cx="590" cy="208" r="7"/><circle cx="612" cy="208" r="7"/><circle cx="634" cy="208" r="7"/>
+    <circle cx="535" cy="236" r="7"/><circle cx="557" cy="236" r="7"/><circle cx="579" cy="236" r="7"/><circle cx="601" cy="236" r="7"/><circle cx="623" cy="236" r="7"/>
+  </g>
+  <text x="404" y="268" text-anchor="middle" font-size="14" fill="#6b7684">过去：5 到 9 人</text>
+  <text x="580" y="268" text-anchor="middle" font-size="14" fill="#6b7684">如今：十人以上常见</text>
+  <text x="480" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">前提：有验收习惯</text>
+  <text x="480" y="330" text-anchor="middle" font-size="14" fill="#6b7684">没有验收，同比放大盲区</text>
+  <text x="480" y="384" text-anchor="middle" font-size="14" font-weight="700" fill="#0e2a47">督导成本降，上限就上移</text>
+
+  <!-- 方向三：任务构成重写 -->
+  <rect x="640" y="104" width="272" height="300" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="776" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">③ 任务构成重写</text>
+  <text x="776" y="158" text-anchor="middle" font-size="14" fill="#6b7684">一个岗位的任务束</text>
+  <rect x="686" y="166" width="90" height="32" fill="#0e2a47"/>
+  <text x="731" y="187" text-anchor="middle" font-size="14" fill="#ffffff">信息加工</text>
+  <rect x="776" y="166" width="90" height="32" fill="#f2a33c"/>
+  <text x="821" y="187" text-anchor="middle" font-size="14" fill="#0e2a47">判断·关系</text>
+  <line x1="731" y1="198" x2="731" y2="238" stroke="#b9c2cc" stroke-width="2" stroke-dasharray="4,3"/>
+  <polygon points="725,238 731,248 737,238" fill="#b9c2cc"/>
+  <line x1="821" y1="198" x2="821" y2="238" stroke="#b26a12" stroke-width="2"/>
+  <polygon points="815,238 821,248 827,238" fill="#b26a12"/>
+  <rect x="666" y="242" width="130" height="32" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="731" y="263" text-anchor="middle" font-size="14" fill="#0e2a47">AI 接走</text>
+  <rect x="796" y="242" width="130" height="32" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="861" y="263" text-anchor="middle" font-size="14" fill="#b26a12">人在场才成立</text>
+  <text x="776" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#0e2a47">岗位名单没动</text>
+  <text x="776" y="328" text-anchor="middle" font-size="14" fill="#6b7684">活先没了，岗后没了</text>
+  <text x="776" y="384" text-anchor="middle" font-size="14" font-weight="700" fill="#0e2a47">重塑先到加工占比高的岗</text>
+
+  <!-- 底条 -->
+  <rect x="48" y="430" width="864" height="64" rx="10" fill="#0e2a47"/>
+  <text x="80" y="468" font-size="17" font-weight="700" fill="#ffffff">别盯架构图，盯日历</text>
+  <text x="300" y="468" font-size="14" fill="#d7e0ea">架构图年改一次，任务季季挪</text>
+</svg>

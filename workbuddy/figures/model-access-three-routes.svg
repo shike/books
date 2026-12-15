@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="520" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">三条接入路线</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">钱和数据从哪条路走</text>
+
+  <!-- 路线一：直连 -->
+  <rect x="48" y="96" width="272" height="44" rx="8" fill="#0e2a47"/>
+  <text x="184" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">官方 API 直连</text>
+  <rect x="48" y="140" width="272" height="276" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="68" y="170" font-size="14" fill="#6b7684">成本形态</text>
+  <text x="68" y="192" font-size="14" fill="#0e2a47">按量计费</text>
+  <text x="68" y="212" font-size="14" fill="#0e2a47">量大可议价</text>
+  <text x="128" y="248" text-anchor="middle" font-size="14" fill="#b26a12" font-weight="700">出域</text>
+  <rect x="64" y="252" width="92" height="32" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="110" y="273" text-anchor="middle" font-size="14" fill="#0e2a47">你的数据</text>
+  <line x1="184" y1="238" x2="184" y2="322" stroke="#b9c2cc" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="160" y1="268" x2="196" y2="268" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="196,262 208,268 196,274" fill="#f2a33c"/>
+  <rect x="200" y="252" width="104" height="32" rx="6" fill="#0e2a47"/>
+  <text x="252" y="273" text-anchor="middle" font-size="14" fill="#ffffff">厂商云端</text>
+  <text x="184" y="346" text-anchor="middle" font-size="14" fill="#0e2a47">数据出域，过厂商边界</text>
+  <text x="184" y="368" text-anchor="middle" font-size="14" fill="#6b7684">SLA 写进合同</text>
+  <text x="68" y="392" font-size="14" fill="#6b7684">适合谁</text>
+  <text x="184" y="410" text-anchor="middle" font-size="14" fill="#0e2a47" font-weight="700">用量大，要明细与 SLA</text>
+
+  <!-- 路线二：托管 -->
+  <rect x="344" y="96" width="272" height="44" rx="8" fill="#f2a33c"/>
+  <text x="480" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">第三方托管</text>
+  <rect x="344" y="140" width="272" height="276" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="364" y="170" font-size="14" fill="#6b7684">成本形态</text>
+  <text x="364" y="192" font-size="14" fill="#0e2a47">订阅加 credits</text>
+  <text x="364" y="212" font-size="14" fill="#0e2a47">起步快，试错便宜</text>
+  <text x="444" y="248" text-anchor="middle" font-size="14" fill="#b26a12" font-weight="700">出域</text>
+  <rect x="360" y="252" width="92" height="32" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="406" y="273" text-anchor="middle" font-size="14" fill="#0e2a47">你的数据</text>
+  <line x1="480" y1="238" x2="480" y2="322" stroke="#b9c2cc" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="456" y1="268" x2="492" y2="268" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="492,262 504,268 492,274" fill="#f2a33c"/>
+  <rect x="496" y="252" width="104" height="32" rx="6" fill="#0e2a47"/>
+  <text x="548" y="273" text-anchor="middle" font-size="14" fill="#ffffff">平台模型池</text>
+  <text x="480" y="346" text-anchor="middle" font-size="14" fill="#0e2a47">出域，边界由平台约定</text>
+  <text x="480" y="368" text-anchor="middle" font-size="14" fill="#6b7684">议价权与清单权较小</text>
+  <text x="364" y="392" font-size="14" fill="#6b7684">适合谁</text>
+  <text x="480" y="410" text-anchor="middle" font-size="14" fill="#0e2a47" font-weight="700">试点期与铺开初期</text>
+
+  <!-- 路线三：私有化 -->
+  <rect x="640" y="96" width="272" height="44" rx="8" fill="#ffffff" stroke="#0e2a47" stroke-width="2"/>
+  <text x="776" y="124" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">私有化开源</text>
+  <rect x="640" y="140" width="272" height="276" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="660" y="170" font-size="14" fill="#6b7684">成本形态</text>
+  <text x="660" y="192" font-size="14" fill="#0e2a47">硬件一次投入</text>
+  <text x="660" y="212" font-size="14" fill="#0e2a47">运维按年没尽头</text>
+  <rect x="656" y="244" width="120" height="30" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="716" y="264" text-anchor="middle" font-size="14" fill="#0e2a47">你的数据</text>
+  <line x1="716" y1="274" x2="716" y2="286" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="710,286 716,298 722,286" fill="#b9c2cc"/>
+  <rect x="656" y="292" width="120" height="30" rx="6" fill="#0e2a47"/>
+  <text x="716" y="312" text-anchor="middle" font-size="14" fill="#ffffff">域内一体机</text>
+  <line x1="790" y1="238" x2="790" y2="322" stroke="#b9c2cc" stroke-width="2" stroke-dasharray="5,4"/>
+  <rect x="784" y="264" width="12" height="12" fill="#f2a33c"/>
+  <text x="806" y="276" font-size="14" fill="#0e2a47" font-weight="700">不出域</text>
+  <text x="776" y="346" text-anchor="middle" font-size="14" fill="#0e2a47">数据不出域</text>
+  <text x="776" y="368" text-anchor="middle" font-size="14" fill="#6b7684">能力弱一截，边界硬一截</text>
+  <text x="660" y="392" font-size="14" fill="#6b7684">适合谁</text>
+  <text x="776" y="410" text-anchor="middle" font-size="14" fill="#0e2a47" font-weight="700">强监管与核心机密</text>
+
+  <!-- 混合落法 -->
+  <rect x="48" y="436" width="864" height="72" rx="10" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="72" y="462" font-size="15" font-weight="700" fill="#0e2a47">落法多为混合：按敏感级分层</text>
+  <rect x="72" y="470" width="150" height="26" rx="13" fill="#ffffff" stroke="#f2a33c" stroke-width="1"/>
+  <text x="147" y="488" text-anchor="middle" font-size="14" fill="#0e2a47">敏感核心走一体机</text>
+  <rect x="238" y="470" width="136" height="26" rx="13" fill="#ffffff" stroke="#f2a33c" stroke-width="1"/>
+  <text x="306" y="488" text-anchor="middle" font-size="14" fill="#0e2a47">长尾任务走托管</text>
+  <rect x="390" y="470" width="150" height="26" rx="13" fill="#ffffff" stroke="#f2a33c" stroke-width="1"/>
+  <text x="465" y="488" text-anchor="middle" font-size="14" fill="#0e2a47">用量大户直连压价</text>
+  <text x="570" y="488" font-size="14" fill="#6b7684">不按部门贵贱分</text>
+</svg>

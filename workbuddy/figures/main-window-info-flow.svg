@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="580" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">三栏结构与一条任务的信息流转</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">左栏管你去哪，中栏管你做什么，右栏管它怎么做的</text>
+
+  <!-- 窗口 -->
+  <rect x="50" y="95" width="860" height="290" rx="12" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="50" y="95" width="860" height="34" rx="12" fill="#0e2a47"/>
+  <rect x="50" y="117" width="860" height="12" fill="#0e2a47"/>
+  <text x="68" y="118" font-size="15" font-weight="700" fill="#FFFFFF">WorkBuddy 主界面</text>
+  <text x="892" y="118" font-size="14" fill="#c9d6e2" text-anchor="end">顶部条：模型下拉 · 工作目录 · 设置</text>
+
+  <!-- 左栏 -->
+  <g>
+    <rect x="60" y="137" width="272" height="208" rx="8" fill="#f8fafc" stroke="#e2e8ee" stroke-width="1"/>
+    <rect x="60" y="137" width="272" height="28" rx="8" fill="#0e2a47"/>
+    <rect x="60" y="151" width="272" height="14" fill="#0e2a47"/>
+    <text x="76" y="157" font-size="15" font-weight="700" fill="#FFFFFF">左栏 · 导航与资产</text>
+    <g font-size="14" fill="#2d3f52">
+      <rect x="68" y="175" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="82" y="194">新建任务 · 全局搜索</text>
+      <rect x="68" y="209" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="82" y="228">历史任务（用成资产）</text>
+      <rect x="68" y="243" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="82" y="262">收藏 · 技能市场</text>
+      <rect x="68" y="277" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="82" y="296">授权目录（材料架子）</text>
+      <rect x="68" y="311" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="82" y="330">底部：账户 · Credits</text>
+    </g>
+  </g>
+
+  <!-- 中栏 -->
+  <g>
+    <rect x="338" y="137" width="272" height="208" rx="8" fill="#f8fafc" stroke="#e2e8ee" stroke-width="1"/>
+    <rect x="338" y="137" width="272" height="28" rx="8" fill="#35608a"/>
+    <rect x="338" y="151" width="272" height="14" fill="#35608a"/>
+    <text x="354" y="157" font-size="15" font-weight="700" fill="#FFFFFF">中栏 · 对话与产出</text>
+    <g font-size="14" fill="#2d3f52">
+      <rect x="346" y="175" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="360" y="194">元信息：模型 · Credits</text>
+      <rect x="346" y="209" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="360" y="228">你：交代材料与目标</text>
+      <rect x="346" y="243" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="360" y="262">它：读文件 · 调工具 · 回话</text>
+      <rect x="346" y="277" width="256" height="26" rx="6" fill="#f5f7fa"/><text x="360" y="296">输入区：拖文件 · 语音</text>
+    </g>
+  </g>
+
+  <!-- 右栏 -->
+  <g>
+    <rect x="616" y="137" width="272" height="208" rx="8" fill="#fdf9f0" stroke="#f0e2c8" stroke-width="1"/>
+    <rect x="616" y="137" width="272" height="28" rx="8" fill="#f2a33c"/>
+    <rect x="616" y="151" width="272" height="14" fill="#f2a33c"/>
+    <text x="632" y="157" font-size="15" font-weight="700" fill="#0e2a47">右栏 · 上下文与凭据</text>
+    <g font-size="14" fill="#2d3f52">
+      <rect x="624" y="175" width="256" height="26" rx="6" fill="#fdf3e3"/><text x="638" y="194">文件：用了什么料</text>
+      <rect x="624" y="209" width="256" height="26" rx="6" fill="#fdf3e3"/><text x="638" y="228">模型路由：为何选它</text>
+      <rect x="624" y="243" width="256" height="26" rx="6" fill="#fdf3e3"/><text x="638" y="262">日志：每步干了什么</text>
+      <rect x="624" y="277" width="256" height="26" rx="6" fill="#fdf3e3"/><text x="638" y="296">工具：能调哪些本事</text>
+    </g>
+  </g>
+
+  <!-- 底部条 -->
+  <rect x="52" y="345" width="856" height="38" rx="10" fill="#eef1f5"/>
+  <text x="68" y="369" font-size="14" fill="#3d4d5d">底部条：全局输入框 · 快捷提交</text>
+  <text x="892" y="369" font-size="14" fill="#3d4d5d" text-anchor="end">Credits 余额，吃紧变红</text>
+
+  <!-- 一条任务的流转 -->
+  <g>
+    <rect x="75" y="415" width="250" height="80" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="99" cy="443" r="13" fill="#0e2a47"/><text x="99" y="448" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="121" y="448" font-size="15" font-weight="700" fill="#0e2a47">进 · 左栏</text>
+    <text x="95" y="478" font-size="14" fill="#3d4d5d">新建任务，或复制上周作底</text>
+  </g>
+  <line x1="327" y1="455" x2="347" y2="455" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="347,449 355,455 347,461" fill="#0e2a47"/>
+  <g>
+    <rect x="355" y="415" width="250" height="80" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="379" cy="443" r="13" fill="#35608a"/><text x="379" y="448" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="401" y="448" font-size="15" font-weight="700" fill="#0e2a47">活 · 中栏</text>
+    <text x="375" y="478" font-size="14" fill="#3d4d5d">交代材料，它读文件、回话</text>
+  </g>
+  <line x1="607" y1="455" x2="627" y2="455" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="627,449 635,455 627,461" fill="#0e2a47"/>
+  <g>
+    <rect x="635" y="415" width="250" height="80" rx="10" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <circle cx="659" cy="443" r="13" fill="#f2a33c"/><text x="659" y="448" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">3</text>
+    <text x="681" y="448" font-size="15" font-weight="700" fill="#0e2a47">存 · 右栏</text>
+    <text x="655" y="478" font-size="14" fill="#3d4d5d">用料清单 · 路由理由 · 日志</text>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="50" y="515" width="860" height="48" rx="10" fill="#0e2a47"/>
+  <text x="480" y="545" font-size="15" fill="#FFFFFF" text-anchor="middle">右栏是管理者最该常来的地方——对上交代，你手里有凭据</text>
+</svg>

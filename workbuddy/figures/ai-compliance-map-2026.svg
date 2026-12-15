@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">2026 企业 AI 合规地图</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">数据有去向，内容有身份</text>
+  <text x="48" y="84" font-size="14" fill="#5b6b7c">行业有口音；走不通就翻背面</text>
+
+  <!-- 第一条线：数据的去向 -->
+  <rect x="48" y="118" width="150" height="64" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="60" y="142" font-size="14" fill="#6b7684">第一条线</text>
+  <text x="60" y="168" font-size="16" font-weight="700" fill="#0e2a47">数据的去向</text>
+  <line x1="210" y1="158" x2="660" y2="158" stroke="#b9c2cc" stroke-width="3"/>
+  <text x="890" y="146" text-anchor="end" font-size="14" font-weight="700" fill="#0e2a47">出门一次，就不再受你管</text>
+  <circle cx="280" cy="158" r="10" fill="#ffffff" stroke="#0e2a47" stroke-width="2"/>
+  <rect x="205" y="176" width="150" height="52" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="280" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#0e2a47">域内</text>
+  <text x="280" y="216" text-anchor="middle" font-size="14" fill="#6b7684">电脑、机房、境内云</text>
+  <circle cx="460" cy="158" r="10" fill="#fdeed6" stroke="#f2a33c" stroke-width="2"/>
+  <rect x="385" y="176" width="150" height="52" rx="8" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="460" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#b26a12">出域</text>
+  <text x="460" y="216" text-anchor="middle" font-size="14" fill="#6b7684">推理在厂商服务器</text>
+  <circle cx="640" cy="158" r="10" fill="#0e2a47"/>
+  <rect x="565" y="176" width="150" height="52" rx="8" fill="#0e2a47"/>
+  <text x="640" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">出境</text>
+  <text x="640" y="216" text-anchor="middle" font-size="14" fill="#d7e0ea">触发另一套评估</text>
+
+  <!-- 第二条线：内容的身份 -->
+  <rect x="48" y="246" width="150" height="64" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="60" y="270" font-size="14" fill="#6b7684">第二条线</text>
+  <text x="60" y="296" font-size="16" font-weight="700" fill="#0e2a47">内容的身份</text>
+  <line x1="210" y1="278" x2="640" y2="278" stroke="#b9c2cc" stroke-width="3"/>
+  <circle cx="280" cy="278" r="10" fill="#0e2a47"/>
+  <text x="280" y="308" text-anchor="middle" font-size="14" fill="#6b7684">AI 内容</text>
+  <text x="890" y="266" text-anchor="end" font-size="14" font-weight="700" fill="#b26a12">面向公众才算对外</text>
+  <rect x="330" y="252" width="190" height="52" rx="8" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="425" y="272" text-anchor="middle" font-size="15" font-weight="700" fill="#b26a12">对外发布</text>
+  <text x="425" y="292" text-anchor="middle" font-size="14" fill="#6b7684">显式＋隐式标识都要</text>
+  <rect x="560" y="252" width="190" height="52" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="655" y="272" text-anchor="middle" font-size="15" font-weight="700" fill="#0e2a47">内部沟通</text>
+  <text x="655" y="292" text-anchor="middle" font-size="14" fill="#6b7684">不必挂牌</text>
+
+  <!-- 第三条线：行业的口音 -->
+  <rect x="48" y="374" width="150" height="64" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="60" y="398" font-size="14" fill="#6b7684">第三条线</text>
+  <text x="60" y="424" font-size="16" font-weight="700" fill="#0e2a47">行业的口音</text>
+  <rect x="240" y="384" width="140" height="52" rx="8" fill="#ffffff" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="310" y="415" text-anchor="middle" font-size="15" font-weight="700" fill="#0e2a47">你的企业</text>
+  <line x1="466" y1="410" x2="392" y2="410" stroke="#b26a12" stroke-width="2"/>
+  <polygon points="392,404 380,410 392,416" fill="#b26a12"/>
+  <text x="425" y="394" text-anchor="middle" font-size="14" fill="#6b7684">规矩写进合同</text>
+  <rect x="470" y="384" width="170" height="52" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="555" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#0e2a47">客户的行业</text>
+  <text x="555" y="424" text-anchor="middle" font-size="14" fill="#6b7684">金融、医疗、政务、汽车</text>
+  <line x1="644" y1="410" x2="694" y2="410" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="694,404 706,410 694,416" fill="#b9c2cc"/>
+  <rect x="710" y="384" width="180" height="52" rx="8" fill="#f2a33c"/>
+  <text x="800" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#0e2a47">合规水位</text>
+  <text x="800" y="424" text-anchor="middle" font-size="14" fill="#0e2a47">由最高的客户定</text>
+
+  <!-- 动作条 -->
+  <rect x="48" y="470" width="408" height="58" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="68" y="494" font-size="15" font-weight="700" fill="#0e2a47">采购桌五问</text>
+  <text x="68" y="516" font-size="14" fill="#6b7684">落点、训练、留存、标识、事故</text>
+  <rect x="504" y="470" width="408" height="58" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="524" y="494" font-size="15" font-weight="700" fill="#0e2a47">合同三条款</text>
+  <text x="524" y="516" font-size="14" fill="#6b7684">平时是纸，出事时是墙</text>
+  <text x="480" y="548" text-anchor="middle" font-size="14" fill="#6b7684">走不通时的背面：私有化</text>
+</svg>

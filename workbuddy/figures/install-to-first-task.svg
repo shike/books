@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">从下载到第一次成功对话的全流程地标</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">顺路六站，顺利一刻钟收工；卡在哪一段，就在哪一段查</text>
+
+  <!-- 第一行：1 下载 → 2 安装 → 3 登录 -->
+  <g>
+    <rect x="50" y="100" width="250" height="150" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="80" cy="130" r="14" fill="#0e2a47"/><text x="80" y="135" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="104" y="136" font-size="16" font-weight="700" fill="#0e2a47">下载</text>
+    <text x="68" y="172" font-size="14" fill="#3d4d5d">官网下载页，认准签名</text>
+    <text x="68" y="196" font-size="14" fill="#3d4d5d">绿色版 · 破解版不碰</text>
+    <rect x="64" y="212" width="222" height="28" rx="14" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="175" y="231" font-size="14" fill="#a86112" text-anchor="middle">岔口：仿冒站蹲在前排</text>
+  </g>
+  <line x1="302" y1="175" x2="347" y2="175" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="347,169 355,175 347,181" fill="#0e2a47"/>
+  <g>
+    <rect x="355" y="100" width="250" height="150" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="385" cy="130" r="14" fill="#0e2a47"/><text x="385" y="135" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="409" y="136" font-size="16" font-weight="700" fill="#0e2a47">安装</text>
+    <text x="373" y="172" font-size="14" fill="#3d4d5d">别装进同步盘目录</text>
+    <text x="373" y="196" font-size="14" fill="#3d4d5d">macOS 门禁只拦一次</text>
+    <rect x="369" y="212" width="222" height="28" rx="14" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="480" y="231" font-size="14" fill="#a86112" text-anchor="middle">岔口：装前跟 IT 打招呼</text>
+  </g>
+  <line x1="607" y1="175" x2="652" y2="175" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="652,169 660,175 652,181" fill="#0e2a47"/>
+  <g>
+    <rect x="660" y="100" width="250" height="150" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="690" cy="130" r="14" fill="#0e2a47"/><text x="690" y="135" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="714" y="136" font-size="16" font-weight="700" fill="#0e2a47">登录 · 授权</text>
+    <text x="678" y="172" font-size="14" fill="#3d4d5d">微信扫码，最快最稳</text>
+    <text x="678" y="196" font-size="14" fill="#3d4d5d">历史任务跟着账号走</text>
+    <rect x="674" y="212" width="222" height="28" rx="14" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="785" y="231" font-size="14" fill="#a86112" text-anchor="middle">提醒：授权只给工作目录</text>
+  </g>
+
+  <!-- 换行连接 -->
+  <line x1="785" y1="252" x2="785" y2="300" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="779,302 785,310 791,302" fill="#0e2a47"/>
+
+  <!-- 第二行：4 接模型 ← 起点，向左流 -->
+  <g>
+    <rect x="660" y="310" width="250" height="150" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="690" cy="340" r="14" fill="#0e2a47"/><text x="690" y="345" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="714" y="346" font-size="16" font-weight="700" fill="#0e2a47">把模型接上</text>
+    <text x="678" y="382" font-size="14" fill="#3d4d5d">内置国产模型开箱即用</text>
+    <text x="678" y="406" font-size="14" fill="#3d4d5d">自动路由，什么都不填</text>
+    <rect x="674" y="422" width="222" height="28" rx="14" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="785" y="441" font-size="14" fill="#a86112" text-anchor="middle">岔口：密钥粘贴三步查</text>
+  </g>
+  <line x1="658" y1="385" x2="613" y2="385" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="613,379 605,385 613,391" fill="#0e2a47"/>
+  <g>
+    <rect x="355" y="310" width="250" height="150" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="385" cy="340" r="14" fill="#0e2a47"/><text x="385" y="345" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="409" y="346" font-size="16" font-weight="700" fill="#0e2a47">第一次对话</text>
+    <text x="373" y="382" font-size="14" fill="#3d4d5d">读最新 PDF 出概括</text>
+    <text x="373" y="406" font-size="14" fill="#3d4d5d">中·右·左三处有动静</text>
+    <rect x="369" y="422" width="222" height="28" rx="14" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="480" y="441" font-size="14" fill="#a86112" text-anchor="middle">加练：故意弄失败一次</text>
+  </g>
+  <line x1="353" y1="385" x2="308" y2="385" stroke="#0e2a47" stroke-width="2.5"/>
+  <polygon points="308,379 300,385 308,391" fill="#0e2a47"/>
+  <g>
+    <rect x="50" y="310" width="250" height="150" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <circle cx="80" cy="340" r="14" fill="#0e2a47"/><text x="80" y="345" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="104" y="346" font-size="16" font-weight="700" fill="#0e2a47">公司网络</text>
+    <text x="68" y="382" font-size="14" fill="#3d4d5d">手机热点先复现一遍</text>
+    <text x="68" y="406" font-size="14" fill="#3d4d5d">三类域名找 IT 放行</text>
+    <rect x="64" y="422" width="222" height="28" rx="14" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="175" y="441" font-size="14" fill="#a86112" text-anchor="middle">岔口：放行清单转给 IT</text>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="50" y="490" width="860" height="48" rx="10" fill="#0e2a47"/>
+  <text x="480" y="520" font-size="15" fill="#FFFFFF" text-anchor="middle">官方安装包带数字签名——安全机制拦你一次，是替你把关一次</text>
+</svg>

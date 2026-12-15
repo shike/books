@@ -40,7 +40,7 @@
 
 三层收益不必硬凑成一个总百分比。老聂的第二版汇报里没有那个诱人的总数，三层数字各站各的位置。总百分比是给宣传用的，分层是给决策用的。
 
-![基线、全成本与三层收益的一本账](figures/org-roi-account-three-layers.svg)
+![基线、全成本与三层收益的一本账](../../figures/org-roi-account-three-layers.svg)
 
 ## 同一本账，三种讲法
 

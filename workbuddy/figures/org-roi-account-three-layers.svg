@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">组织级 ROI 的一本账</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">先有基线，再有全成本</text>
+  <text x="48" y="84" font-size="14" fill="#5b6b7c">收益分三层，各站各的位置</text>
+
+  <!-- 换算：毛省到净省 -->
+  <rect x="56" y="106" width="160" height="52" rx="8" fill="#0e2a47"/>
+  <text x="136" y="128" text-anchor="middle" font-size="14" fill="#d7e0ea">毛省时·自报</text>
+  <text x="136" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4200 小时/月</text>
+  <rect x="232" y="116" width="84" height="32" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="274" y="137" text-anchor="middle" font-size="14" fill="#0e2a47">− 返工</text>
+  <rect x="328" y="116" width="84" height="32" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="370" y="137" text-anchor="middle" font-size="14" fill="#0e2a47">− 验收</text>
+  <rect x="424" y="116" width="112" height="32" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="480" y="137" text-anchor="middle" font-size="14" fill="#0e2a47">− 过渡损耗</text>
+  <rect x="548" y="116" width="112" height="32" rx="6" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="604" y="137" text-anchor="middle" font-size="14" fill="#0e2a47">− 自报水分</text>
+  <line x1="664" y1="132" x2="684" y2="132" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="684,126 696,132 684,138" fill="#b9c2cc"/>
+  <rect x="704" y="106" width="170" height="52" rx="8" fill="#f2a33c"/>
+  <text x="789" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">净省约 1600</text>
+  <text x="789" y="150" text-anchor="middle" font-size="14" fill="#0e2a47">小时/月（抽查后）</text>
+  <text x="56" y="182" font-size="14" fill="#6b7684">净数一般是毛数的三到五成</text>
+
+  <!-- 成本侧 -->
+  <rect x="56" y="200" width="400" height="200" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="76" y="228" font-size="16" font-weight="700" fill="#0e2a47">第二步：全成本入账</text>
+  <g font-size="14" fill="#0e2a47">
+    <rect x="76" y="244" width="7" height="7" fill="#f2a33c"/><text x="94" y="256">席位与 Credits 池</text>
+    <rect x="76" y="272" width="7" height="7" fill="#f2a33c"/><text x="94" y="284">自购 API 用量</text>
+    <rect x="76" y="300" width="7" height="7" fill="#f2a33c"/><text x="94" y="312">培训工时折钱</text>
+    <rect x="76" y="328" width="7" height="7" fill="#f2a33c"/><text x="94" y="340">验收人力（易漏）</text>
+    <rect x="76" y="356" width="7" height="7" fill="#f2a33c"/><text x="94" y="368">技术债清理（最易漏）</text>
+  </g>
+
+  <!-- 收益侧 -->
+  <rect x="488" y="200" width="424" height="200" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="508" y="228" font-size="16" font-weight="700" fill="#0e2a47">第三步：收益分三层报</text>
+  <rect x="508" y="246" width="76" height="36" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="546" y="269" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">第一层</text>
+  <text x="596" y="260" font-size="14" fill="#0e2a47">直接省时，先打折再报</text>
+  <text x="596" y="280" font-size="14" fill="#6b7684">净数是毛数的三到五成</text>
+  <rect x="508" y="296" width="76" height="36" rx="6" fill="#fdeed6" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="546" y="319" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">第二层</text>
+  <text x="596" y="310" font-size="14" fill="#0e2a47">差错下降，报绝对值</text>
+  <text x="596" y="330" font-size="14" fill="#6b7684">少赔多少，一笔笔列出</text>
+  <rect x="508" y="346" width="76" height="36" rx="6" fill="#0e2a47"/>
+  <text x="546" y="369" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">第三层</text>
+  <text x="596" y="360" font-size="14" fill="#0e2a47">能力沉淀，最难量</text>
+  <text x="596" y="380" font-size="14" fill="#6b7684">新人上手 13 周 → 5 周</text>
+
+  <!-- 基线地基 -->
+  <rect x="56" y="420" width="856" height="76" rx="10" fill="#0e2a47"/>
+  <text x="80" y="450" font-size="17" font-weight="700" fill="#ffffff">第一步：基线</text>
+  <text x="80" y="478" font-size="14" fill="#d7e0ea">铺开之前量，之后没有「之前」</text>
+  <rect x="520" y="442" width="116" height="30" rx="15" fill="#1d4266"/>
+  <text x="578" y="462" text-anchor="middle" font-size="14" fill="#ffffff">任务口径</text>
+  <rect x="652" y="442" width="132" height="30" rx="15" fill="#1d4266"/>
+  <text x="718" y="462" text-anchor="middle" font-size="14" fill="#ffffff">耗时中位数</text>
+  <rect x="800" y="442" width="96" height="30" rx="15" fill="#1d4266"/>
+  <text x="848" y="462" text-anchor="middle" font-size="14" fill="#ffffff">差错率</text>
+
+  <text x="480" y="530" text-anchor="middle" font-size="16" font-weight="700" fill="#0e2a47">算得保守的账，才批得下预算</text>
+  <rect x="380" y="540" width="200" height="4" rx="2" fill="#f2a33c"/>
+</svg>

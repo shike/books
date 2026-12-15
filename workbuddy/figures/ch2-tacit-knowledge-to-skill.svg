@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="470" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">从隐性手艺到上架技能</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">问案子，不要道理</text>
+  <text x="48" y="84" font-size="14" fill="#5b6b7c">主规则值一半，例外值另一半</text>
+
+  <!-- 主线 -->
+  <line x1="90" y1="225" x2="930" y2="225" stroke="#b9c2cc" stroke-width="3"/>
+  <polygon points="930,218 944,225 930,232" fill="#b9c2cc"/>
+
+  <!-- 节点 -->
+  <g>
+    <circle cx="115" cy="225" r="15" fill="#0e2a47"/><text x="115" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+    <circle cx="267" cy="225" r="15" fill="#0e2a47"/><text x="267" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+    <circle cx="419" cy="225" r="15" fill="#0e2a47"/><text x="419" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+    <circle cx="571" cy="225" r="15" fill="#0e2a47"/><text x="571" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+    <circle cx="723" cy="225" r="15" fill="#0e2a47"/><text x="723" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text>
+    <circle cx="875" cy="225" r="15" fill="#0e2a47"/><text x="875" y="230" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">6</text>
+  </g>
+
+  <!-- 上排 -->
+  <g text-anchor="middle">
+    <rect x="40" y="131" width="150" height="76" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="115" y="155" font-size="15" font-weight="700" fill="#0e2a47">访谈老手</text>
+    <text x="115" y="177" font-size="14" fill="#5b6b7c">头三轮全败</text>
+    <text x="115" y="197" font-size="14" fill="#5b6b7c">反例问到第二层</text>
+    <rect x="344" y="131" width="150" height="76" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="419" y="155" font-size="15" font-weight="700" fill="#0e2a47">装技能包</text>
+    <text x="419" y="177" font-size="14" fill="#5b6b7c">触发写窄，步骤按序</text>
+    <text x="419" y="197" font-size="14" fill="#5b6b7c">输出只引条款原文</text>
+    <rect x="648" y="131" width="150" height="76" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="723" y="155" font-size="15" font-weight="700" fill="#0e2a47">v1 上架</text>
+    <text x="723" y="177" font-size="14" fill="#5b6b7c">会背规则，不识例外</text>
+    <text x="723" y="197" font-size="14" fill="#5b6b7c">擦线批次误判六成</text>
+  </g>
+
+  <!-- 下排 -->
+  <g text-anchor="middle">
+    <rect x="192" y="243" width="150" height="76" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="267" y="267" font-size="15" font-weight="700" fill="#0e2a47">拆条件动作</text>
+    <text x="267" y="289" font-size="14" fill="#5b6b7c">直觉拆成条件加动作</text>
+    <text x="267" y="309" font-size="14" fill="#5b6b7c">掂、闻、听语气留人</text>
+    <rect x="496" y="243" width="150" height="76" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="571" y="267" font-size="15" font-weight="700" fill="#0e2a47">过三道样本</text>
+    <text x="571" y="289" font-size="14" fill="#5b6b7c">干净、脏、边界</text>
+    <text x="571" y="309" font-size="14" fill="#5b6b7c">喂什么吐什么记三行</text>
+    <rect x="800" y="243" width="150" height="76" rx="8" fill="#ffffff" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="875" y="267" font-size="15" font-weight="700" fill="#0e2a47">v2 例外库</text>
+    <text x="875" y="289" font-size="14" fill="#5b6b7c">主规则不动，例外另立</text>
+    <text x="875" y="309" font-size="14" fill="#5b6b7c">误判从六成到一成</text>
+  </g>
+
+  <!-- 收尾 -->
+  <rect x="48" y="372" width="864" height="62" rx="10" fill="#f5f7fa"/>
+  <rect x="48" y="372" width="6" height="62" fill="#f2a33c"/>
+  <text x="76" y="398" font-size="16" font-weight="700" fill="#0e2a47">效率跟着人退休</text>
+  <text x="76" y="422" font-size="16" font-weight="700" fill="#0e2a47">资产留在质检台上</text>
+  <text x="888" y="412" text-anchor="end" font-size="14" fill="#5b6b7c">14 对条件动作＋11 条例外</text>
+</svg>

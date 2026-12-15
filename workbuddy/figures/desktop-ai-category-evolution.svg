@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">桌面 AI 品类演化的四步（2023–2026）</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">四年走出同一件事：每一步，AI 都离活更近一点</text>
+
+  <!-- 时间轴 -->
+  <line x1="80" y1="105" x2="880" y2="105" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="880,99 896,105 880,111" fill="#b9c2cc"/>
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <circle cx="152" cy="105" r="6" fill="#b9c2cc"/><text x="152" y="88" fill="#5b6b7c">2023</text>
+    <circle cx="370" cy="105" r="6" fill="#8fa3b5"/><text x="370" y="88" fill="#5b6b7c">2024</text>
+    <circle cx="590" cy="105" r="6" fill="#4a6b8a"/><text x="590" y="88" fill="#5b6b7c">2025</text>
+    <circle cx="808" cy="105" r="7" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/><text x="808" y="88" fill="#a86112">2026</text>
+  </g>
+
+  <!-- 2023 聊天窗口 -->
+  <g>
+    <rect x="50" y="125" width="203" height="240" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="50" y="125" width="203" height="44" rx="10" fill="#0e2a47"/>
+    <rect x="50" y="155" width="203" height="14" fill="#0e2a47"/>
+    <text x="64" y="153" font-size="16" font-weight="700" fill="#FFFFFF">聊天窗口搬进电脑</text>
+    <g font-size="14" fill="#3d4d5d">
+      <text x="64" y="196">更方便的聊天</text>
+      <text x="64" y="226">会话可存 · 快捷唤起</text>
+      <text x="64" y="256">知识库常过了期</text>
+    </g>
+    <rect x="64" y="312" width="175" height="34" rx="17" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="151" y="334" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">AI 在电脑里</text>
+  </g>
+
+  <!-- 2024 侧边栏 -->
+  <g>
+    <rect x="269" y="125" width="203" height="240" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="269" y="125" width="203" height="44" rx="10" fill="#0e2a47"/>
+    <rect x="269" y="155" width="203" height="14" fill="#0e2a47"/>
+    <text x="283" y="153" font-size="16" font-weight="700" fill="#FFFFFF">侧边栏贴到现场</text>
+    <g font-size="14" fill="#3d4d5d">
+      <text x="283" y="196">就地建议与草稿</text>
+      <text x="283" y="226">看得见，动不了</text>
+      <text x="283" y="256">管控合规进议程</text>
+    </g>
+    <rect x="283" y="312" width="175" height="34" rx="17" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="370" y="334" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">AI 在软件里</text>
+  </g>
+
+  <!-- 2025 代操作 -->
+  <g>
+    <rect x="488" y="125" width="203" height="240" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <rect x="488" y="125" width="203" height="44" rx="10" fill="#0e2a47"/>
+    <rect x="488" y="155" width="203" height="14" fill="#0e2a47"/>
+    <text x="502" y="153" font-size="16" font-weight="700" fill="#FFFFFF">从能说到能做</text>
+    <g font-size="14" fill="#3d4d5d">
+      <text x="502" y="196">浏览器与本地代操作</text>
+      <text x="502" y="226">省的是整段时间</text>
+      <text x="502" y="256">前提：先拿到权限</text>
+    </g>
+    <rect x="502" y="312" width="175" height="34" rx="17" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="589" y="334" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">AI 在文件上</text>
+  </g>
+
+  <!-- 2026 虚拟同事 -->
+  <g>
+    <rect x="707" y="125" width="203" height="240" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+    <rect x="707" y="125" width="203" height="44" rx="10" fill="#f2a33c"/>
+    <rect x="707" y="155" width="203" height="14" fill="#f2a33c"/>
+    <text x="721" y="153" font-size="16" font-weight="700" fill="#0e2a47">虚拟同事上岗</text>
+    <g font-size="14" fill="#3d4d5d">
+      <text x="721" y="196">授权文件夹出成品</text>
+      <text x="721" y="226">判据：活交得齐</text>
+      <text x="721" y="256">交代 · 验收 · 返工</text>
+    </g>
+    <rect x="721" y="312" width="175" height="34" rx="17" fill="#0e2a47"/>
+    <text x="808" y="334" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI 直接接活</text>
+  </g>
+
+  <!-- 距离递进箭头 -->
+  <text x="480" y="386" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">离得越近，交代背景的成本越低，产出的可用度越高</text>
+  <line x1="50" y1="400" x2="890" y2="400" stroke="#f2a33c" stroke-width="3"/>
+  <polygon points="890,393 906,400 890,407" fill="#f2a33c"/>
+
+  <!-- 底条 -->
+  <rect x="50" y="445" width="860" height="48" rx="10" fill="#0e2a47"/>
+  <text x="480" y="475" font-size="15" fill="#FFFFFF" text-anchor="middle">原来动手的是你，现在派活的是它——交代、验收、返工都是你的老本行</text>
+</svg>

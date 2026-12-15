@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="500" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">装之前先过三道样本</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">背调过了，再喂三道样本</text>
+
+  <defs>
+    <marker id="aw5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b7c"/>
+    </marker>
+  </defs>
+
+  <!-- 起点 -->
+  <rect x="40" y="206" width="120" height="88" rx="10" fill="#0e2a47"/>
+  <text x="100" y="242" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">候选技能</text>
+  <text x="100" y="268" font-size="14" fill="#c9d6e2" text-anchor="middle">三样必看已过</text>
+
+  <!-- 样本一 -->
+  <rect x="180" y="170" width="190" height="40" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="275" y="196" font-size="15" font-weight="700" fill="#8a5514" text-anchor="middle">① 干净样本</text>
+  <rect x="180" y="210" width="190" height="140" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="194" y="222" width="22" height="22" rx="4" fill="#0e2a47"/>
+  <text x="205" y="238" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">喂</text>
+  <text x="224" y="238" font-size="14" fill="#33465c">标准规整输入</text>
+  <rect x="194" y="258" width="22" height="22" rx="4" fill="#f2a33c"/>
+  <text x="205" y="274" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">看</text>
+  <text x="224" y="274" font-size="14" fill="#33465c">跑不跑得通</text>
+  <rect x="194" y="294" width="22" height="22" rx="4" fill="#f2a33c"/>
+  <text x="205" y="310" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">看</text>
+  <text x="224" y="310" font-size="14" fill="#33465c">筛掉跑不通的</text>
+
+  <!-- 样本二 -->
+  <rect x="405" y="170" width="190" height="40" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="500" y="196" font-size="15" font-weight="700" fill="#8a5514" text-anchor="middle">② 脏样本</text>
+  <rect x="405" y="210" width="190" height="140" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="419" y="222" width="22" height="22" rx="4" fill="#0e2a47"/>
+  <text x="430" y="238" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">喂</text>
+  <text x="449" y="238" font-size="14" fill="#33465c">真实缺页乱口径</text>
+  <rect x="419" y="258" width="22" height="22" rx="4" fill="#f2a33c"/>
+  <text x="430" y="274" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">看</text>
+  <text x="449" y="274" font-size="14" fill="#33465c">缺料时问不问你</text>
+  <rect x="419" y="294" width="22" height="22" rx="4" fill="#f2a33c"/>
+  <text x="430" y="310" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">看</text>
+  <text x="449" y="310" font-size="14" fill="#b5432e">自作主张补最险</text>
+
+  <!-- 样本三 -->
+  <rect x="630" y="170" width="190" height="40" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="725" y="196" font-size="15" font-weight="700" fill="#8a5514" text-anchor="middle">③ 边界样本</text>
+  <rect x="630" y="210" width="190" height="140" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="644" y="222" width="22" height="22" rx="4" fill="#0e2a47"/>
+  <text x="655" y="238" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">喂</text>
+  <text x="674" y="238" font-size="14" fill="#33465c">空目录 · 大文件</text>
+  <rect x="644" y="258" width="22" height="22" rx="4" fill="#f2a33c"/>
+  <text x="655" y="274" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">看</text>
+  <text x="674" y="274" font-size="14" fill="#33465c">该拒绝或降级</text>
+  <rect x="644" y="294" width="22" height="22" rx="4" fill="#f2a33c"/>
+  <text x="655" y="310" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">看</text>
+  <text x="674" y="310" font-size="14" fill="#33465c">照单全收最危险</text>
+
+  <!-- 流程箭头 -->
+  <line x1="160" y1="250" x2="172" y2="250" stroke="#5b6b7c" stroke-width="2" marker-end="url(#aw5)"/>
+  <line x1="370" y1="250" x2="397" y2="250" stroke="#5b6b7c" stroke-width="2" marker-end="url(#aw5)"/>
+  <line x1="595" y1="250" x2="622" y2="250" stroke="#5b6b7c" stroke-width="2" marker-end="url(#aw5)"/>
+  <line x1="820" y1="250" x2="822" y2="250" stroke="#5b6b7c" stroke-width="2" marker-end="url(#aw5)"/>
+
+  <!-- 终点 -->
+  <rect x="830" y="200" width="116" height="100" rx="10" fill="#f2a33c"/>
+  <text x="888" y="240" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">进团队</text>
+  <text x="888" y="264" font-size="14" fill="#7a5210" text-anchor="middle">先两三人</text>
+  <text x="888" y="284" font-size="14" fill="#7a5210" text-anchor="middle">试满两周</text>
+
+  <!-- 底部：试用记录 -->
+  <rect x="40" y="386" width="906" height="86" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="60" y="414" font-size="15" font-weight="700" fill="#0e2a47">每次试用记三行</text>
+  <text x="60" y="440" font-size="14" fill="#33465c">喂了什么 · 吐了什么 · 改了多少</text>
+  <text x="60" y="462" font-size="14" fill="#5b6b7c">人工修改量是最诚实的分数</text>
+  <text x="560" y="414" font-size="15" font-weight="700" fill="#0e2a47">谁来试</text>
+  <text x="560" y="440" font-size="14" fill="#33465c">用得最重的，加最挑剔的</text>
+</svg>

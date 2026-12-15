@@ -4,7 +4,7 @@
 
 书中涉及的界面名词、版本号与价格信息，均以 WorkBuddy 官方公告为准。
 
-![从下载到第一次成功对话的全流程地标](figures/install-to-first-task.svg)
+![从下载到第一次成功对话的全流程地标](../../figures/install-to-first-task.svg)
 
 ## 下载，先认对门
 

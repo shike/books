@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">成本悖论：单价与账单的分叉</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">单价跳水、账单上扬同时成立</text>
+  <text x="48" y="84" font-size="14" fill="#5b6b7c">中间的变量是用量</text>
+  <text x="884" y="110" text-anchor="end" font-size="14" fill="#6b7684">示意曲线，非精确刻度</text>
+
+  <!-- 分叉区 -->
+  <path d="M110,190 C320,265 580,360 870,410 L870,168 C600,245 330,298 110,300 Z" fill="#fbe9cf" fill-opacity="0.55"/>
+
+  <!-- 坐标轴 -->
+  <line x1="110" y1="118" x2="110" y2="430" stroke="#b9c2cc" stroke-width="2"/>
+  <line x1="110" y1="430" x2="884" y2="430" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="104,118 110,106 116,118" fill="#b9c2cc"/>
+  <polygon points="884,424 896,430 884,436" fill="#b9c2cc"/>
+  <text x="96" y="134" text-anchor="end" font-size="14" fill="#6b7684">相对量</text>
+  <text x="890" y="452" text-anchor="end" font-size="14" fill="#6b7684">时间</text>
+  <text x="130" y="452" text-anchor="middle" font-size="14" fill="#6b7684">今天</text>
+  <text x="470" y="452" text-anchor="middle" font-size="14" fill="#6b7684">12–24 个月</text>
+  <text x="856" y="452" text-anchor="middle" font-size="14" fill="#6b7684">2030</text>
+
+  <!-- 两条曲线 -->
+  <path d="M110,300 C330,298 610,245 870,168" fill="none" stroke="#f2a33c" stroke-width="3.5"/>
+  <path d="M110,190 C320,265 580,360 870,410" fill="none" stroke="#0e2a47" stroke-width="2.5"/>
+  <text x="122" y="288" font-size="14" font-weight="700" fill="#b26a12">账单</text>
+  <text x="122" y="178" font-size="14" font-weight="700" fill="#0e2a47">token 单价</text>
+  <text x="876" y="162" font-size="15" font-weight="700" fill="#b26a12">涨 5 倍+</text>
+  <text x="876" y="416" font-size="15" font-weight="700" fill="#0e2a47">降 95%</text>
+
+  <!-- 中间注解 -->
+  <text x="520" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">分叉的变量是用量</text>
+  <text x="520" y="306" text-anchor="middle" font-size="14" fill="#6b7684">一个任务＝几十次调用</text>
+
+  <!-- 准备项 -->
+  <rect x="56" y="488" width="408" height="56" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="76" y="512" font-size="15" font-weight="700" fill="#0e2a47">准备① 路由写进制度</text>
+  <text x="76" y="534" font-size="14" fill="#6b7684">省 27%–85%，质量保九成五</text>
+  <rect x="504" y="488" width="408" height="56" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="524" y="512" font-size="15" font-weight="700" fill="#0e2a47">准备② 先台账，后浮动池</text>
+  <text x="524" y="534" font-size="14" fill="#6b7684">看不见的消耗会替你做决定</text>
+</svg>

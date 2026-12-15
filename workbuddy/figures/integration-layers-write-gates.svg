@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="48" y="40" font-size="20" font-weight="700" fill="#0e2a47">对接的三个层次</text>
+  <text x="48" y="64" font-size="14" fill="#5b6b7c">一层比一层贴身</text>
+  <text x="48" y="84" font-size="14" fill="#5b6b7c">写权限凭日志，不凭信心</text>
+
+  <!-- 第一层 -->
+  <rect x="56" y="300" width="200" height="130" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <rect x="56" y="300" width="200" height="40" rx="10" fill="#e8edf3"/>
+  <text x="156" y="327" text-anchor="middle" font-size="15" font-weight="700" fill="#0e2a47">第一层：只读</text>
+  <text x="74" y="364" font-size="14" fill="#0e2a47">查库存、订单、档案</text>
+  <text x="74" y="388" font-size="14" fill="#0e2a47">查数结果抽查金额</text>
+  <text x="74" y="412" font-size="14" fill="#0e2a47">前三个月停在这层</text>
+
+  <!-- 第二层 -->
+  <rect x="336" y="240" width="200" height="190" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <rect x="336" y="240" width="200" height="40" rx="10" fill="#fdeed6"/>
+  <text x="436" y="267" text-anchor="middle" font-size="15" font-weight="700" fill="#b26a12">第二层：带动作</text>
+  <text x="354" y="304" font-size="14" fill="#0e2a47">创建工单、更新字段</text>
+  <text x="354" y="328" font-size="14" fill="#0e2a47">写走白名单，专用账号</text>
+  <text x="354" y="352" font-size="14" fill="#0e2a47">批量上限，超走队列</text>
+  <text x="354" y="376" font-size="14" fill="#0e2a47">敏感字段先脱敏</text>
+  <text x="354" y="400" font-size="14" fill="#0e2a47">跨系统人按节确认</text>
+
+  <!-- 第三层 -->
+  <rect x="616" y="180" width="200" height="250" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <rect x="616" y="180" width="200" height="40" rx="10" fill="#0e2a47"/>
+  <text x="716" y="207" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">第三层：嵌入流程</text>
+  <text x="634" y="244" font-size="14" fill="#0e2a47">报价、对账、退换审核</text>
+  <text x="634" y="268" font-size="14" fill="#0e2a47">AI 承担其中几站</text>
+  <text x="634" y="292" font-size="14" fill="#0e2a47">人守关键闸口</text>
+  <text x="634" y="316" font-size="14" fill="#0e2a47">金额、折扣、删除类</text>
+  <text x="634" y="340" font-size="14" fill="#0e2a47">永远人工确认</text>
+  <text x="634" y="364" font-size="14" fill="#0e2a47">流程图免责条款重写</text>
+
+  <!-- 闸口一 -->
+  <text x="296" y="214" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">写权限闸口</text>
+  <text x="296" y="232" text-anchor="middle" font-size="14" fill="#6b7684">影子先行，日志说话</text>
+  <line x1="296" y1="240" x2="296" y2="430" stroke="#f2a33c" stroke-width="2" stroke-dasharray="6,5"/>
+  <circle cx="296" cy="404" r="11" fill="#fdeed6" stroke="#b26a12" stroke-width="2"/>
+  <line x1="289" y1="397" x2="303" y2="411" stroke="#b26a12" stroke-width="1.5"/>
+  <line x1="303" y1="397" x2="289" y2="411" stroke="#b26a12" stroke-width="1.5"/>
+  <line x1="258" y1="416" x2="324" y2="416" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="324,410 336,416 324,422" fill="#b9c2cc"/>
+
+  <!-- 闸口二 -->
+  <text x="576" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#b26a12">关键闸口</text>
+  <text x="576" y="166" text-anchor="middle" font-size="14" fill="#6b7684">人按节确认</text>
+  <line x1="576" y1="174" x2="576" y2="430" stroke="#f2a33c" stroke-width="2" stroke-dasharray="6,5"/>
+  <circle cx="576" cy="404" r="11" fill="#fdeed6" stroke="#b26a12" stroke-width="2"/>
+  <line x1="569" y1="397" x2="583" y2="411" stroke="#b26a12" stroke-width="1.5"/>
+  <line x1="583" y1="397" x2="569" y2="411" stroke="#b26a12" stroke-width="1.5"/>
+  <line x1="538" y1="416" x2="604" y2="416" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="604,410 616,416 604,422" fill="#b9c2cc"/>
+
+  <!-- 四条纪律 -->
+  <rect x="48" y="452" width="864" height="76" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="72" y="480" font-size="15" font-weight="700" fill="#0e2a47">四条纪律，三层贯通</text>
+  <rect x="72" y="492" width="104" height="26" rx="13" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="124" y="510" text-anchor="middle" font-size="14" fill="#0e2a47">只读优先</text>
+  <rect x="192" y="492" width="118" height="26" rx="13" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="251" y="510" text-anchor="middle" font-size="14" fill="#0e2a47">写走白名单</text>
+  <rect x="326" y="492" width="156" height="26" rx="13" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="404" y="510" text-anchor="middle" font-size="14" fill="#0e2a47">每步留痕 180 天</text>
+  <rect x="498" y="492" width="142" height="26" rx="13" fill="#ffffff" stroke="#b9c2cc" stroke-width="1"/>
+  <text x="569" y="510" text-anchor="middle" font-size="14" fill="#0e2a47">先影子后放开</text>
+  <text x="668" y="510" font-size="14" fill="#6b7684">留痕记谁、何时、动了什么</text>
+</svg>

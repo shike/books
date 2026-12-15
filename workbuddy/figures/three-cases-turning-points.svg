@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="'PingFang SC','Hiragino Sans GB',sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">三个案例的翻车点与修正动作</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">三笔账：质量 · 数据 · 时间</text>
+
+  <defs>
+    <marker id="aw10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97a5"/>
+    </marker>
+  </defs>
+
+  <text x="300" y="104" font-size="14" font-weight="700" fill="#5b6b7c" text-anchor="middle">上线</text>
+  <text x="480" y="104" font-size="14" font-weight="700" fill="#5b6b7c" text-anchor="middle">第一次翻车</text>
+  <text x="660" y="104" font-size="14" font-weight="700" fill="#5b6b7c" text-anchor="middle">修正动作</text>
+  <text x="840" y="104" font-size="14" font-weight="700" fill="#5b6b7c" text-anchor="middle">现在的状态</text>
+
+  <!-- 泳道一：Klarna 质量账 -->
+  <rect x="40" y="120" width="870" height="108" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="62" y="154" font-size="16" font-weight="700" fill="#0e2a47">Klarna</text>
+  <rect x="62" y="170" width="68" height="24" rx="12" fill="#f2a33c"/>
+  <text x="96" y="187" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">质量账</text>
+  <text x="62" y="214" font-size="14" fill="#5b6b7c">基线里要有质量</text>
+  <line x1="230" y1="168" x2="892" y2="168" stroke="#b9c2cc" stroke-width="2" marker-end="url(#aw10)"/>
+  <circle cx="300" cy="168" r="7" fill="#0e2a47"/>
+  <circle cx="480" cy="168" r="9" fill="#b5432e"/>
+  <circle cx="660" cy="168" r="9" fill="#f2a33c" stroke="#0e2a47" stroke-width="2"/>
+  <circle cx="840" cy="168" r="7" fill="#FFFFFF" stroke="#0e2a47" stroke-width="2.5"/>
+  <text x="300" y="200" font-size="14" fill="#33465c" text-anchor="middle">替代式上线</text>
+  <text x="480" y="200" font-size="14" fill="#b5432e" text-anchor="middle">复杂咨询质量回潮</text>
+  <text x="660" y="200" font-size="14" fill="#33465c" text-anchor="middle">补招人手</text>
+  <text x="840" y="200" font-size="14" fill="#33465c" text-anchor="middle">AI扛高频简单</text>
+  <text x="300" y="220" font-size="14" fill="#5b6b7c" text-anchor="middle">招聘冻结</text>
+  <text x="480" y="220" font-size="14" fill="#5b6b7c" text-anchor="middle">口碑先受损</text>
+  <text x="660" y="220" font-size="14" fill="#5b6b7c" text-anchor="middle">转人机混合</text>
+  <text x="840" y="220" font-size="14" fill="#5b6b7c" text-anchor="middle">人收复杂纠纷</text>
+
+  <!-- 泳道二：星辰经分 数据账 -->
+  <rect x="40" y="248" width="870" height="108" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="62" y="282" font-size="16" font-weight="700" fill="#0e2a47">星辰经分</text>
+  <rect x="62" y="298" width="68" height="24" rx="12" fill="#f2a33c"/>
+  <text x="96" y="315" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">数据账</text>
+  <text x="62" y="342" font-size="14" fill="#5b6b7c">先把数据备好</text>
+  <line x1="230" y1="296" x2="892" y2="296" stroke="#b9c2cc" stroke-width="2" marker-end="url(#aw10)"/>
+  <circle cx="300" cy="296" r="7" fill="#0e2a47"/>
+  <circle cx="480" cy="296" r="9" fill="#b5432e"/>
+  <circle cx="660" cy="296" r="9" fill="#f2a33c" stroke="#0e2a47" stroke-width="2"/>
+  <circle cx="840" cy="296" r="7" fill="#FFFFFF" stroke="#0e2a47" stroke-width="2.5"/>
+  <text x="300" y="328" font-size="14" fill="#33465c" text-anchor="middle">产出漂亮</text>
+  <text x="480" y="328" font-size="14" fill="#b5432e" text-anchor="middle">引用数字对不上</text>
+  <text x="660" y="328" font-size="14" fill="#33465c" text-anchor="middle">数据治理先行</text>
+  <text x="840" y="328" font-size="14" fill="#33465c" text-anchor="middle">重点场景提效五成</text>
+  <text x="300" y="348" font-size="14" fill="#5b6b7c" text-anchor="middle">没人敢用</text>
+  <text x="480" y="348" font-size="14" fill="#5b6b7c" text-anchor="middle">口径是模型猜的</text>
+  <text x="660" y="348" font-size="14" fill="#5b6b7c" text-anchor="middle">口径可溯源</text>
+  <text x="840" y="348" font-size="14" fill="#5b6b7c" text-anchor="middle">数字是自报口径</text>
+
+  <!-- 泳道三：零部件厂质检 时间账 -->
+  <rect x="40" y="376" width="870" height="108" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="62" y="410" font-size="16" font-weight="700" fill="#0e2a47">零部件质检</text>
+  <rect x="62" y="426" width="68" height="24" rx="12" fill="#f2a33c"/>
+  <text x="96" y="443" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">时间账</text>
+  <text x="62" y="470" font-size="14" fill="#5b6b7c">别拿首月判生死</text>
+  <line x1="230" y1="424" x2="892" y2="424" stroke="#b9c2cc" stroke-width="2" marker-end="url(#aw10)"/>
+  <circle cx="300" cy="424" r="7" fill="#0e2a47"/>
+  <circle cx="480" cy="424" r="9" fill="#b5432e"/>
+  <circle cx="660" cy="424" r="9" fill="#f2a33c" stroke="#0e2a47" stroke-width="2"/>
+  <circle cx="840" cy="424" r="7" fill="#FFFFFF" stroke="#0e2a47" stroke-width="2.5"/>
+  <text x="300" y="456" font-size="14" fill="#33465c" text-anchor="middle">三场景上质检台</text>
+  <text x="480" y="456" font-size="14" fill="#b5432e" text-anchor="middle">误写让步为拒收</text>
+  <text x="660" y="456" font-size="14" fill="#33465c" text-anchor="middle">条款库与模板</text>
+  <text x="840" y="456" font-size="14" fill="#33465c" text-anchor="middle">人力成本降四成</text>
+  <text x="300" y="476" font-size="14" fill="#5b6b7c" text-anchor="middle">数据不出厂</text>
+  <text x="480" y="476" font-size="14" fill="#5b6b7c" text-anchor="middle">差点误判订单</text>
+  <text x="660" y="476" font-size="14" fill="#5b6b7c" text-anchor="middle">人工双轨复核</text>
+  <text x="840" y="476" font-size="14" fill="#5b6b7c" text-anchor="middle">数字迟到三个月</text>
+
+  <!-- 底部共同规律 -->
+  <rect x="40" y="500" width="870" height="52" rx="8" fill="#f5f7fa" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="475" y="521" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">退半步 · 补前提 · 再往前</text>
+  <text x="475" y="543" font-size="14" fill="#5b6b7c" text-anchor="middle">翻车不在模型能力，在前提</text>
+</svg>
