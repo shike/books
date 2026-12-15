@@ -23,7 +23,7 @@
 |---|---|
 | 16 个完整提示词(每章 1 个) | `ai-coding/assets/prompts/` |
 | 提示词作为"需求规格书" | `fde/chapters/10-Prompt 是需求规格书.md` |
-| WorkBuddy 提示词方法论 | `workbuddy/第一卷/chapters/06-提示词.md` |
+| WorkBuddy 提示词方法论 | `workbuddy/第一卷/chapters/06-提示词从问问题到派活.md` |
 
 ### RAG(检索增强生成)
 
@@ -31,7 +31,7 @@
 |---|---|
 | 复刻网站四阶段(含 RAG) | `ai-coding/chapters/02-...md`(参见 fig timeline) |
 | RAG:信息的组织比检索更重要 | `fde/chapters/11-RAG：信息的组织比检索更重要.md` |
-| 专家中心沉淀团队最佳实践 | `workbuddy/第二卷/chapters/05-专家中心:沉淀团队最佳实践.md` |
+| 专家中心沉淀团队最佳实践 | `workbuddy/第二卷/chapters/05-技能市场选现成的Skill.md` |
 
 ### Agent / 自动化
 
@@ -39,7 +39,7 @@
 |---|---|
 | 复刻网站四阶段(含 agent 模式) | `ai-coding/chapters/02-...md` |
 | Agent:让 AI 可靠,不是让 AI 炫 | `fde/chapters/12-Agent：让 AI 可靠，不是让 AI 炫.md` |
-| 自动化让 WorkBuddy 自己跑流程 | `workbuddy/第二卷/chapters/06-自动化让WorkBuddy自己跑流程.md` |
+| 自动化让 WorkBuddy 自己跑流程 | `workbuddy/第二卷/chapters/06-专家中心沉淀团队最佳实践.md` |
 
 ### 评估 / 评估集
 
@@ -54,8 +54,8 @@
 |---|---|
 | AI 编程套餐选型决策树 | `ai-coding/chapters/01-...md`(参见 fig tree) |
 | 成本、延迟、质量:只能挑两个 | `fde/chapters/14-成本、延迟、质量：只能挑两个.md` |
-| Credits 来源/消耗/决策/对比/仪表盘 | `workbuddy/第一卷/chapters/07-Credits与成本.md` |
-| 成本与权限团队 Credits 怎么分 | `workbuddy/第二卷/chapters/08-成本与权限团队Credits怎么分.md` |
+| Credits 来源/消耗/决策/对比/仪表盘 | `workbuddy/第一卷/chapters/07-多模型路由.md` |
+| 成本与权限团队 Credits 怎么分 | `workbuddy/第二卷/chapters/08-三十天培训手册.md` |
 
 ### 上线 / 部署 / 运维
 
@@ -76,8 +76,8 @@
 
 | 主题 | 位置 |
 |---|---|
-| Skill 是什么 | `workbuddy/第二卷/chapters/04-技能市场:选现成的Skill.md` |
-| 技能市场选现成的 Skill | `workbuddy/第二卷/chapters/04-技能市场:选现成的Skill.md` |
+| Skill 是什么 | `workbuddy/第二卷/chapters/04-团队工作目录与文件规范.md` |
+| 技能市场选现成的 Skill | `workbuddy/第二卷/chapters/04-团队工作目录与文件规范.md` |
 | 自定义 Skill | `workbuddy/第三卷/chapters/02-自定义Skill把隐性知识变成可复用资产.md` |
 
 ---
@@ -103,9 +103,9 @@
 
 | 主题 | 位置 |
 |---|---|
-| 从个人到团队 | `workbuddy/第一卷/chapters/08-从个人到团队.md` |
+| 从个人到团队 | `workbuddy/第一卷/chapters/08-Agent任务长任务定时任务与失败处理.md` |
 | 团队落地的三阶段 | `workbuddy/第二卷/chapters/01-团队落地的三阶段.md` |
-| 30 天培训手册 | `workbuddy/第二卷/chapters/07-30天培训手册.md` |
+| 30 天培训手册 | `workbuddy/第二卷/chapters/07-自动化让WorkBuddy自己跑团队流程.md` |
 | 变革管理:会用不等于愿用 | `workbuddy/第三卷/chapters/06-变革管理会用不等于愿用.md` |
 | 组织级 ROI 怎么算怎么讲 | `workbuddy/第三卷/chapters/05-组织级ROI怎么算怎么讲.md` |
 

@@ -20,9 +20,9 @@
 
 - ① [AI Coding · 目录](./ai-coding/SUMMARY.md)(16 章,含 16 个可直接复制的完整提示词)
 - ② [FDE · 目录](./fde/SUMMARY.md)(26 章 + 综合附录)
-- ③ [WorkBuddy · 目录](./workbuddy/SUMMARY.md)(三卷 24 章 + 每卷 6 个附录)
+- ③ [WorkBuddy · 目录](./workbuddy/SUMMARY.md)(三卷 31 章 + 每卷 6 个附录)
 
-整本下载:各书根目录提供 PDF(`ai-coding/ai-coding.pdf`、`fde/FDE：AI的胜负不在模型.pdf`、`workbuddy/第一卷.pdf` ~ `第三卷.pdf`)。
+整本下载:各书根目录提供 PDF(`ai-coding/ai-coding.pdf`、`fde/FDE：AI的胜负不在模型.pdf`、`workbuddy/WorkBuddy：企业AI落地三部曲（第一卷）.pdf` ~ `（第三卷）.pdf`)。
 
 ---
 
