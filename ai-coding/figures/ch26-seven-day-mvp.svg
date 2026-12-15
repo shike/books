@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="580" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">七天 MVP 节奏表</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">时间盒逼你砍范围</text>
+
+  <text x="40" y="86" font-size="14" fill="#5b6b7c">七天</text>
+  <text x="168" y="86" font-size="14" fill="#5b6b7c">当天要做</text>
+  <text x="744" y="86" font-size="14" fill="#5b6b7c">当天产出</text>
+
+  <!-- D1 -->
+  <rect x="40" y="92" width="120" height="52" rx="8" fill="#0e2a47"/>
+  <text x="100" y="114" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">D1</text>
+  <text x="100" y="134" font-size="14" fill="#FFFFFF" text-anchor="middle">任务书</text>
+  <rect x="168" y="92" width="560" height="52" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.2"/>
+  <text x="186" y="124" font-size="14" fill="#5b6b7c">想法压成一页任务书</text>
+  <rect x="744" y="92" width="184" height="52" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="836" y="124" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">一页任务书</text>
+
+  <!-- D2 -->
+  <rect x="40" y="150" width="120" height="52" rx="8" fill="#0e2a47"/>
+  <text x="100" y="172" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">D2</text>
+  <text x="100" y="192" font-size="14" fill="#FFFFFF" text-anchor="middle">骨架</text>
+  <rect x="168" y="150" width="560" height="52" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.2"/>
+  <text x="186" y="182" font-size="14" fill="#5b6b7c">本地跑起，建评估样例</text>
+  <rect x="744" y="150" width="184" height="52" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="836" y="182" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">本地骨架加样例</text>
+
+  <!-- D3 -->
+  <rect x="40" y="208" width="120" height="52" rx="8" fill="#0e2a47"/>
+  <text x="100" y="230" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">D3</text>
+  <text x="100" y="250" font-size="14" fill="#FFFFFF" text-anchor="middle">词库</text>
+  <rect x="168" y="208" width="560" height="52" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.2"/>
+  <text x="186" y="240" font-size="14" fill="#5b6b7c">灌词库，界面先丑着</text>
+  <rect x="744" y="208" width="184" height="52" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="836" y="240" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">三百条词库</text>
+
+  <!-- D4 -->
+  <rect x="40" y="266" width="120" height="52" rx="8" fill="#b5432e"/>
+  <text x="100" y="288" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">D4</text>
+  <text x="100" y="308" font-size="14" fill="#FFFFFF" text-anchor="middle">返工</text>
+  <rect x="168" y="266" width="560" height="52" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.2"/>
+  <text x="186" y="298" font-size="14" fill="#b5432e">误报四成，词库分两层</text>
+  <rect x="744" y="266" width="184" height="52" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="836" y="298" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">误报降到一条</text>
+
+  <!-- D5 -->
+  <rect x="40" y="324" width="120" height="52" rx="8" fill="#b5432e"/>
+  <text x="100" y="346" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">D5</text>
+  <text x="100" y="366" font-size="14" fill="#FFFFFF" text-anchor="middle">跳票</text>
+  <rect x="168" y="324" width="560" height="52" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.2"/>
+  <text x="186" y="356" font-size="14" fill="#b5432e">商户号驳回，个人码顶上</text>
+  <rect x="744" y="324" width="184" height="52" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="836" y="356" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">当晚就能收款</text>
+
+  <!-- D6 -->
+  <rect x="40" y="382" width="120" height="52" rx="8" fill="#f2a33c"/>
+  <text x="100" y="404" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">D6</text>
+  <text x="100" y="424" font-size="14" fill="#0e2a47" text-anchor="middle">首单</text>
+  <rect x="168" y="382" width="560" height="52" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="186" y="414" font-size="14" font-weight="700" fill="#0e2a47">第一笔 99 元当晚到账</text>
+  <rect x="744" y="382" width="184" height="52" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="836" y="414" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">首笔 99 元</text>
+
+  <!-- D7 -->
+  <rect x="40" y="440" width="120" height="52" rx="8" fill="#0e2a47"/>
+  <text x="100" y="462" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">D7</text>
+  <text x="100" y="482" font-size="14" fill="#FFFFFF" text-anchor="middle">复盘</text>
+  <rect x="168" y="440" width="560" height="52" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.2"/>
+  <text x="186" y="472" font-size="14" fill="#5b6b7c">只复盘，定价 99 保留</text>
+  <rect x="744" y="440" width="184" height="52" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="836" y="472" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">定价复核备忘</text>
+
+  <rect x="40" y="508" width="888" height="44" rx="8" fill="#0e2a47"/>
+  <text x="484" y="536" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">完成＝收款跑通，而非功能多</text>
+  <text x="480" y="574" font-size="14" fill="#5b6b7c" text-anchor="middle">负信号也是收获，七天转得起</text>
+</svg>

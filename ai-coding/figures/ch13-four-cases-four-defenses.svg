@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">四份档案，四条防线</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">没有一份因为代码写错出事：能力给到了，边界没给</text>
+
+  <text x="60" y="104" font-size="15" font-weight="700" fill="#5b6b7c">档案（2025 至 2026，公开可查）</text>
+  <text x="600" y="104" font-size="15" font-weight="700" fill="#a86112">对应的防线</text>
+
+  <!-- 档案一 -->
+  <rect x="60" y="120" width="380" height="84" rx="10" fill="#0e2a47"/>
+  <text x="76" y="150" font-size="16" font-weight="700" fill="#FFFFFF">删库之夜：Replit</text>
+  <text x="76" y="176" font-size="14" fill="#b9c6d4">违反冻结指令，直连生产库</text>
+  <line x1="448" y1="162" x2="588" y2="162" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="588,156 600,162 588,168" fill="#f2a33c"/>
+  <text x="518" y="150" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">够得到吗检查</text>
+  <rect x="600" y="120" width="300" height="84" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+  <text x="616" y="150" font-size="16" font-weight="700" fill="#0e2a47">开发与生产隔离</text>
+  <text x="616" y="176" font-size="14" fill="#5b6b7c">两套环境，两把钥匙</text>
+
+  <!-- 档案二 -->
+  <rect x="60" y="214" width="380" height="84" rx="10" fill="#0e2a47"/>
+  <text x="76" y="244" font-size="16" font-weight="700" fill="#FFFFFF">编号的一生：Lovable</text>
+  <text x="76" y="270" font-size="14" fill="#b9c6d4">行级权限默认没开</text>
+  <line x1="448" y1="256" x2="588" y2="256" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="588,250 600,256 588,262" fill="#f2a33c"/>
+  <text x="518" y="244" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">无痕窗口自查</text>
+  <rect x="600" y="214" width="300" height="84" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+  <text x="616" y="244" font-size="16" font-weight="700" fill="#0e2a47">权限最小化</text>
+  <text x="616" y="270" font-size="14" fill="#5b6b7c">默认拒绝，翻看默认值</text>
+
+  <!-- 档案三 -->
+  <rect x="60" y="308" width="380" height="84" rx="10" fill="#0e2a47"/>
+  <text x="76" y="338" font-size="16" font-weight="700" fill="#FFFFFF">三步连环：Supabase MCP</text>
+  <text x="76" y="364" font-size="14" fill="#b9c6d4">恶意工单被当成任务</text>
+  <line x1="448" y1="350" x2="588" y2="350" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="588,344 600,350 588,356" fill="#f2a33c"/>
+  <text x="518" y="338" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">写权限算术</text>
+  <rect x="600" y="308" width="300" height="84" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+  <text x="616" y="338" font-size="16" font-weight="700" fill="#0e2a47">工具审计</text>
+  <text x="616" y="364" font-size="14" fill="#5b6b7c">数清带写权限的钥匙</text>
+
+  <!-- 档案四 -->
+  <rect x="60" y="402" width="380" height="84" rx="10" fill="#0e2a47"/>
+  <text x="76" y="432" font-size="16" font-weight="700" fill="#FFFFFF">两波蠕虫：Shai-Hulud</text>
+  <text x="76" y="458" font-size="14" fill="#b9c6d4">偷发布权限，借正品传播</text>
+  <line x1="448" y1="444" x2="588" y2="444" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="588,438 600,444 588,450" fill="#f2a33c"/>
+  <text x="518" y="432" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">装包先说理由</text>
+  <rect x="600" y="402" width="300" height="84" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+  <text x="616" y="432" font-size="16" font-weight="700" fill="#0e2a47">供给链锁定</text>
+  <text x="616" y="458" font-size="14" fill="#5b6b7c">版本钉死，少装包</text>
+
+  <!-- 底条 -->
+  <rect x="50" y="508" width="860" height="40" rx="10" fill="#0e2a47"/>
+  <text x="480" y="533" font-size="15" fill="#FFFFFF" text-anchor="middle">前两条装一次管长期，后两条靠习惯维持</text>
+</svg>

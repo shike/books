@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="530" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">MCP：一根统一的插头</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">各认协议，不必相识</text>
+
+  <defs>
+    <marker id="a19g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97a5"/>
+    </marker>
+  </defs>
+
+  <!-- agent -->
+  <rect x="60" y="190" width="210" height="160" rx="10" fill="#0e2a47"/>
+  <text x="165" y="232" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">DSH · agent</text>
+  <text x="165" y="258" font-size="14" fill="#c9d6e2" text-anchor="middle">会算会比会写</text>
+  <text x="165" y="282" font-size="14" fill="#c9d6e2" text-anchor="middle">默认只碰文本与文件</text>
+
+  <!-- 接入前自查 -->
+  <rect x="60" y="392" width="210" height="76" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="165" y="420" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">接入前自查三步</text>
+  <text x="165" y="446" font-size="14" fill="#5b6b7c" text-anchor="middle">查出处·看权限·沙盒跑</text>
+
+  <!-- 协议总线 -->
+  <rect x="390" y="130" width="76" height="310" rx="12" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.8"/>
+  <text transform="rotate(-90 428 285)" x="428" y="291" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">MCP 协议总线</text>
+  <rect x="384" y="183" width="14" height="18" rx="3" fill="#f2a33c"/>
+  <rect x="384" y="285" width="14" height="18" rx="3" fill="#f2a33c"/>
+  <rect x="384" y="387" width="14" height="18" rx="3" fill="#f2a33c"/>
+  <rect x="458" y="183" width="14" height="18" rx="3" fill="#f2a33c"/>
+  <rect x="458" y="285" width="14" height="18" rx="3" fill="#f2a33c"/>
+  <rect x="458" y="387" width="14" height="18" rx="3" fill="#f2a33c"/>
+  <text x="428" y="470" font-size="14" fill="#5b6b7c" text-anchor="middle">server 负责翻译</text>
+
+  <!-- 左侧连线 -->
+  <line x1="270" y1="250" x2="380" y2="192" stroke="#b9c2cc" stroke-width="2" marker-end="url(#a19g)"/>
+  <line x1="270" y1="270" x2="380" y2="294" stroke="#b9c2cc" stroke-width="2" marker-end="url(#a19g)"/>
+  <line x1="270" y1="290" x2="380" y2="396" stroke="#b9c2cc" stroke-width="2" marker-end="url(#a19g)"/>
+
+  <!-- 右侧连线 -->
+  <line x1="476" y1="192" x2="574" y2="192" stroke="#b9c2cc" stroke-width="2" marker-end="url(#a19g)"/>
+  <line x1="476" y1="294" x2="574" y2="294" stroke="#b9c2cc" stroke-width="2" marker-end="url(#a19g)"/>
+  <line x1="476" y1="396" x2="574" y2="396" stroke="#b9c2cc" stroke-width="2" marker-end="url(#a19g)"/>
+
+  <!-- 三个 server -->
+  <rect x="580" y="150" width="300" height="84" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="600" y="182" font-size="16" font-weight="700" fill="#0e2a47">数据库 server</text>
+  <text x="600" y="208" font-size="14" fill="#5b6b7c">只读账号·限定两表</text>
+
+  <rect x="580" y="252" width="300" height="84" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="600" y="284" font-size="16" font-weight="700" fill="#0e2a47">浏览器 server</text>
+  <text x="600" y="310" font-size="14" fill="#5b6b7c">域名白名单·公开页面</text>
+
+  <rect x="580" y="354" width="300" height="84" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="600" y="386" font-size="16" font-weight="700" fill="#0e2a47">文件 server</text>
+  <text x="600" y="412" font-size="14" fill="#5b6b7c">源目录只读·新目录可写</text>
+
+  <text x="40" y="510" font-size="14" fill="#5b6b7c">说不出省了什么的门，就拆</text>
+  <text x="920" y="510" font-size="14" fill="#5b6b7c" text-anchor="end">官方注册表 64,935 个（2026.11）</text>
+</svg>

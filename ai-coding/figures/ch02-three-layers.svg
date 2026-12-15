@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">三层解剖：钱和风险各落在哪一层</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">同一个模型，换个环境，结果差一个量级</text>
+
+  <!-- 上层：上下文 -->
+  <rect x="60" y="100" width="660" height="118" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="84" y="132" font-size="18" font-weight="700" fill="#0e2a47">上下文（context）</text>
+  <text x="84" y="158" font-size="14" fill="#3d4d5d">这一轮它能看见的全部材料</text>
+  <g font-size="14" text-anchor="middle">
+    <rect x="84" y="174" width="86" height="30" rx="15" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="127" y="194" fill="#3d4d5d">系统指令</text>
+    <rect x="182" y="174" width="86" height="30" rx="15" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="225" y="194" fill="#3d4d5d">对话历史</text>
+    <rect x="280" y="174" width="86" height="30" rx="15" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="323" y="194" fill="#3d4d5d">文件片段</text>
+    <rect x="378" y="174" width="86" height="30" rx="15" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="421" y="194" fill="#3d4d5d">工具结果</text>
+  </g>
+
+  <!-- 中层：harness（强调） -->
+  <rect x="60" y="234" width="660" height="156" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+  <text x="84" y="266" font-size="18" font-weight="700" fill="#0e2a47">harness（脚手架）</text>
+  <text x="84" y="290" font-size="14" fill="#3d4d5d">模型外面那层工程结构，DSH 的能力挂在这一层</text>
+  <g font-size="14" text-anchor="middle">
+    <rect x="84" y="300" width="88" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="128" y="319" fill="#a86112">插件架构</text>
+    <rect x="182" y="300" width="104" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="234" y="319" fill="#a86112">并行子代理</text>
+    <rect x="296" y="300" width="116" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="354" y="319" fill="#a86112">Skills 规程</text>
+    <rect x="422" y="300" width="104" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="474" y="319" fill="#a86112">多代理协作</text>
+    <rect x="84" y="336" width="88" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="128" y="355" fill="#a86112">定时任务</text>
+    <rect x="182" y="336" width="88" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="226" y="355" fill="#a86112">语音输入</text>
+    <rect x="280" y="336" width="88" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="324" y="355" fill="#a86112">终端执行</text>
+    <rect x="378" y="336" width="88" height="28" rx="14" fill="#FFFFFF" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="422" y="355" fill="#a86112">审批把关</text>
+  </g>
+  <text x="84" y="382" font-size="14" font-weight="700" fill="#a86112">代价：token 开销约同类的 3.3 倍</text>
+
+  <!-- 下层：模型 -->
+  <rect x="60" y="406" width="660" height="104" rx="10" fill="#0e2a47"/>
+  <text x="84" y="438" font-size="18" font-weight="700" fill="#FFFFFF">模型（发动机）</text>
+  <text x="84" y="464" font-size="14" fill="#d7e0ea">V4-Pro 攻坚 · V4-Flash 跑量</text>
+  <text x="84" y="490" font-size="14" font-weight="700" fill="#f2a33c">选档标准：出错的代价</text>
+
+  <!-- 右侧注解 -->
+  <line x1="742" y1="300" x2="728" y2="300" stroke="#f2a33c" stroke-width="2"/>
+  <polygon points="728,294 716,300 728,306" fill="#f2a33c"/>
+  <rect x="744" y="112" width="166" height="80" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="760" y="140" font-size="15" font-weight="700" fill="#0e2a47">你能动手的层</text>
+  <text x="760" y="166" font-size="14" fill="#5b6b7c">挑材料就是省钱</text>
+  <rect x="744" y="246" width="166" height="104" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+  <text x="760" y="276" font-size="15" font-weight="700" fill="#a86112">该盯的一层</text>
+  <text x="760" y="302" font-size="14" fill="#3d4d5d">账单与风险大头</text>
+  <text x="760" y="326" font-size="14" fill="#3d4d5d">功夫可积累</text>
+  <rect x="744" y="418" width="166" height="76" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="760" y="446" font-size="15" font-weight="700" fill="#0e2a47">追不动的一层</text>
+  <text x="760" y="472" font-size="14" fill="#5b6b7c">月更，别追新闻</text>
+
+  <!-- 底条 -->
+  <rect x="50" y="522" width="860" height="36" rx="10" fill="#0e2a47"/>
+  <text x="480" y="545" font-size="15" fill="#FFFFFF" text-anchor="middle">发动机定上限，整车定好开，装载定对错</text>
+</svg>

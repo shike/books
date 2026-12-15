@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="480" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">六次失败与第七次</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">自报口径：未审计，只看方向</text>
+
+  <defs>
+    <marker id="a21g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97a5"/>
+    </marker>
+  </defs>
+
+  <!-- 练习期范围 -->
+  <path d="M 80 186 L 80 178 L 560 178 L 560 186" fill="none" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="320" y="160" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">两年半 · 六个产品全部失败</text>
+
+  <!-- 时间轴 -->
+  <line x1="70" y1="250" x2="720" y2="250" stroke="#b9c2cc" stroke-width="2" marker-end="url(#a21g)"/>
+  <line x1="724" y1="250" x2="748" y2="250" stroke="#b9c2cc" stroke-width="2"/>
+
+  <!-- 六种死法 -->
+  <line x1="120" y1="252" x2="120" y2="276" stroke="#b9c2cc" stroke-width="1.5"/>
+  <line x1="205" y1="252" x2="205" y2="276" stroke="#b9c2cc" stroke-width="1.5"/>
+  <line x1="290" y1="252" x2="290" y2="276" stroke="#b9c2cc" stroke-width="1.5"/>
+  <line x1="375" y1="252" x2="375" y2="276" stroke="#b9c2cc" stroke-width="1.5"/>
+  <line x1="460" y1="252" x2="460" y2="276" stroke="#b9c2cc" stroke-width="1.5"/>
+  <line x1="545" y1="252" x2="545" y2="276" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="120" y="298" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">① 闭门造车</text>
+  <text x="205" y="298" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">② 免费拖死</text>
+  <text x="290" y="298" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">③ 会做不会卖</text>
+  <text x="375" y="298" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">④ 独木难支</text>
+  <text x="460" y="298" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">⑤ 死在上线</text>
+  <text x="545" y="298" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">⑥ 蹭错热度</text>
+
+  <text x="80" y="340" font-size="14" fill="#5b6b7c">六种死法很少单独作案</text>
+  <text x="80" y="364" font-size="14" fill="#5b6b7c">前几个产品一次占两三条</text>
+
+  <!-- 第七次 -->
+  <circle cx="640" cy="250" r="9" fill="#f2a33c" stroke="#0e2a47" stroke-width="2"/>
+  <line x1="640" y1="238" x2="640" y2="152" stroke="#f2a33c" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="530" y="64" width="230" height="88" rx="8" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="645" y="92" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">第七次：先卖后做</text>
+  <text x="645" y="116" font-size="14" fill="#5b6b7c" text-anchor="middle">2023 年秋上线</text>
+  <text x="645" y="138" font-size="14" fill="#5b6b7c" text-anchor="middle">两人合伙·第一天就收费</text>
+
+  <!-- ARR -->
+  <rect x="750" y="190" width="150" height="120" rx="8" fill="#0e2a47"/>
+  <text x="825" y="222" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">十个月做到</text>
+  <text x="825" y="252" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">约 100 万美元</text>
+  <text x="825" y="280" font-size="14" fill="#c9d6e2" text-anchor="middle">ARR（自报未审计）</text>
+
+  <!-- 口径限定 -->
+  <rect x="560" y="350" width="330" height="88" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="580" y="378" font-size="15" font-weight="700" fill="#0e2a47">读清单前的限定</text>
+  <text x="580" y="402" font-size="14" fill="#5b6b7c">收入自报，未审计</text>
+  <text x="580" y="424" font-size="14" fill="#5b6b7c">注册数两口径差三倍</text>
+
+  <text x="480" y="466" font-size="14" fill="#5b6b7c" text-anchor="middle">沉默的失败者不写复盘</text>
+</svg>

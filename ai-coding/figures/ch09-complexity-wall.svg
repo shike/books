@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">复杂度墙：卡住人的最后 20%</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">四类事都长在交界处，绕不开就按节奏翻</text>
+
+  <!-- 左侧顺滑区 -->
+  <text x="230" y="378" font-size="14" fill="#5b6b7c" text-anchor="middle">想法到 demo，一小时</text>
+  <line x1="80" y1="390" x2="360" y2="390" stroke="#8fa3b5" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="360,384 372,390 360,396" fill="#8fa3b5"/>
+  <rect x="60" y="400" width="340" height="52" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="230" y="424" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">前 80%：一路顺滑</text>
+  <text x="230" y="444" font-size="14" fill="#5b6b7c" text-anchor="middle">生成工具最擅长的部分</text>
+
+  <!-- 墙体四砖 -->
+  <g text-anchor="middle">
+    <rect x="440" y="228" width="120" height="56" fill="#0e2a47"/>
+    <text x="500" y="251" font-size="15" font-weight="700" fill="#FFFFFF">深度排错</text>
+    <text x="500" y="271" font-size="14" fill="#9fb3c8">深夜求助区</text>
+
+    <rect x="440" y="284" width="120" height="56" fill="#1f4066"/>
+    <text x="500" y="307" font-size="15" font-weight="700" fill="#FFFFFF">数据变更</text>
+    <text x="500" y="327" font-size="14" fill="#9fb3c8">常见弃坑点</text>
+
+    <rect x="440" y="340" width="120" height="56" fill="#0e2a47"/>
+    <text x="500" y="363" font-size="15" font-weight="700" fill="#FFFFFF">收款</text>
+    <text x="500" y="383" font-size="14" fill="#9fb3c8">搭进去一个周末</text>
+
+    <rect x="440" y="396" width="120" height="56" fill="#1f4066"/>
+    <text x="500" y="419" font-size="15" font-weight="700" fill="#FFFFFF">账号体系</text>
+    <text x="500" y="439" font-size="14" fill="#9fb3c8">折腾一个晚上</text>
+  </g>
+
+  <!-- 墙头标牌 -->
+  <rect x="415" y="112" width="170" height="56" rx="8" fill="#f2a33c"/>
+  <text x="500" y="134" font-size="18" font-weight="700" fill="#0e2a47" text-anchor="middle">复杂度墙</text>
+  <text x="500" y="158" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">最后 20%</text>
+
+  <!-- 翻墙路径 -->
+  <path d="M370,394 C420,318 465,196 505,180 C560,178 612,232 648,304" fill="none" stroke="#f2a33c" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <polygon points="636,300 652,306 646,292" fill="#f2a33c"/>
+
+  <!-- 右侧墙后区 -->
+  <rect x="600" y="310" width="300" height="142" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="750" y="340" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">墙后的成人礼</text>
+  <text x="750" y="364" font-size="14" fill="#5b6b7c" text-anchor="middle">真实用户与真实收入</text>
+  <text x="750" y="388" font-size="14" fill="#5b6b7c" text-anchor="middle">可维护、敢收钱的产品</text>
+
+  <!-- 底部注解 -->
+  <rect x="60" y="478" width="370" height="46" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="76" y="496" font-size="15" font-weight="700" fill="#0e2a47">为什么卡在这四类</text>
+  <text x="76" y="516" font-size="14" fill="#5b6b7c">都站在系统与规则的交界处</text>
+  <rect x="530" y="478" width="370" height="46" rx="8" fill="#fdf6ea" stroke="#f2a33c" stroke-width="1.5"/>
+  <text x="546" y="496" font-size="15" font-weight="700" fill="#a86112">翻墙靠什么</text>
+  <text x="546" y="516" font-size="14" fill="#3d4d5d">流程与纪律，工具替不了</text>
+</svg>

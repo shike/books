@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="520" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">遗留系统三阶段改造</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">先地图，再补网，后动刀</text>
+
+  <defs>
+    <marker id="a22g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97a5"/>
+    </marker>
+  </defs>
+
+  <!-- 第一阶段 -->
+  <polygon points="60,104 470,104 506,152 470,200 60,200" fill="#0e2a47"/>
+  <text x="84" y="144" font-size="17" font-weight="700" fill="#FFFFFF">① 画地图 · 只读不写</text>
+  <text x="84" y="174" font-size="14" fill="#c9d6e2">第 1–2 周 · 产出四份清单</text>
+  <rect x="540" y="110" width="380" height="84" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="560" y="140" font-size="14" font-weight="700" fill="#0e2a47">产出：模块·依赖·入口·嫌疑</text>
+  <text x="560" y="168" font-size="14" fill="#5b6b7c">判据：入口清单与日志对账</text>
+  <line x1="283" y1="204" x2="283" y2="218" stroke="#8a97a5" stroke-width="2" marker-end="url(#a22g)"/>
+
+  <!-- 第二阶段 -->
+  <polygon points="60,224 470,224 506,272 470,320 60,320" fill="#f2a33c"/>
+  <text x="84" y="264" font-size="17" font-weight="700" fill="#0e2a47">② 补测试网 · 锁住现状</text>
+  <text x="84" y="294" font-size="14" fill="#0e2a47">第 3–5 周 · 特征测试先行</text>
+  <rect x="540" y="230" width="380" height="84" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="560" y="260" font-size="14" font-weight="700" fill="#0e2a47">产出：特征测试锁住现状</text>
+  <text x="560" y="288" font-size="14" fill="#5b6b7c">判据：核心十条路径打钩</text>
+  <line x1="283" y1="324" x2="283" y2="338" stroke="#8a97a5" stroke-width="2" marker-end="url(#a22g)"/>
+
+  <!-- 第三阶段 -->
+  <polygon points="60,344 470,344 506,392 470,440 60,440" fill="#fdf1dd" stroke="#f2a33c" stroke-width="1.8"/>
+  <text x="84" y="384" font-size="17" font-weight="700" fill="#0e2a47">③ 动手术 · 一刀一提交</text>
+  <text x="84" y="414" font-size="14" fill="#5b6b7c">第 6–8 周 · 灰度加回滚</text>
+  <rect x="540" y="350" width="380" height="84" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="560" y="380" font-size="14" font-weight="700" fill="#0e2a47">产出：删两万行，重写状态机</text>
+  <text x="560" y="408" font-size="14" fill="#5b6b7c">判据：每一刀能独立回滚</text>
+
+  <text x="480" y="478" font-size="14" fill="#5b6b7c" text-anchor="middle">第零周：本地先能跑，再谈改造</text>
+  <text x="480" y="502" font-size="14" fill="#b5432e" text-anchor="middle">顺序一换，添的是新遗留</text>
+</svg>

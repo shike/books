@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">从下载到第一个任务：八个地标，三个坑</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">2026-11-26 晚实录：五十八分钟走通，一半耗在坑里</text>
+
+  <!-- 台阶连接线 -->
+  <g stroke="#b9c2cc" stroke-width="2">
+    <line x1="160" y1="476" x2="170" y2="462"/>
+    <line x1="264" y1="430" x2="274" y2="416"/>
+    <line x1="368" y1="384" x2="378" y2="370"/>
+    <line x1="472" y1="338" x2="482" y2="324"/>
+    <line x1="576" y1="292" x2="586" y2="278"/>
+    <line x1="680" y1="246" x2="690" y2="232"/>
+    <line x1="784" y1="200" x2="794" y2="186"/>
+  </g>
+
+  <!-- 八个台阶 -->
+  <g text-anchor="middle">
+    <rect x="62" y="470" width="98" height="44" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="111" y="487" font-size="14" fill="#5b6b7c">20:04</text>
+    <text x="111" y="506" font-size="15" font-weight="700" fill="#0e2a47">官网下载</text>
+
+    <rect x="166" y="424" width="98" height="44" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="215" y="441" font-size="14" fill="#5b6b7c">20:12</text>
+    <text x="215" y="460" font-size="15" font-weight="700" fill="#0e2a47">安装启动</text>
+
+    <rect x="270" y="378" width="98" height="44" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="319" y="395" font-size="14" fill="#5b6b7c">20:16</text>
+    <text x="319" y="414" font-size="15" font-weight="700" fill="#0e2a47">登录账号</text>
+
+    <rect x="374" y="332" width="98" height="44" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="423" y="349" font-size="14" fill="#5b6b7c">20:31</text>
+    <text x="423" y="368" font-size="15" font-weight="700" fill="#0e2a47">配置 key</text>
+
+    <rect x="478" y="286" width="98" height="44" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="527" y="303" font-size="14" fill="#5b6b7c">21:02</text>
+    <text x="527" y="322" font-size="15" font-weight="700" fill="#0e2a47">网络打通</text>
+
+    <rect x="582" y="240" width="98" height="44" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="631" y="257" font-size="14" fill="#5b6b7c">21:05</text>
+    <text x="631" y="276" font-size="15" font-weight="700" fill="#0e2a47">选默认档</text>
+
+    <rect x="686" y="194" width="98" height="44" rx="8" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="735" y="211" font-size="14" fill="#5b6b7c">21:40</text>
+    <text x="735" y="230" font-size="15" font-weight="700" fill="#0e2a47">首任务完成</text>
+
+    <rect x="790" y="148" width="98" height="44" rx="8" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+    <text x="839" y="165" font-size="14" fill="#a86112">21:47</text>
+    <text x="839" y="184" font-size="15" font-weight="700" fill="#0e2a47">复盘记账</text>
+  </g>
+
+  <!-- 三个坑 -->
+  <g>
+    <polygon points="118,330 105,353 131,353" fill="#f2a33c"/>
+    <text x="118" y="349" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">一</text>
+    <text x="140" y="347" font-size="15" font-weight="700" fill="#a86112">坑一：仿官网的下载站</text>
+    <line x1="112" y1="356" x2="100" y2="464" stroke="#f2a33c" stroke-width="1.5" stroke-dasharray="5 4"/>
+  </g>
+  <g>
+    <polygon points="298,296 285,319 311,319" fill="#f2a33c"/>
+    <text x="298" y="315" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">二</text>
+    <text x="320" y="313" font-size="15" font-weight="700" fill="#a86112">坑二：key 带隐形换行</text>
+    <line x1="292" y1="322" x2="400" y2="330" stroke="#f2a33c" stroke-width="1.5" stroke-dasharray="5 4"/>
+  </g>
+  <g>
+    <polygon points="668,392 655,415 681,415" fill="#f2a33c"/>
+    <text x="668" y="411" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">三</text>
+    <text x="690" y="409" font-size="15" font-weight="700" fill="#a86112">坑三：半夜不等于闲时</text>
+    <line x1="674" y1="418" x2="852" y2="250" stroke="#f2a33c" stroke-width="1.5" stroke-dasharray="5 4"/>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="50" y="520" width="860" height="36" rx="10" fill="#0e2a47"/>
+  <text x="480" y="543" font-size="15" fill="#FFFFFF" text-anchor="middle">动手前的十分钟，比动手后的一小时值钱</text>
+</svg>

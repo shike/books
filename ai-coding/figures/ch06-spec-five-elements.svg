@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 570" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="940" height="570" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">spec 五要素：把猜从委托里赶出去</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">一页 markdown，要素写全，agent 是第一个读者</text>
+
+  <!-- 文档本体 -->
+  <rect x="70" y="100" width="490" height="400" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+  <rect x="70" y="100" width="490" height="44" rx="10" fill="#0e2a47"/>
+  <rect x="70" y="130" width="490" height="14" fill="#0e2a47"/>
+  <text x="90" y="128" font-size="16" font-weight="700" fill="#FFFFFF">一份能开工的 spec · 值日表示例</text>
+
+  <g stroke="#dfe5ec" stroke-width="1">
+    <line x1="90" y1="218" x2="540" y2="218"/>
+    <line x1="90" y1="286" x2="540" y2="286"/>
+    <line x1="90" y1="354" x2="540" y2="354"/>
+    <line x1="90" y1="422" x2="540" y2="422"/>
+  </g>
+
+  <!-- 五行要素 -->
+  <g>
+    <circle cx="104" cy="186" r="14" fill="#0e2a47"/>
+    <text x="104" y="191" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="130" y="182" font-size="16" font-weight="700" fill="#0e2a47">背景与用户</text>
+    <text x="130" y="204" font-size="14" fill="#5b6b7c">给谁用，什么场景</text>
+
+    <circle cx="104" cy="254" r="14" fill="#0e2a47"/>
+    <text x="104" y="259" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="130" y="250" font-size="16" font-weight="700" fill="#0e2a47">目标与非目标</text>
+    <text x="130" y="272" font-size="14" fill="#5b6b7c">做到什么为止，不做什么</text>
+
+    <circle cx="104" cy="322" r="14" fill="#0e2a47"/>
+    <text x="104" y="327" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="130" y="318" font-size="16" font-weight="700" fill="#0e2a47">界面与交互</text>
+    <text x="130" y="340" font-size="14" fill="#5b6b7c">每个按钮点了发生什么</text>
+
+    <circle cx="104" cy="390" r="14" fill="#0e2a47"/>
+    <text x="104" y="395" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="130" y="386" font-size="16" font-weight="700" fill="#0e2a47">数据与约束</text>
+    <text x="130" y="408" font-size="14" fill="#5b6b7c">存哪存多久，红线是什么</text>
+
+    <circle cx="104" cy="458" r="14" fill="#0e2a47"/>
+    <text x="104" y="463" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="130" y="454" font-size="16" font-weight="700" fill="#0e2a47">验收清单</text>
+    <text x="130" y="476" font-size="14" fill="#5b6b7c">每条对应一个动作</text>
+  </g>
+
+  <!-- 右列：缺了会怎样 -->
+  <text x="620" y="142" font-size="15" font-weight="700" fill="#a86112">缺了会怎样</text>
+  <g>
+    <line x1="564" y1="186" x2="600" y2="186" stroke="#b9c2cc" stroke-width="1.5"/>
+    <polygon points="600,181 612,186 600,191" fill="#b9c2cc"/>
+    <rect x="620" y="164" width="272" height="44" rx="8" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="756" y="191" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">AI 自行脑补用户</text>
+
+    <line x1="564" y1="254" x2="600" y2="254" stroke="#b9c2cc" stroke-width="1.5"/>
+    <polygon points="600,249 612,254 600,259" fill="#b9c2cc"/>
+    <rect x="620" y="232" width="272" height="44" rx="8" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="756" y="259" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">加戏失控，范围蔓延</text>
+
+    <line x1="564" y1="322" x2="600" y2="322" stroke="#b9c2cc" stroke-width="1.5"/>
+    <polygon points="600,317 612,322 600,327" fill="#b9c2cc"/>
+    <rect x="620" y="300" width="272" height="44" rx="8" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="756" y="327" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">返工率最高的一环</text>
+
+    <line x1="564" y1="390" x2="600" y2="390" stroke="#b9c2cc" stroke-width="1.5"/>
+    <polygon points="600,385 612,390 600,395" fill="#b9c2cc"/>
+    <rect x="620" y="368" width="272" height="44" rx="8" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="756" y="395" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">换台设备，数据就丢</text>
+
+    <line x1="564" y1="458" x2="600" y2="458" stroke="#b9c2cc" stroke-width="1.5"/>
+    <polygon points="600,453 612,458 600,463" fill="#b9c2cc"/>
+    <rect x="620" y="436" width="272" height="44" rx="8" fill="#fdf3e3" stroke="#f2a33c" stroke-width="1.5"/>
+    <text x="756" y="463" font-size="14" font-weight="700" fill="#a86112" text-anchor="middle">上线后才暴露问题</text>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="50" y="516" width="840" height="40" rx="10" fill="#0e2a47"/>
+  <text x="470" y="541" font-size="15" fill="#FFFFFF" text-anchor="middle">写 spec 的四十分钟，全周期回报率最高</text>
+</svg>

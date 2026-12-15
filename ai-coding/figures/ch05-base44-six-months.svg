@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">Base44 六个月：从上线到 $80M</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">2025-01 上线 · 2025-06-18 成交 · 数字口径随文注明</text>
+
+  <!-- 坐标轴 -->
+  <line x1="90" y1="130" x2="90" y2="430" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="84,138 90,124 96,138" fill="#b9c2cc"/>
+  <line x1="90" y1="430" x2="880" y2="430" stroke="#b9c2cc" stroke-width="2"/>
+  <polygon points="872,424 886,430 872,436" fill="#b9c2cc"/>
+  <text x="104" y="146" font-size="14" fill="#5b6b7c">规模 / 热度（示意）</text>
+
+  <!-- 月份刻度 -->
+  <g font-size="14" fill="#5b6b7c" text-anchor="middle">
+    <text x="150" y="452">1 月</text>
+    <text x="270" y="452">2 月</text>
+    <text x="390" y="452">3 月</text>
+    <text x="510" y="452">4 月</text>
+    <text x="630" y="452">5 月</text>
+    <text x="750" y="452">6 月</text>
+    <text x="870" y="452">7 月</text>
+  </g>
+
+  <!-- 增长曲线 -->
+  <path d="M150,412 C205,390 240,366 270,350 C320,322 350,312 390,306 C440,294 470,276 510,260 C560,240 595,222 630,204 C670,182 715,150 750,132" fill="none" stroke="#0e2a47" stroke-width="3"/>
+  <path d="M750,132 C795,152 835,162 868,166" fill="none" stroke="#f2a33c" stroke-width="2.5" stroke-dasharray="7 5"/>
+
+  <!-- 收购注解框 -->
+  <rect x="560" y="80" width="340" height="50" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+  <text x="580" y="102" font-size="16" font-weight="700" fill="#0e2a47">6 月 18 日 Wix 收购</text>
+  <text x="580" y="122" font-size="14" font-weight="700" fill="#a86112">$80M 现金 · 对赌至 2029 · 留任金 $25M</text>
+
+  <!-- 节点 -->
+  <circle cx="150" cy="412" r="5" fill="#4a6b8a"/>
+  <circle cx="270" cy="350" r="5" fill="#4a6b8a"/>
+  <circle cx="390" cy="306" r="5" fill="#4a6b8a"/>
+  <circle cx="630" cy="204" r="5" fill="#4a6b8a"/>
+  <circle cx="750" cy="132" r="8" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <circle cx="868" cy="166" r="5" fill="#f2a33c"/>
+
+  <!-- 里程碑标注 -->
+  <text x="150" y="376" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">1 月上线</text>
+  <text x="150" y="396" font-size="14" fill="#5b6b7c" text-anchor="middle">卡进真空的位置</text>
+
+  <text x="180" y="318" font-size="15" font-weight="700" fill="#0e2a47">三周一万用户</text>
+  <text x="180" y="338" font-size="14" fill="#5b6b7c">自报口径</text>
+
+  <text x="390" y="266" font-size="15" font-weight="700" fill="#0e2a47" text-anchor="middle">免费转收费</text>
+  <text x="390" y="286" font-size="14" fill="#5b6b7c" text-anchor="middle">价值主张立住了</text>
+
+  <text x="520" y="164" font-size="15" font-weight="700" fill="#0e2a47">单月利润 $189K</text>
+  <text x="520" y="186" font-size="14" fill="#5b6b7c">自报，未经审计</text>
+
+  <text x="884" y="192" font-size="15" font-weight="700" fill="#a86112" text-anchor="end">7 月：越权漏洞披露</text>
+  <text x="884" y="212" font-size="14" fill="#5b6b7c" text-anchor="end">当天修复</text>
+
+  <!-- 底条 -->
+  <rect x="50" y="484" width="860" height="40" rx="10" fill="#0e2a47"/>
+  <text x="480" y="509" font-size="15" fill="#FFFFFF" text-anchor="middle">六个月的神话，句句有出处，也句句要过秤</text>
+</svg>

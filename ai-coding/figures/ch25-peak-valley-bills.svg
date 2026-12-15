@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="20" font-weight="700" fill="#0e2a47">峰谷价差与账单回落</text>
+  <text x="40" y="70" font-size="14" fill="#5b6b7c">输入价口径 2026.12 · 账单为个人用量推演</text>
+
+  <!-- 左：价目表 -->
+  <text x="40" y="128" font-size="15" font-weight="700" fill="#0e2a47">输入价目（每百万 token）</text>
+  <text x="60" y="160" font-size="15" font-weight="700" fill="#5b6b7c">模型</text>
+  <text x="240" y="160" font-size="15" font-weight="700" fill="#5b6b7c" text-anchor="middle">峰时</text>
+  <text x="368" y="160" font-size="15" font-weight="700" fill="#5b6b7c" text-anchor="middle">闲时</text>
+
+  <rect x="48" y="172" width="372" height="40" fill="#f5f7fa"/>
+  <rect x="316" y="172" width="104" height="40" fill="#fdf1dd"/>
+  <text x="60" y="198" font-size="16" font-weight="700" fill="#0e2a47">V4-Pro</text>
+  <text x="240" y="198" font-size="16" fill="#0e2a47" text-anchor="middle">¥27</text>
+  <text x="368" y="198" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">¥13.5</text>
+
+  <rect x="48" y="216" width="372" height="40" fill="#f5f7fa"/>
+  <rect x="316" y="216" width="104" height="40" fill="#fdf1dd"/>
+  <text x="60" y="242" font-size="16" font-weight="700" fill="#0e2a47">V4-Flash</text>
+  <text x="240" y="242" font-size="16" fill="#0e2a47" text-anchor="middle">¥9</text>
+  <text x="368" y="242" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">¥4.5</text>
+
+  <rect x="48" y="286" width="372" height="124" rx="8" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="66" y="314" font-size="15" font-weight="700" fill="#0e2a47">挪一笔账：周日全量回归</text>
+  <text x="66" y="340" font-size="14" fill="#5b6b7c">峰时 V4-Pro：约 14 元</text>
+  <text x="66" y="364" font-size="14" font-weight="700" fill="#0e2a47">闲时 V4-Flash：约 2 元</text>
+  <text x="66" y="390" font-size="14" fill="#5b6b7c">代价：报告等到周一早上</text>
+
+  <text x="48" y="446" font-size="14" fill="#b5432e">同一件事，最贵最省差十几倍</text>
+
+  <!-- 右：账单折线 -->
+  <text x="470" y="128" font-size="15" font-weight="700" fill="#0e2a47">三个习惯后的月账单（元）</text>
+  <line x1="500" y1="150" x2="900" y2="150" stroke="#dde3ea" stroke-width="1"/>
+  <line x1="500" y1="243" x2="900" y2="243" stroke="#dde3ea" stroke-width="1"/>
+  <line x1="500" y1="337" x2="900" y2="337" stroke="#dde3ea" stroke-width="1"/>
+  <line x1="500" y1="430" x2="900" y2="430" stroke="#b9c2cc" stroke-width="1.5"/>
+  <text x="492" y="154" font-size="14" fill="#5b6b7c" text-anchor="end">3000</text>
+  <text x="492" y="247" font-size="14" fill="#5b6b7c" text-anchor="end">2000</text>
+  <text x="492" y="341" font-size="14" fill="#5b6b7c" text-anchor="end">1000</text>
+  <text x="492" y="434" font-size="14" fill="#5b6b7c" text-anchor="end">0</text>
+  <text x="540" y="452" font-size="14" fill="#5b6b7c" text-anchor="middle">9月</text>
+  <text x="650" y="452" font-size="14" fill="#5b6b7c" text-anchor="middle">10月</text>
+  <text x="760" y="452" font-size="14" fill="#5b6b7c" text-anchor="middle">11月</text>
+  <text x="870" y="452" font-size="14" fill="#5b6b7c" text-anchor="middle">12月</text>
+
+  <polyline points="540,164 650,252 760,298 870,304" fill="none" stroke="#0e2a47" stroke-width="2.5"/>
+  <circle cx="540" cy="164" r="5" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <circle cx="650" cy="252" r="5" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <circle cx="760" cy="298" r="5" fill="#f2a33c" stroke="#0e2a47" stroke-width="1.5"/>
+  <circle cx="870" cy="304" r="5" fill="#FFFFFF" stroke="#0e2a47" stroke-width="1.5"/>
+  <text x="540" y="150" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">2847</text>
+  <text x="650" y="238" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">1904</text>
+  <text x="760" y="284" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">1412</text>
+  <text x="870" y="290" font-size="14" font-weight="700" fill="#0e2a47" text-anchor="middle">约1350</text>
+
+  <line x1="500" y1="318" x2="900" y2="318" stroke="#b5432e" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="898" y="312" font-size="14" fill="#b5432e" text-anchor="end">原预算 1200</text>
+  <text x="898" y="336" font-size="14" fill="#5b6b7c" text-anchor="end">后按数据改为 1500</text>
+  <text x="506" y="410" font-size="14" fill="#5b6b7c">峰时占比 61% 降到 34%</text>
+
+  <text x="480" y="520" font-size="14" fill="#5b6b7c" text-anchor="middle">数字会过期，拆账的刀法不会</text>
+</svg>

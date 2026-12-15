@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+  <rect width="960" height="540" fill="#FFFFFF"/>
+  <text x="50" y="44" font-size="20" font-weight="700" fill="#0e2a47">一次 MVP 委托的四个环节</text>
+  <text x="50" y="70" font-size="14" fill="#5b6b7c">生成占的时间不足三成，其余花在核对与审查</text>
+
+  <!-- 回路 -->
+  <circle cx="400" cy="300" r="130" fill="none" stroke="#b9c2cc" stroke-width="2.5"/>
+  <g fill="#b9c2cc">
+    <polygon points="496,396 484,401 488,388"/>
+    <polygon points="312,388 300,384 304,396"/>
+    <polygon points="312,212 316,200 304,204"/>
+    <polygon points="496,204 500,216 488,212"/>
+  </g>
+
+  <!-- 中心 -->
+  <text x="400" y="284" font-size="16" font-weight="700" fill="#a86112" text-anchor="middle">验收三步</text>
+  <text x="400" y="310" font-size="14" fill="#5b6b7c" text-anchor="middle">跑起来 · 点一遍 · 看数据</text>
+
+  <!-- 四个环节 -->
+  <g>
+    <rect x="315" y="136" width="170" height="68" rx="10" fill="#0e2a47"/>
+    <text x="400" y="162" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">架构规划</text>
+    <text x="400" y="186" font-size="14" fill="#d7e0ea" text-anchor="middle">先要图纸再要房子</text>
+
+    <rect x="445" y="266" width="170" height="68" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="530" y="292" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">分步生成</text>
+    <text x="530" y="316" font-size="14" fill="#5b6b7c" text-anchor="middle">小批量，多批次</text>
+
+    <rect x="315" y="396" width="170" height="68" rx="10" fill="#f5f7fa" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="400" y="422" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">逐项审查</text>
+    <text x="400" y="446" font-size="14" fill="#5b6b7c" text-anchor="middle">看四个位置</text>
+
+    <rect x="185" y="266" width="170" height="68" rx="10" fill="#fdf6ea" stroke="#f2a33c" stroke-width="2"/>
+    <text x="270" y="292" font-size="16" font-weight="700" fill="#0e2a47" text-anchor="middle">迭代回路</text>
+    <text x="270" y="316" font-size="14" fill="#a86112" text-anchor="middle">一次只改一件事</text>
+  </g>
+
+  <!-- 四角注解 -->
+  <g>
+    <rect x="60" y="136" width="210" height="64" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="76" y="160" font-size="15" font-weight="700" fill="#0e2a47">审查看四处</text>
+    <text x="76" y="184" font-size="14" fill="#5b6b7c">数据·边界·权限·硬编码</text>
+
+    <rect x="690" y="136" width="210" height="64" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="706" y="160" font-size="15" font-weight="700" fill="#0e2a47">死循环信号</text>
+    <text x="706" y="184" font-size="14" fill="#5b6b7c">连续两轮修复打架</text>
+
+    <rect x="60" y="400" width="210" height="64" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="76" y="424" font-size="15" font-weight="700" fill="#0e2a47">回退点</text>
+    <text x="76" y="448" font-size="14" fill="#5b6b7c">每批另存日期副本</text>
+
+    <rect x="690" y="400" width="210" height="64" rx="10" fill="#FFFFFF" stroke="#b9c2cc" stroke-width="1.5"/>
+    <text x="706" y="424" font-size="15" font-weight="700" fill="#0e2a47">钱的敏感点</text>
+    <text x="706" y="448" font-size="14" fill="#5b6b7c">历史反复进上下文</text>
+  </g>
+
+  <!-- 底条 -->
+  <rect x="50" y="496" width="860" height="36" rx="10" fill="#0e2a47"/>
+  <text x="480" y="519" font-size="15" fill="#FFFFFF" text-anchor="middle">生成越便宜，审查越值钱</text>
+</svg>
